@@ -5,10 +5,10 @@ Share images (Open Graph / WhatsApp / Facebook previews), 1200x630.
 Run by hand when a headline or photo changes, then commit the images:
     python3 _build/og.py
 
-Same layout as the original og-v4.jpg: white panel with the badge logo, a two-line
-headline, one line of services, the red Call / WhatsApp pill, and a real job photo
-on the right behind a red divider. build.py picks the image for each page with
-og_image(path); pages without their own image keep og-v4.jpg.
+Same layout as the original og-v5.jpg: yellow panel with the round logo, a two-line
+headline, one line of services, the navy Call / WhatsApp button, and a real job photo
+on the right behind a navy divider. build.py picks the image for each page with
+og_image(path); pages without their own image keep og-v5.jpg.
 
 Bump OG_VERSION when the art changes: /assets/ is cached for a year.
 """
@@ -20,10 +20,10 @@ ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 import config as C
 
-OG_VERSION = "1"
+OG_VERSION = "2"
 OUT = os.path.join(ROOT, "assets", "img", "og")
 FONT = os.path.join(ROOT, "assets", "fonts", "poppins-latin-{w}-normal.woff2")
-RED, BLACK, GREY, WHITE = (231, 19, 40), (21, 21, 21), (85, 85, 85), (255, 255, 255)
+YELLOW, NAVY, WHITE = (212, 170, 0), (2, 27, 58), (255, 255, 255)
 W, H, SPLIT = 1200, 630, 730
 
 # section key -> (headline line 1, line 2, services line, photo in assets/photos)
@@ -33,7 +33,7 @@ SECTIONS = {
     "digital": ("Digital Lock", "Opening, 24/7", "All digital & smart lock brands", "kaadas-digital-lock-gate-and-door.jpg"),
     # TODO(human): this is the share image for the 11 door and lock pages (emergency lockout, lock
     # replacement, HDB gate, letterbox...), the ones most often forwarded in WhatsApp groups. Line 1
-    # is red, line 2 black; each fits about 18 characters. Keep it, or write the two lines Thomas
+    # and line 2 are navy; each fits about 18 characters. Keep it, or write the two lines Thomas
     # would say himself, then run: python _build/og.py
     "doors":   ("Locked Out?", "24/7 Locksmith", "Doors · Gates · Lock changes · Islandwide", "orchard-room-door-open-under-a-minute.jpg"),
     "guides":  ("Locksmith Guides", "by Uncle Thomas", "Practical advice from a locksmith since 1998", "uncle-thomas-safesmith-combination-safe.jpg"),
@@ -65,25 +65,25 @@ def photo_panel(name, w, h):
 
 
 def make(fname, line1, line2, services, photo):
-    img = Image.new("RGB", (W, H), WHITE)
+    img = Image.new("RGB", (W, H), YELLOW)
     img.paste(photo_panel(photo, W - SPLIT - 10, H), (SPLIT + 10, 0))
     d = ImageDraw.Draw(img)
-    d.rectangle([SPLIT, 0, SPLIT + 9, H], fill=RED)
-    d.rectangle([0, H - 12, SPLIT, H], fill=BLACK)
-    badge = Image.open(os.path.join(HERE, "brand", "logo-badge-master.png")).convert("RGBA").resize((104, 104), Image.LANCZOS)
+    d.rectangle([SPLIT, 0, SPLIT + 9, H], fill=NAVY)
+    d.rectangle([0, H - 12, SPLIT, H], fill=NAVY)
+    badge = Image.open(os.path.join(HERE, "brand", "logo-head-ring-v5.png")).convert("RGBA").resize((104, 104), Image.LANCZOS)
     img.paste(badge, (60, 46), badge)
-    d.text((184, 64), C.NAME, font=font(800, 30), fill=BLACK)
-    d.text((184, 106), f"Singapore · Since {C.FOUNDED}", font=font(400, 22), fill=GREY)
+    d.text((184, 64), C.NAME, font=font(800, 30), fill=NAVY)
+    d.text((184, 106), f"Singapore · Since {C.FOUNDED}", font=font(400, 22), fill=NAVY)
     max_w = SPLIT - 120
-    d.text((60, 186), line1, font=fit(d, line1, 800, 70, max_w), fill=RED)
-    d.text((60, 268), line2, font=fit(d, line2, 800, 70, max_w), fill=BLACK)
-    d.text((60, 366), services, font=fit(d, services, 400, 26, max_w), fill=BLACK)
+    d.text((60, 186), line1, font=fit(d, line1, 800, 70, max_w), fill=NAVY)
+    d.text((60, 268), line2, font=fit(d, line2, 800, 70, max_w), fill=NAVY)
+    d.text((60, 366), services, font=fit(d, services, 400, 26, max_w), fill=NAVY)
     pill = f"Call / WhatsApp {C.PHONE}"
     pf = font(800, 30)
     pw = d.textlength(pill, font=pf) + 68
-    d.rounded_rectangle([60, 424, 60 + pw, 500], radius=38, fill=RED)
+    d.rounded_rectangle([60, 424, 60 + pw, 500], radius=12, fill=NAVY)
     d.text((94, 440), pill, font=pf, fill=WHITE)
-    d.text((60, 532), "Islandwide · Price confirmed first", font=font(400, 22), fill=GREY)
+    d.text((60, 532), "Islandwide · Price confirmed first", font=font(400, 22), fill=NAVY)
     os.makedirs(OUT, exist_ok=True)
     img.save(os.path.join(OUT, fname), quality=84, optimize=True, progressive=True)
 
@@ -125,13 +125,13 @@ def section(path):
 
 
 def og_image(path):
-    """Site-relative path of the share image for a page (falls back to og-v4.jpg)."""
+    """Site-relative path of the share image for a page (falls back to og-v5.jpg)."""
     key = section(path)
     if key:
         rel = f"assets/img/og/og-{key}-v{OG_VERSION}.jpg"
         if os.path.exists(os.path.join(ROOT, rel)):
             return rel
-    return "assets/img/og-v4.jpg"
+    return "assets/img/og-v5.jpg"
 
 
 if __name__ == "__main__":

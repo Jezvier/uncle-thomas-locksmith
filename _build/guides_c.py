@@ -89,7 +89,7 @@ dict(
 <ul>
 <li><strong>Damaged main door lock or gate lock:</strong> we replace it the same visit. See <a href="~/lock-replacement/">lock replacement</a>.</li>
 <li><strong>Upgrading:</strong> many people switch to a <a href="~/digital-lock-installation/">digital or smart lock</a> after a break-in, so there are no keys to steal and they can change the code at any time.</li>
-<li><strong>Safe tampered with:</strong> don't keep trying it. A <a href="~/safe-opening/">safesmith</a> can open it and assess the damage.</li>
+<li><strong>Safe tampered with:</strong> don't keep trying it. A <a href="~/safe-opening/">safe locksmith</a> can open it and assess the damage.</li>
 </ul>
 <p>Uncle Thomas Locksmith works 24/7 islandwide. We confirm the price before we start, and every lock replacement comes with our no-expiry warranty.</p>
 
@@ -170,12 +170,12 @@ dict(
 dict(
  slug="lost-car-key-fob",
  short="Lost car key fob",
- title="Lost Your Car Key Fob in Singapore? What to Do Next",
- desc="Lost your car key fob or down to your last one? What to do first, dealer vs locksmith, and how key fob cloning works. Advice for Singapore drivers.",
- h1="Lost Your Car Key Fob in Singapore? What to Do Next",
+ title="Lost Car Key in Singapore? What to Do & Replacement Options",
+ desc="Lost your car key or key fob in Singapore? What to do first, how car key replacement works, and when you need the dealer or a locksmith.",
+ h1="Lost Your Car Key in Singapore? What to Do Next",
  card="What to do first, why a spare matters, and how car key fob cloning works.",
  body="""
-<p>Losing a car key fob is stressful, and with modern smart keys it can be expensive. Whether you've lost one key or you're worried about losing your last one, here's what to do.</p>
+<p><strong>The short answer:</strong> if you still have one working key, a locksmith can clone a replacement from it (with us, {P_FOB}). If every key is lost, a new one usually has to come from the dealer. If you're locked out meanwhile, we can open the car. See <a href="~/car-key-duplicate/">car key duplicate in Singapore</a>.</p>
 
 <h2>1. Search smart</h2>
 <p>Retrace your steps: the last carpark, petrol station, office, gym, coffee shop. Ask building management and shops you visited. Check bags, jacket pockets and between car seats. If you lost it in a mall or MRT station, check their lost-and-found.</p>
@@ -184,17 +184,19 @@ dict(
 <p>If the key is locked inside the car, that's a lockout, not a lost key. We open cars of all major brands without damage. See <a href="~/car-locksmith/">car locksmith</a>.</p>
 
 <h2>3. Do you still have a working key?</h2>
-<p>If you still have one working key, this is the best time to get a spare made. We clone car key fobs, remote and smart (keyless), copying your working key so you have a backup. See <a href="~/car-key-duplicate/">spare car key fob cloning</a> for prices and what to send us. It's usually faster and cheaper than waiting for a new key from the dealer.</p>
-<p>If you've lost <strong>every</strong> key, the options depend on your car's make, model and year. Call or WhatsApp {PHONE} with the details and we'll tell you honestly what's possible.</p>
+<p>If you still have one working key, this is the best time to get a spare made. We clone car key fobs, remote and smart (keyless), copying your working key so you have a backup. See <a href="~/car-key-duplicate/">car key duplication</a> for prices and what to send us. It's usually faster and cheaper than waiting for a new key from the dealer.</p>
+<p>If you've lost <strong>every</strong> key, a new one programmed to the car is usually the dealer's job. Call or WhatsApp {PHONE} with the make, model and year and we'll tell you honestly what's possible.</p>
 
 <h2>4. Think about security</h2>
 <p>If your key might have been stolen along with something showing where you live or park, such as your IC, a parking label or your house keys, be cautious. Park somewhere secure, and consider changing your home locks if house keys went missing too. See <a href="~/lock-replacement/">lock replacement</a>.</p>
 
-<h2>Dealer or locksmith?</h2>
-<ul>
-<li><strong>Dealer:</strong> genuine new keys, but it can take time and usually costs more.</li>
-<li><strong>Locksmith cloning:</strong> a copy of your working key, often done quickly. Ideal for a spare.</li>
-</ul>
+<h2>Car key replacement: dealer or locksmith?</h2>
+<table class="price-table info-table"><thead><tr><th scope="col"></th><th scope="col">Dealer</th><th scope="col">Locksmith cloning</th></tr></thead><tbody>
+<tr><td>You have one working key</td><td>Yes</td><td>Yes: copied from your working key</td></tr>
+<tr><td>Every key is lost</td><td>Yes, usually the only route</td><td>Usually no, but we can open the car</td></tr>
+<tr><td>Cost</td><td>Usually more</td><td>{P_FOB} with us</td></tr>
+<tr><td>Time</td><td>Can take a while</td><td>A few minutes to a few hours</td></tr>
+</tbody></table>
 <p>Either way, you'll need to show that the car is yours, for example your NRIC and the vehicle log card on OneMotoring.</p>
 
 <h2>Brands we work with</h2>

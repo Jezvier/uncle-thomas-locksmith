@@ -435,7 +435,7 @@ def build(x):
 <p><strong>The short answer:</strong> {_strip(b["power"])}</p>
 <h2>{n} {k}s in Singapore</h2>
 <p>{b["about"]}</p>
-{recent}
+{recent}{x["photo"](path) if path in C_.PHOTOS else ""}
 <h2>{n} {k} battery flat? How to open it from outside</h2>
 <p>{b["power"]}</p>
 <p>{b["key"]}</p>

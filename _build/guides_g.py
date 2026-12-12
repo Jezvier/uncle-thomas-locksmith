@@ -17,13 +17,14 @@ dict(
  card="Safe training, opening without drilling, ID checks, prices and red flags: what to check before anyone touches your safe.",
  body="""
 <p>Opening a safe is specialist work. Many locksmiths in Singapore are excellent at doors and digital locks but rarely open safes, and the quickest way for them to get one open is to drill it. The right safe locksmith (a <strong>safesmith</strong>) can often open the same safe without damage, so you keep using it. Here's what to check before you book anyone.</p>
+<p><strong>Need a safe opened now?</strong> Go to our <a href="~/safe-opening/">safe locksmith service in Singapore</a>: from {P_SAFE}, 24/7, priced from photos before we come.</p>
 
 <h2>1. Ask about safe training, not just locksmithing</h2>
 <p>Safes are a separate trade from door locks. Ask the locksmith where they learned to open safes, how long they've been doing it, and what kinds of safes they open most.</p>
 <p>Uncle Thomas has been a locksmith since 1998. In 1999 he went to a locksmith convention in Los Angeles and took the Fundamentals of Locksmithing course with ALOA (the Associated Locksmiths of America, now the ALOA Security Professionals Association, the long-running US locksmith trade body), plus classes with its safe and vault arm, SAVTA (the Safe and Vault Technicians Association), in opening safe combination locks and in servicing and troubleshooting problem locks. He has opened safes for homes, offices, pawnshops, banks and government ministries, on ships and overseas. See <a href="~/about/">his story</a>.</p>
 
 <h2>2. Ask whether they'll try to open it without damage first</h2>
-<p>A good safesmith uses the least damaging method that will work, and tells you which one before starting:</p>
+<p>A good safe locksmith uses the least damaging method that will work, and tells you which one before starting:</p>
 <ul>
 <li><strong>Electronic keypad safes</strong> often just need power or the override route. A dead battery is the most common reason they won't open. See <a href="~/guides/safe-box-battery-dead/">safe box battery dead</a>.</li>
 <li><strong>Mechanical combination dials</strong> can often be opened by <strong>manipulation</strong>: working the lock by feel and sound until it opens, with no drilling and no damage. Uncle Thomas is trained in manipulating the Group 2M combination locks found on many home and office safes.</li>
@@ -32,7 +33,7 @@ dict(
 <p>If someone says they'll drill before they've even seen photos of the safe, ask why.</p>
 
 <h2>3. Check that they check you</h2>
-<p>A trustworthy safesmith won't open a safe without proof that it's yours. Expect to show your NRIC or other ID with the address, or for a business safe, authorisation from the owner or a director. It can feel like a hassle when you're stressed, but a locksmith who skips this would open anyone's safe, including yours.</p>
+<p>A trustworthy safe locksmith won't open a safe without proof that it's yours. Expect to show your NRIC or other ID with the address, or for a business safe, authorisation from the owner or a director. It can feel like a hassle when you're stressed, but a locksmith who skips this would open anyone's safe, including yours.</p>
 
 <h2>4. Get the price before they start</h2>
 <p>Safe jobs are usually priced per safe, because the work depends on the safe's make, size, lock type and condition. With Uncle Thomas, safe opening starts from {P_SAFE}. A job can take anywhere from 5 minutes to 5 hours. Send clear photos of the safe, the lock and any brand label on WhatsApp, and you should get an honest estimate, including whether drilling is likely, before anyone sets off. For general price ranges, see <a href="~/guides/locksmith-cost-singapore/">how much a locksmith costs in Singapore</a>.</p>

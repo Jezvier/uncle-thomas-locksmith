@@ -25,10 +25,10 @@ SAFE_SERVICES = [
 # ----------------------------------------------------------------------
 dict(
  path="safe-combination-change/", short="Safe combination & lock change", icon="keypad",
- card="Staff left, moved house or bought a used safe? New combination or a new safe lock, set by a safesmith.",
+ card="Staff left, moved house or bought a used safe? New combination or a new safe lock, set by a safe locksmith.",
  title="Safe Combination Change & Safe Lock Replacement Singapore",
  title_exp="Safe Combination Change Singapore | Safe Lock Replacement",
- desc="Change your safe combination or replace a faulty safe lock in Singapore. Dial, keypad and key safes, homes and businesses. US-trained safesmith. Call 9224 9224.",
+ desc="Change your safe combination or replace a faulty safe lock in Singapore. Dial, keypad and key safes, homes and businesses. US-trained locksmith. Call 9224 9224.",
  h1="Safe Combination Change and Safe Lock Replacement",
  sub="Someone who knew the code has left, you've bought a second-hand safe, or the keypad is failing. Uncle Thomas, who trained in safe opening in the USA (ALOA and SAVTA), changes combinations and replaces safe locks on all types of safe.",
  badges=["All safe types", "Homes & businesses", "Invoices for companies"],
@@ -48,7 +48,7 @@ dict(
 <h2>Combination changes by safe type</h2>
 <table class="price-table info-table"><thead><tr><th scope="col">Safe type</th><th scope="col">What a combination change involves</th></tr></thead><tbody>
 <tr><td>Electronic keypad safe</td><td>Usually set from the keypad with the current code or a manager code. We also check the batteries and the override key, so the new code doesn't fail you next month.</td></tr>
-<tr><td>Mechanical dial safe</td><td>The lock's wheels are reset to new numbers with a change key, then tested several times with the door open. Done wrongly, this is how people lock themselves out, so it's a safesmith's job.</td></tr>
+<tr><td>Mechanical dial safe</td><td>The lock's wheels are reset to new numbers with a change key, then tested several times with the door open. Done wrongly, this is how people lock themselves out, so it's a safe locksmith's job.</td></tr>
 <tr><td>Key safe</td><td>Keys can't be "re-coded". If keys are missing, the lock is replaced and you get new keys.</td></tr>
 <tr><td>Dual-control safe (code plus key, or two codes)</td><td>Each code holder sets their own part. Common in offices and shops, so no single person can open the safe alone.</td></tr>
 </tbody></table>
@@ -69,7 +69,7 @@ dict(
 """ + _MORE_SAFE,
  faqs=[
   ("How often should I change my safe combination?", "Whenever someone who knew it no longer needs it: a staff member leaving, a move, or a shared code. Businesses often also change it on a fixed schedule, such as once a year."),
-  ("Can I change a dial safe combination myself?", "It's possible with the change key and the manufacturer's instructions, but a mistake can lock you out of the safe. If you're not confident, ask a safesmith to do it with the door open."),
+  ("Can I change a dial safe combination myself?", "It's possible with the change key and the manufacturer's instructions, but a mistake can lock you out of the safe. If you're not confident, ask a safe locksmith to do it with the door open."),
   ("My safe keypad is faulty. Do I need a new safe?", "Usually not. The faulty keypad or lock can often be replaced, so you keep the safe. For small, light safes, a new safe can sometimes cost less, and we'll tell you if so."),
   ("Do you change combinations for business safes?", "Yes, for offices, shops and other businesses. We need authorisation from the business, and we can issue an invoice to the company."),
   ("How much does a safe combination change cost?", "It depends on the safe and lock type, so it's quoted per job. WhatsApp a photo to {PHONE} for a price before we come."),
@@ -81,7 +81,7 @@ dict(
  card="Not sure which safe to buy? Independent advice on the right one, then installed and fixed down properly.",
  title="Safe Installation Singapore | Independent Advice & Bolt-Down",
  title_exp="Safe Installation Singapore | Safe Advice & Bolt-Down Fixing",
- desc="Buying a safe in Singapore? A US-trained safesmith tells you which safe to buy (we don't sell safes, so the advice is independent) and installs it properly.",
+ desc="Buying a safe in Singapore? A US-trained locksmith tells you which safe to buy (we don't sell safes, so the advice is independent) and installs it properly.",
  h1="Safe Installation and Advice in Singapore",
  sub="Uncle Thomas has opened safes of every type for {YEARS}+ years, so he knows which ones hold up. He'll tell you which safe suits what you're protecting, and install it properly. We don't sell safes, so the advice is independent.",
  badges=["Independent advice", "Homes & businesses", "Installed properly"],
@@ -131,7 +131,7 @@ dict(
  title_exp="Commercial Safe Locksmith Singapore | Offices, Banks, Shops",
  desc="Safe opening, code changes, new locks and safe installation for Singapore offices, shops, pawnshops, banks and government agencies. Invoices issued.",
  h1="Safe Services for Businesses in Singapore",
- sub="Uncle Thomas has worked on safes for commercial offices, pawnshops, banks and government ministries. One safesmith for opening, combination changes, new locks and new safes, with invoices for your accounts team.",
+ sub="Uncle Thomas has worked on safes for commercial offices, pawnshops, banks and government ministries. One safe locksmith for opening, combination changes, new locks and new safes, with invoices for your accounts team.",
  badges=["Offices, banks & pawnshops", "Invoices issued", "24/7, discreet"],
  body="""
 <p><strong>The short answer:</strong> when a business safe won't open, the cost is usually the downtime: cash you can't bank, documents you can't reach, a counter you can't open. Uncle Thomas trained in safe opening in the USA (ALOA and SAVTA) and has worked for commercial offices, pawnshops, banks and government ministries, and he's available 24/7, including before opening hours and after closing.</p>
@@ -194,12 +194,12 @@ dict(
  card="In-room guest safes for hotels, serviced apartments and ships: emergency opening, lost service codes, failed locks.",
  title="Hotel Safe Opening Singapore | Guest Safes & Master Codes",
  title_exp="Hotel Safe Opening Singapore | Guest Safe Locked, 24/7",
- desc="Guest safe locked and your service tool or master code can't open it? A US-trained safesmith opens hotel and serviced apartment safes 24/7. Invoices issued.",
+ desc="Guest safe locked and your service tool or master code can't open it? A US-trained locksmith opens hotel and serviced apartment safes 24/7. Invoices issued.",
  h1="Hotel Safe Opening in Singapore",
  sub="For hotels, serviced apartments and ships: when an in-room guest safe won't open and your own emergency tool can't help, Uncle Thomas can. 24/7, discreet, with invoices for your accounts team.",
  badges=["Guest safes, all brands", "24/7, discreet", "Invoices issued"],
  body="""
-<p><strong>The short answer:</strong> most hotel guest safes can be opened by the hotel itself, with a management code, a handheld emergency unit or an override key. When that fails, because the tool is missing or flat, the codes left with a former staff member, or the lock itself has failed, you need a safesmith. Uncle Thomas trained in the USA with ALOA and SAVTA, opens all safe types, and has opened guest safes for many hotels over the years, as well as safes on board ships and cruise liners.</p>
+<p><strong>The short answer:</strong> most hotel guest safes can be opened by the hotel itself, with a management code, a handheld emergency unit or an override key. When that fails, because the tool is missing or flat, the codes left with a former staff member, or the lock itself has failed, you need a safe locksmith. Uncle Thomas trained in the USA with ALOA and SAVTA, opens all safe types, and has opened guest safes for many hotels over the years, as well as safes on board ships and cruise liners.</p>
 
 <h2>How hotel safes are normally opened</h2>
 <p>In-room safes are built so the hotel can open them when a guest can't:</p>
@@ -210,7 +210,7 @@ dict(
 </ul>
 <p>Most hotel safes also keep an <strong>audit trail</strong>: the Elsafe Infinity records 500 events, including when the safe was opened and by whom. That record matters if a guest disputes what was in the safe, so read it before anything else is done.</p>
 
-<h2>When to call a safesmith</h2>
+<h2>When to call a safe locksmith</h2>
 <table class="price-table info-table"><thead><tr><th scope="col">What's happened</th><th scope="col">What we do</th></tr></thead><tbody>
 <tr><td>The emergency unit or service tool is lost, broken or flat</td><td>Open the safe for you, so the guest isn't kept waiting.</td></tr>
 <tr><td>Management or service codes left with a former staff member, or the previous operator</td><td>Open the safe; where the model allows, help you get codes and access back under your control.</td></tr>

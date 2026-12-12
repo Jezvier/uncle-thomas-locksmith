@@ -132,22 +132,39 @@ dict(
 dict(
  path="car-key-duplicate/", short="Car key duplicate", icon="car",
  card="Down to one car key? We clone a spare key fob for all major car brands from your working key.",
- title="Car Key Fob Duplicate Singapore | Spare Remote Key Cloning",
+ title="Car Key Duplicate Singapore | Spare Key Fob From S$100",
  title_exp="Car Key Duplicate & Spare Key Fob Singapore | All Brands",
- desc="Need a duplicate car key fob in Singapore? We clone remote key fobs for all major brands from your working key, after an ID check. We don't cut metal keys.",
- h1="Car Key Fob Duplicate: Spare Remote Key Cloning in Singapore",
+ desc="Need a car key duplicate in Singapore? We clone remote and smart key fobs for all major brands from your working key, S$100–S$1,000. WhatsApp a photo.",
+ h1="Car Key Duplicate in Singapore: Spare Key Fob Cloning",
  sub="Bought a used car with one key, or worried about losing your only fob? Uncle Thomas clones a spare key fob from your working key, for all major car brands, without a trip to the dealer.",
  badges=["All major brands", "Remote and smart keys", "S$100–S$1,000"],
  body="""
 <p><strong>The short answer:</strong> if you still have one working key, remote or smart (keyless), we can clone a spare key fob for all major car brands. Cloning costs S$100–S$1,000 depending on the car and takes from a few minutes to a few hours. WhatsApp {PHONE} the car's make, model, year and a photo of your key, and we'll confirm and quote before you book.</p>
 
-<h2>Duplicate vs replacement: which do you need?</h2>
+<h2>Car key duplicate or car key replacement?</h2>
+<p>A <strong>duplicate</strong> is copied from a key that still works. A <strong>replacement</strong> for a car with no working key has to be programmed to the car from scratch, which is usually the dealer's job.</p>
 <table class="price-table info-table"><thead><tr><th scope="col">Your situation</th><th scope="col">What you need</th><th scope="col">Who can help</th></tr></thead><tbody>
-<tr><td>You have one working key (remote or smart) and want a spare</td><td>A duplicate (cloned) key fob</td><td>Us: we clone it from your working key.</td></tr>
-<tr><td>You've lost every key</td><td>A new key programmed to the car</td><td>Usually the dealer: we clone from a working key.</td></tr>
-<tr><td>Your key works but the remote buttons don't</td><td>Usually just a new battery</td><td>See <a href="~/guides/car-key-fob-not-working/">key fob not working</a>.</td></tr>
-<tr><td>Every key is lost or dead</td><td>A replacement key programmed to the car</td><td>Usually the dealer. If you're locked out meanwhile, we can open the car.</td></tr>
+<tr><td>One working key, and you want a spare</td><td>A duplicate (cloned) key fob</td><td>Us: we clone it from your working key.</td></tr>
+<tr><td>Lost one of two keys</td><td>A duplicate of the one you still have</td><td>Us. If the lost key may have been stolen, ask your dealer about removing it from the car too.</td></tr>
+<tr><td>Every key is lost or dead</td><td>A new key programmed to the car</td><td>Usually the dealer. If you're locked out meanwhile, we can <a href="~/car-locksmith/">open the car</a>.</td></tr>
+<tr><td>The key works but its buttons don't</td><td>Usually just a new battery</td><td>See <a href="~/guides/car-key-fob-not-working/">key fob not working</a>.</td></tr>
 </tbody></table>
+
+<h2>How much does it cost to duplicate a car key?</h2>
+<p>Duplicating a car key fob costs <strong>{P_FOB}</strong>, depending on:</p>
+<ul>
+<li><strong>The type of key:</strong> a remote key, or a smart (keyless) key for a push-start car.</li>
+<li><strong>The make, model and year</strong> of your car.</li>
+</ul>
+<p>Send us a photo of the key first and we'll give you the exact price before you book. See <a href="~/prices/">all prices</a>.</p>
+
+<h2>How car key duplication works</h2>
+<ol>
+<li><strong>WhatsApp {PHONE}</strong> the car's make, model and year, with a photo of the key (front and back).</li>
+<li><strong>We confirm</strong> that we can clone it, and the price.</li>
+<li><strong>We meet you and the car,</strong> and check your NRIC against the log card on OneMotoring.</li>
+<li><strong>We clone the fob from your working key.</strong> It takes from a few minutes to a few hours, depending on the car.</li>
+</ol>
 
 <h2>Why get a spare now</h2>
 <ul>
@@ -172,7 +189,7 @@ dict(
 """,
  faqs=[
   ("Can you duplicate a car key in Singapore without going to the dealer?", "Yes, if you have a working key. We clone key fobs for all major car brands after checking your NRIC against the log card on OneMotoring."),
-  ("How much is a spare car key in Singapore?", "It depends on the make, model and key type, so it's quoted per car. WhatsApp {PHONE} the details and a photo of the key."),
+  ("How much is a spare car key in Singapore?", "A cloned key fob costs {P_FOB}, depending on the make, model and key type. WhatsApp {PHONE} the details and a photo of the key for the exact price."),
   ("I lost all my car keys. Can you make a new one?", "We clone from a working key. If every key is lost, the dealer is usually the route. If you're locked out meanwhile, we can open the car without damage."),
   ("Which car brands can you clone keys for?", "All major car brands. Send us the make, model, year and a photo of the key to confirm."),
   ("Do you cut house keys?", "No. Car key fob cloning is our only key service. For lost house keys, we replace the lock."),
@@ -254,6 +271,12 @@ dict(
  body="""
 <p><strong>The short answer:</strong> WhatsApp {PHONE} a photo of the padlock and where it's fitted. We'll check it's yours, then open it or cut it off, and can fit a new padlock or lock if you need one.</p>
 
+<h2 id="yale-padlock">"It must be cut": the Yale padlock we opened instead</h2>
+<p>A customer near Lucky View, in Bedok, needed a Yale padlock opened on her gate, so she rang a few locksmiths. Most told her it had to be cut. A few said they could try picking it, but with no guarantee, and it would be $50 more if it needed cutting after all. That sounded ridiculous to her.</p>
+<p>Then she found Uncle Thomas. He told her, with confidence, that he could do it, and he did. The padlock came open without being cut.</p>
+<!-- PHOTOS HERE -->
+<p>Not every padlock can be picked, and a rusted or damaged one may still need cutting. But it's worth sending a photo to {PHONE} before you agree to have yours cut.</p>
+
 <h2>Padlocks we deal with</h2>
 <ul>
 <li><strong>HDB gate padlocks</strong> and padlocks on gate hasps.</li>
@@ -275,6 +298,7 @@ dict(
 """,
  faqs=[
   ("Can you cut a padlock off my HDB gate?", "Yes, after checking proof that you live there. We open it without damage where we can, or cut it off."),
+  ("Other locksmiths say my padlock must be cut. Is that always true?", "No. Some padlocks can be opened without cutting, like the Yale padlock in the story above. It depends on the model and its condition, so send a photo to {PHONE} and Uncle Thomas will tell you what he thinks and the price."),
   ("I forgot my combination padlock code. Can you open it?", "Yes. We open or remove combination padlocks once we've confirmed they're yours."),
   ("Can every padlock be cut?", "Most can, but closed-shackle, disc and hardened padlocks need specialist tools. We agree the approach and price first."),
   ("How much does padlock cutting cost?", "It depends on the padlock and where it's fitted. Send a photo to {PHONE} for a price before we come."),

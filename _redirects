@@ -17,10 +17,19 @@
 /post/*                                     /guides/                           301
 /service-page/*                             /services/                         301
 /services-1                                 /services/                         301
-/apple-touch-icon.png                       /assets/img/apple-touch-icon-v4.png 301
-/apple-touch-icon-precomposed.png           /assets/img/apple-touch-icon-v4.png 301
+/apple-touch-icon.png                       /assets/img/apple-touch-icon-v5.png 301
+/apple-touch-icon-precomposed.png           /assets/img/apple-touch-icon-v5.png 301
 /areas/jurong                                /areas/                            301
 /areas/jurong/                               /areas/                            301
+
+# Red logo files (Nov-Dec 2026) that other sites and apps may have saved -> yellow versions
+/assets/img/og-v4.jpg                        /assets/img/og-v5.jpg 301
+/assets/img/logo-badge-v4-640.jpg            /assets/img/logo-badge-v5-640.jpg 301
+/assets/img/favicon-v4.ico                   /assets/img/favicon-v5.ico 301
+/assets/img/favicon-v4-32.png                /assets/img/favicon-v5-32.png 301
+/assets/img/apple-touch-icon-v4.png          /assets/img/apple-touch-icon-v5.png 301
+/assets/img/icon-v4-192.png                  /assets/img/icon-v5-192.png 301
+/assets/img/icon-v4-512.png                  /assets/img/icon-v5-512.png 301
 
 # Short review link for WhatsApp/QR after each job: singapore-locksmiths.com/review
 /review    https://search.google.com/local/writereview?placeid=ChIJW1IOQGYX2jERKiFMX6nMhjk    302

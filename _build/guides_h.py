@@ -55,11 +55,11 @@ dict(
 <li><strong>Keep the paperwork.</strong> Keep the locksmith's invoice and the list of contents with the estate papers.</li>
 </ul>
 
-<h2>What a safesmith will ask for</h2>
-<p>A trustworthy safesmith won't open anyone's safe without checking who's asking. Uncle Thomas checks NRIC, Singpass or other ID before every job. For a safe that belonged to someone who has passed away, expect to show your ID and documents linking you to the deceased and the home, such as the death certificate, the will, a grant, or proof that you live there. Requirements depend on the situation, so <strong>WhatsApp us first</strong>. We'll tell you exactly what we need before anyone travels.</p>
+<h2>What a safe locksmith will ask for</h2>
+<p>A trustworthy safe locksmith won't open anyone's safe without checking who's asking. Uncle Thomas checks NRIC, Singpass or other ID before every job. For a safe that belonged to someone who has passed away, expect to show your ID and documents linking you to the deceased and the home, such as the death certificate, the will, a grant, or proof that you live there. Requirements depend on the situation, so <strong>WhatsApp us first</strong>. We'll tell you exactly what we need before anyone travels.</p>
 
 <h2>Will the safe be damaged?</h2>
-<p>Not always. Electronic safes often just need power or the override route. Many mechanical combination dials can be opened without damage by a trained safesmith. A safe whose lock has failed usually needs precise drilling, but it can often be repaired and used again. See <a href="~/guides/safe-drilling-explained/">does my safe need drilling?</a> We'll explain the method and the price before we start, so the family can agree to it.</p>
+<p>Not always. Electronic safes often just need power or the override route. Many mechanical combination dials can be opened without damage by a trained safe locksmith. A safe whose lock has failed usually needs precise drilling, but it can often be repaired and used again. See <a href="~/guides/safe-drilling-explained/">does my safe need drilling?</a> We'll explain the method and the price before we start, so the family can agree to it.</p>
 
 <h2>After it's open</h2>
 <ul>

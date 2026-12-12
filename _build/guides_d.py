@@ -14,7 +14,7 @@ dict(
  slug="keys-locked-in-car",
  short="Keys locked in car",
  title="Keys Locked in Car in Singapore? What to Do Now (2026)",
- desc="Locked your keys in the car in Singapore? What to check first, when to call 995, what not to try, and and how a locksmith opens it without damage.",
+ desc="Locked your keys in the car in Singapore? What to check first, when to call 995, what not to try, and how a locksmith opens it without damage.",
  h1="Locked Your Keys in the Car? What to Do in Singapore",
  card="Someone inside? Call 995. Everyone safe? Two quick checks, what never to try, and how to get back in without a scratch.",
  body="""

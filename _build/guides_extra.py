@@ -16,14 +16,14 @@ EXTRA = {
 """,
 "forgot-safe-combination": """
 <h2>How professional safe opening works</h2>
-<p>Every safe job starts with an assessment: the make, model, lock type, condition and what's already been tried. From there, a safesmith chooses the least damaging method that will work.</p>
+<p>Every safe job starts with an assessment: the make, model, lock type, condition and what's already been tried. From there, a safe locksmith chooses the least damaging method that will work.</p>
 <ul>
 <li><strong>Power and override first.</strong> For electronic safes, external power and override keys solve many cases.</li>
 <li><strong>Manufacturer routes.</strong> Some brands have reset procedures for verified owners.</li>
-<li><strong>Non-destructive techniques.</strong> Many locks can be opened by skilled, non-destructive methods — the core of safesmith training.</li>
-<li><strong>Controlled, minimal entry as a last resort.</strong> If a lock has failed completely, a trained safesmith knows where the safe can be opened with the least damage, and how to restore or replace the lock afterwards.</li>
+<li><strong>Non-destructive techniques.</strong> Many locks can be opened by skilled, non-destructive methods — the core of safe locksmith training.</li>
+<li><strong>Controlled, minimal entry as a last resort.</strong> If a lock has failed completely, a trained safe locksmith knows where the safe can be opened with the least damage, and how to restore or replace the lock afterwards.</li>
 </ul>
-<p>Throughout, a good safesmith tells you what they plan to do and what it will cost before starting.</p>
+<p>Throughout, a good safe locksmith tells you what they plan to do and what it will cost before starting.</p>
 <h2>Business safes: who can authorise opening?</h2>
 <p>For a company safe, we need authorisation from someone who can speak for the business — typically a director, owner or manager — and we may ask for company details. For safes on vessels, authorisation comes from the vessel's owner or operator. This protects the business and everyone involved, and jobs are handled discreetly.</p>
 """,
@@ -144,7 +144,7 @@ EXTRA = {
 TAKEAWAYS = {
 "locked-out-of-hdb-flat": ["If anyone inside may be in danger, call 995 first.", "Check whether it's the gate, the door or a digital lock that's stopping you.", "Don't force the door — it turns a quick opening into a replacement.", "Ask the locksmith for the total price before they set off, and have proof of residence ready."],
 "digital-lock-battery-dead": ["A flat battery is the most common cause — try the emergency power point (9V or USB on many models).", "Use the mechanical backup key if your lock has one.", "Check privacy/double-lock mode and wrong-code time-outs.", "Don't force the handle; call a locksmith who works with digital locks."],
-"forgot-safe-combination": ["Try fresh batteries and the override key first.", "Contact the manufacturer with the serial number and receipt.", "Never drill or pry a safe yourself — relockers can make it much harder to open.", "A trained safesmith can usually open a safe with minimal damage."],
+"forgot-safe-combination": ["Try fresh batteries and the override key first.", "Contact the manufacturer with the serial number and receipt.", "Never drill or pry a safe yourself — relockers can make it much harder to open.", "A trained safe locksmith can usually open a safe with minimal damage."],
 "how-to-choose-a-locksmith": ["Get the total price before anyone sets off.", "Be wary of very low advertised prices.", "A locksmith who checks your ID is a good sign.", "Ask about damage-free entry, a warranty and a receipt."],
 "police-scdf-open-door": ["Life at risk, fire or gas: call 995.", "Crime or a threat: call 999.", "Everyone safe, just locked out: call a locksmith.", "If unsure about someone's safety, call 995 first."],
 "landlord-tenant-lock-change": ["Check the tenancy agreement first — it usually covers locks, keys and access.", "Tenants should get written consent before changing locks.", "Landlords should change cylinders between tenants.", "Tenants can get help with lockouts by showing proof of residence."],

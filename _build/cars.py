@@ -228,12 +228,18 @@ def links_html():
     return f'<ul class="link-pills">{pills}</ul>'
 
 
+TITLE_OVERRIDE = {"Mercedes-Benz": "Mercedes-Benz Locksmith Singapore | Car Unlocking & Key Fob",
+                  "BMW": "BMW Locksmith Singapore | Car Unlocking & Spare Key Fob"}
+
+
 def build(x):
     for b in BRANDS:
         n = b["name"]
         path = f"car-locksmith/{b['slug']}/"
         crumbs = [("Home", ""), ("Services", "services/"), ("Car locksmith", "car-locksmith/"), (n, path)]
-        title = next(t for t in (f"{n} Key Fob Battery, Spare Key & Locked Keys in Car",
+        # 12 Dec 2026: lead with unlocking (owner: car keys are a small sideline). Singapore searches for these two are "car key" and "key fob replacement" (Search Console),
+        # not battery help. Changed on two pages first; compare with the other 20 before rolling out.
+        title = TITLE_OVERRIDE.get(n) or next(t for t in (f"{n} Key Fob Battery, Spare Key & Locked Keys in Car",
                                  f"{n} Key Fob, Spare Key & Locked Keys | Singapore",
                                  f"{n} Key Fob & Car Lockout Help Singapore") if len(t) <= 60)
         desc = (f"{n} key fob battery dead or not working, need a spare key, or keys locked in the car? What to try, "
@@ -253,19 +259,19 @@ def build(x):
                 f'''<section class="section"><div class="container narrow prose">
 <h2>{n} cars in Singapore</h2>
 <p>{b["about"]} We work on {n} models including the {b["models"]}.</p>
-{recent}<h2>A typical {n} call</h2>
+{recent}{x["photo"](path) if path in C.PHOTOS else ""}<h2>A typical {n} call</h2>
 <p>This is the kind of {n} call we often get: {SCENARIO.get(n, "")}</p>
 <h2>What's different about {n} keys</h2>
 <p>{FEATURE.get(n, "")} {b["keys"]}</p>
 <h2>{n} key fob battery dead? How to get in and start</h2>
 <ol><li><strong>Get in:</strong> {DEADFOB[n]["open"]}</li><li><strong>Start the car:</strong> {DEADFOB[n]["start"]}</li></ol>
 <p>Steps vary by year: your handbook has the exact ones. Fob still dead after a new battery? See <a href="~/guides/car-key-fob-not-working/">key fob not working</a>.</p>
-<h2>{n} lockout or spare key: prices</h2>
-<p>Lockouts from {{P_CAR}}, opened without damage (what to do first: <a href="~/guides/keys-locked-in-car/">keys locked in the car</a>). Spare {n} key fobs (remote or smart) are cloned from a working key for {{P_FOB}}: see <a href="~/car-key-duplicate/">spare key fob cloning</a>.</p>
+<h2>{n} car unlocking and spare key prices</h2>
+<p>Lockouts from {{P_CAR}}, opened without damage (what to do first: <a href="~/guides/keys-locked-in-car/">keys locked in the car</a>). A spare or replacement {n} key fob (remote or smart) is cloned from a working key for {{P_FOB}}: see <a href="~/car-key-duplicate/">car key duplicate</a>. No working key left? That's usually one for the dealer.</p>
 {brand_extra.sections_html("car", n)}<h2>Tips for {n} owners</h2>
 <ul>{"".join(f"<li>{t}</li>" for t in b["tips"])}</ul>
 <p>Independent locksmith, not affiliated with {n}. <a href="~/prices/">All prices</a>.</p>{_sources_html(n)}
-<p>Related: {others} · <a href="~/car-key-duplicate/">spare key fob cloning</a> · <a href="~/car-locksmith/">all car brands</a></p>
+<p>Related: {others} · <a href="~/car-key-duplicate/">spare key fob cloning</a> · <a href="~/car-locksmith/">car locksmith for all brands</a></p>
 </div></section>
 <section class="section section-alt"><div class="container narrow">{x["faq_html"](faqs, f"{n} Locksmith FAQs")}</div></section>''' +
                 x["cta_band"](f"Locked Out of Your {n}?"))

@@ -139,16 +139,16 @@ dict(
   ("How long do digital lock batteries last?", "Typically several months to about a year, depending on the lock and how often it's used. Replace them as soon as the low-battery warning appears."),
   ("Will a flat battery reset my codes?", "Usually not — most locks keep their codes when the batteries run out. Check your lock's manual to be sure."),
   ("Can I use any 9V battery for emergency power?", "Usually yes, if your lock uses 9V emergency power. Hold it firmly to the contacts. If your model uses USB, a power bank and the right cable will work."),
-  ("Do you repair digital locks?", "No. We open faulty digital locks and can replace them with a new lock covered by our no-expiry warranty."),
+  ("Do you repair digital locks?", "It depends on the lock and the fault: send a photo and we'll quote. If a repair isn't worth it, we replace the lock, with a no-expiry warranty."),
  ],
 ),
 # ---------------------------------------------------------------------------
 dict(
  slug="forgot-safe-combination", short="Forgot safe combination",
  title="Safe Box Forgot Password or Combination? What to Do (SG)",
- desc="Forgot your safe box password, code or combination? A US-trained safesmith explains what to try first, how to reset it, what not to do, and when to call.",
+ desc="Forgot your safe box password, code or combination? A US-trained safe locksmith explains what to try first, how to reset it, what not to do, and when to call.",
  h1="Forgot Your Safe Box Password or Combination? What to Do",
- card="Lost the code or key to your safe? What to try, what not to do, and how a safesmith helps.",
+ card="Lost the code or key to your safe? What to try, what not to do, and how a safe locksmith helps.",
  body="""
 <p>Forgetting a safe code happens more often than you'd think — after a long holiday, after inheriting a safe, when the person who set it has left the company, or when an electronic keypad suddenly stops accepting a code you're sure is right. Here's what Uncle Thomas, who trained in safe opening in the USA (ALOA and SAVTA) and has opened safes on ships and across Asia, suggests you do.</p>
 
@@ -184,8 +184,8 @@ dict(
 <li>cost far more to fix than a professional opening would have.</li>
 </ul>
 
-<h2>6. Call a safesmith</h2>
-<p>A trained safesmith can usually open a safe with minimal damage, using methods matched to the lock type. Safes are a specialist field, so ask any locksmith what safe training they have. Uncle Thomas trained in the USA in 1999 with ALOA and SAVTA, including SAVTA's classes in opening safe combination locks, and has since been called to open safes for multinational companies, on board ships and cruise liners, and in Thailand, Malaysia, China and Hong Kong. See <a href="~/safe-opening/">safe opening in Singapore</a>, and if you're worried about damage, read <a href="~/guides/safe-drilling-explained/">does my safe need drilling?</a></p>
+<h2>6. Call a safe locksmith</h2>
+<p>A trained safe locksmith can usually open a safe with minimal damage, using methods matched to the lock type. Safes are a specialist field, so ask any locksmith what safe training they have. Uncle Thomas trained in the USA in 1999 with ALOA and SAVTA, including SAVTA's classes in opening safe combination locks, and has since been called to open safes for multinational companies, on board ships and cruise liners, and in Thailand, Malaysia, China and Hong Kong. See <a href="~/safe-opening/">safe opening in Singapore</a>, and if you're worried about damage, read <a href="~/guides/safe-drilling-explained/">does my safe need drilling?</a></p>
 
 <h2>What to have ready</h2>
 <ul>
@@ -209,7 +209,7 @@ dict(
 <div class="callout navy"><p><strong>Need a safe opened?</strong> WhatsApp a photo to {PHONE}. Discreet service, 24/7.</p></div>
 """,
  faqs=[
-  ("Can a safe be opened without damaging it?", "Often, yes — it depends on the safe and the fault. A trained safesmith will explain the method before starting."),
+  ("Can a safe be opened without damaging it?", "Often, yes — it depends on the safe and the fault. A trained safe locksmith will explain the method before starting."),
   ("How much does safe opening cost in Singapore?", "With us, from {P_SAFE}. The exact price depends on the make, size and lock type, so send a photo and we'll confirm it before we come."),
   ("I inherited a safe and no one knows the code. Can you open it?", "Yes, with proof that you have the right to open it — for example, documents showing you're the executor or owner of the property."),
   ("Do you open hotel or ship safes?", "Yes, with authorisation from the operator. Uncle Thomas has opened safes on ships and cruise liners."),

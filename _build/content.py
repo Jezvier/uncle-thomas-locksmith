@@ -22,14 +22,18 @@ SERVICES = [
 dict(
  path="emergency-locksmith/", short="Emergency lockout", icon="door",
  card="Locked out of your HDB, condo, house or office? We get you back in — damage-free wherever possible.",
- title="Emergency Locksmith Singapore 24/7 | Trusted Since 1998",
- title_exp="Emergency Locksmith Singapore 24/7 | Trusted Since 1998",
- desc="Locked out? Uncle Thomas is Singapore's 24/7 emergency locksmith since 1998. HDB, condo, landed & office lockouts islandwide, damage-free first. Call 9224 9224.",
- h1="24/7 Emergency Locksmith in Singapore",
+ title="24 Hour Emergency Locksmith Singapore | Lockouts From S$70",
+ title_exp="24 Hour Emergency Locksmith Singapore | Lockouts From S$70",
+ desc="Locked out? 24 hour locksmith for HDB, condo, house and office lockouts, usually there in 25–30 min. Door opened without damage where possible. Call 9224 9224.",
+ h1="24 Hour Emergency Locksmith in Singapore",
  sub="Locked out of your home or office? Call Uncle Thomas — day or night, weekends and public holidays. We set off as soon as you call and open your door damage-free wherever possible.",
  badges=["Since 1998", "24/7 islandwide", "We check ID before opening"],
  body="""
-<h2>Locked out? Here's what happens when you call</h2>
+<p><strong>The short answer:</strong> call {PHONE} at any hour. We usually arrive in {ARRIVAL}, anywhere in Singapore. Opening a door starts from {P_LOCKOUT} between 9am and 6pm, and from {P_AFTERHOURS} at night, at weekends and on public holidays. You get the price before we set off.</p>
+
+<div class="callout"><p><strong>Child, elderly person or someone unwell locked inside?</strong> If they could be in danger, call 995 first, then us.</p></div>
+
+<h2>Locked out of your house or HDB flat? What happens when you call</h2>
 <ol>
 <li><strong>Call or WhatsApp {PHONE}.</strong> Tell us your address and what kind of lock it is. A photo of the lock on WhatsApp helps us bring the right tools.</li>
 <li><strong>Get a clear price first.</strong> We tell you the price before we set off, so there are no surprises at the door.</li>
@@ -37,15 +41,16 @@ dict(
 <li><strong>Quick ID check, then we open the door.</strong> We confirm you live there, then open the lock using damage-free methods wherever possible.</li>
 </ol>
 
-<h2>Lockouts we handle every day</h2>
+<h2>Door locked and cannot open? Lockouts we handle every day</h2>
 <ul>
-<li><strong>HDB flats</strong> — main doors, metal gates, room doors and toilet doors locked from the inside. See <a href="~/guides/room-door-locked-from-inside/">room or toilet door locked from inside</a>.</li>
+<li><strong>HDB flats</strong> — main doors, metal gates, and bedroom or toilet doors locked from the inside. See <a href="~/guides/room-door-locked-from-inside/">room or toilet door locked from inside</a>.</li>
 <li><strong>Condominiums</strong> — main doors, deadbolts and digital locks.</li>
 <li><strong>Landed homes</strong> — main doors, gates and back doors.</li>
 <li><strong>Offices and shops</strong> — office doors, glass doors, cabinets and roller shutters. See <a href="~/commercial-locksmith/">commercial locksmith</a>.</li>
 <li><strong>Key snapped in the lock?</strong> See <a href="~/broken-key-extraction/">broken key extraction</a>.</li>
 <li><strong>Digital lock or smart lock won't open?</strong> Flat battery, forgotten PIN or faulty keypad — see <a href="~/digital-lock-opening/">digital and smart lock opening</a>.</li>
-<li><strong>Keys locked in the car, or need a spare key fob?</strong> See <a href="~/car-locksmith/">car locksmith</a>.</li>
+<li><strong>Keys locked in the car?</strong> See <a href="~/car-locksmith/">car locksmith</a>.</li>
+<li><strong>Safe won't open?</strong> See <a href="~/safe-opening/">safe opening</a>.</li>
 </ul>
 
 <h2>Damage-free first</h2>
@@ -53,14 +58,15 @@ dict(
 
 <div class="callout"><p><strong>Why we ask for ID:</strong> {ID_POLICY} It protects you — a locksmith who opens any door without checking is a risk to everyone.</p></div>
 
-<h2>How much does an emergency locksmith cost in Singapore?</h2>
+<h2>How much does a locksmith charge to open a door?</h2>
 <p>An emergency lockout with Uncle Thomas starts from {P_LOCKOUT} between 9am and 6pm, and from {P_AFTERHOURS} after hours, at weekends and on public holidays. The final price depends on the lock type, the time of day and whether a part needs replacing. We always confirm it with you before we start, and the price we agree is the price you pay. See the <a href="~/prices/">price list</a>.</p>
 
-<h2>Islandwide, 24 hours a day</h2>
-<p>We cover every part of Singapore, from <a href="~/areas/woodlands/">Woodlands</a> to <a href="~/areas/tampines/">Tampines</a> and <a href="~/areas/cbd-orchard/">Orchard</a> to <a href="~/areas/toa-payoh/">Toa Payoh</a>. See <a href="~/areas/">all the areas we serve</a>.</p>
+<h2>A 24 hour locksmith near you</h2>
+<p>We don't have a shop for you to find: the locksmith comes to your door, day or night. We cover every part of Singapore, from <a href="~/areas/woodlands/">Woodlands</a> to <a href="~/areas/tampines/">Tampines</a> and <a href="~/areas/cbd-orchard/">Orchard</a> to <a href="~/areas/toa-payoh/">Toa Payoh</a>. See <a href="~/areas/">all the areas we serve</a>.</p>
 <p>Not locked out yet but worried? Read our guide: <a href="~/guides/locked-out-of-hdb-flat/">locked out of your HDB flat — what to do</a>.</p>
 """,
  faqs=[
+  ("Is there a locksmith open now, at night?", "Yes. We work 24 hours a day, including weekends and public holidays. Call or WhatsApp {PHONE} and we set off straight away."),
   ("How fast can an emergency locksmith reach me?", "We set off as soon as you call, 24/7, and usually arrive within 25–30 minutes. Far areas and heavy traffic can take longer, and we'll give you an honest estimate on the phone."),
   ("Will you damage my door?", "We use damage-free methods wherever possible, and most lockouts are opened without any damage. If a lock can't be opened cleanly, we explain the options and price before doing anything."),
   ("What do I need to show before you open the door?", "Proof that you live there — for example your NRIC with the address, a tenancy agreement or a utility bill. If your ID is locked inside, tell us when you call: we open the door and check it with you in person before we leave. This protects you and your home."),
@@ -72,10 +78,10 @@ dict(
 dict(
  path="digital-lock-opening/", short="Digital & smart lock opening", icon="keypad",
  card="Flat battery, forgotten PIN or faulty keypad? We open all digital lock and smart lock brands, 24/7.",
- title="Digital & Smart Lock Opening Singapore 24/7 | All Brands",
- title_exp="Digital & Smart Lock Opening Singapore | All Brands Since 1998",
+ title="Digital Locksmith Singapore | Digital & Smart Lock Opening",
+ title_exp="Digital Locksmith Singapore | Digital & Smart Lock Opening",
  desc="Locked out by your digital lock or smart lock? Flat battery, forgotten PIN or faulty keypad: Uncle Thomas opens all brands 24/7, damage-free. Call 9224 9224.",
- h1="Digital Lock or Smart Lock Won't Open? 24/7 Opening",
+ h1="Digital Lock Won't Open? 24/7 Digital Locksmith in Singapore",
  sub="Flat battery, forgotten PIN, dead keypad, an app that won't connect, or a lock that just won't respond: Uncle Thomas has developed his own damage-free techniques for opening digital locks and smart locks of every brand.",
  badges=["All brands", "Damage-free first", "24/7 islandwide"],
  body="""
@@ -97,8 +103,8 @@ dict(
 <p>Main door locks, gate locks, rim locks and mortise digital locks — on HDB flats, condos, landed homes and offices.</p>
 {BRAND_LINKS}
 
-<h2>Uncle Thomas's own digital and smart lock techniques</h2>
-<p>As Singapore homes moved from keys to keypads, Uncle Thomas kept learning. Over the years he has worked out his own damage-free ways to open faulty and locked digital locks, including lock picking the mechanical override — so in most cases you get back in <em>without</em> having to buy a new lock. Where a lock is truly beyond saving, we tell you honestly and can <a href="~/digital-lock-installation/">install a new one</a> on the spot.</p>
+<h2>Can a locksmith open a digital lock?</h2>
+<p>Yes, and usually without breaking it. As Singapore homes moved from keys to keypads, Uncle Thomas kept learning. Over the years he has worked out his own damage-free ways to open faulty and locked digital locks, including lock picking the mechanical override — so in most cases you get back in <em>without</em> having to buy a new lock. Where a lock is truly beyond saving, we tell you honestly and can <a href="~/digital-lock-installation/">install a new one</a> on the spot.</p>
 
 <div class="callout"><p>{NO_REPAIR} Searching for <strong>digital lock repair</strong>? Read <a href="~/guides/digital-lock-repair/">fix, replace or just get in</a> first.</p></div>
 
@@ -174,32 +180,45 @@ dict(
 # ----------------------------------------------------------------------
 dict(
  path="safe-opening/", short="Safe opening", icon="safe",
- card="Forgotten combination or faulty safe? Opened by a US-trained safesmith who has worked on ships and across Asia.",
+ card="Safe box cannot open? Forgotten code, lost key or dead battery: opened 24/7 by a US-trained safe locksmith.",
  title="Safe Locksmith Singapore | Safe Box Opening From S$120",
  title_exp="Safe Locksmith Singapore | Safe Box Opening by a Safesmith",
- desc="Safe box forgot password, battery dead or lost key? A US-trained safesmith opens all safe types in Singapore from S$120, homes and businesses, 24/7.",
+ desc="Safe box cannot open? Forgot the password, lost the key or battery dead? 24/7 safe opening service in Singapore from S$120. All safe types and brands.",
  h1="Safe Locksmith Singapore: Safe and Safe Box Opening, 24/7",
- sub="Forgotten combination, lost key, dead keypad or a jammed bolt. Uncle Thomas trained in safe opening in the USA (ALOA and SAVTA) and opens every type of safe, for homes, offices, pawnshops, banks and government agencies.",
+ sub="Safe box cannot open? Forgotten password or combination, lost key, dead battery or a jammed bolt. Uncle Thomas trained in safe opening in the USA (ALOA and SAVTA) and opens every type of safe, for homes, offices, pawnshops, banks and government agencies.",
  badges=["US-trained (ALOA & SAVTA)", "All safe types", "Discreet, 24/7"],
  body="""
 <p><strong>The short answer:</strong> try fresh batteries and the override key first. If the safe still won't open, don't force it. Send photos of the safe to {PHONE}, and Uncle Thomas will tell you how he'd open it and the price before he comes. Some safes can be opened and stay fully usable. When a safe is faulty, it usually has to be drilled, precisely, at the right point, so the safe can often take a new lock afterwards.</p>
 
-<h2>What is a safesmith?</h2>
-<p>A <strong>safesmith</strong> is a locksmith who specialises in safes and vaults: opening locked safes, changing combinations, replacing safe locks and installing safes. Uncle Thomas Locksmith is a safesmith in Singapore: its founder, Uncle Thomas, trained in safe opening in the USA (ALOA and SAVTA) and has opened safes since 1998 for homes, offices, pawnshops, banks and government agencies.</p>
+<h2>Safe box cannot open? Find your problem</h2>
+<table class="price-table info-table"><thead><tr><th scope="col">What you see</th><th scope="col">Likely cause</th><th scope="col">Try this first</th></tr></thead><tbody>
+<tr><td>Keypad is dead, no lights or beeps</td><td>Flat batteries, or a failed keypad</td><td>Change the batteries. Many safes have an external battery point under the keypad.</td></tr>
+<tr><td>Keypad beeps and accepts the code, but the door won't open</td><td>Weak batteries, or a jammed bolt or motor</td><td>New batteries. Then gently ease the handle while entering the code. Don't force it.</td></tr>
+<tr><td>Locked out of the safe after wrong codes</td><td>Wrong-code lockout</td><td>Wait out the lockout (often several minutes), then try once, slowly.</td></tr>
+<tr><td>Forgot the password, code or combination</td><td>Code lost</td><td>Look for the override key and the paperwork. Check whether the maker can reset it with proof of ownership.</td></tr>
+<tr><td>Lost the safe key or override key</td><td>Key missing</td><td>Check paperwork for a key number; some makers can supply a key with proof of ownership.</td></tr>
+<tr><td>Dial turns stiffly, or spins freely</td><td>Worn or broken lock parts</td><td>Stop turning it. Forcing a dial can make the job much harder.</td></tr>
+<tr><td>Inherited a safe and nobody knows the code</td><td>Code never passed on</td><td>Gather proof that you have the right to open it, such as being the executor or the property owner.</td></tr>
+</tbody></table>
+<p>Step-by-step help: <a href="~/guides/forgot-safe-combination/">safe box forgot password or combination</a> · <a href="~/guides/safe-box-battery-dead/">safe box battery dead</a> · <a href="~/guides/safe-wont-open-correct-code/">safe won't open with the correct code</a> · <a href="~/guides/lost-safe-key/">lost safe key</a>.</p>
 
-<h2>Why a safesmith, not just a locksmith</h2>
-<p>Opening a safe is a different skill from opening a door. Safes are built to resist forced entry, and many have hidden relockers that fire if the safe is attacked the wrong way. A wrong approach can make the job far harder or damage what's inside. Few locksmiths in Singapore have formal safe training. In 1999 Uncle Thomas went to a locksmith convention in Los Angeles and trained with <strong>ALOA</strong> (the Associated Locksmiths of America) and <strong>SAVTA</strong> (the Safe and Vault Technicians Association): the fundamentals of locksmithing, opening safe combination locks, and servicing and troubleshooting problem locks. He has since opened safes for multinational companies, on board ships and cruise liners, and in Thailand, Malaysia, China and Hong Kong.</p>
+<h2>Locked out of your safe? How our safe opening service works</h2>
+<ol>
+<li><strong>Send photos on WhatsApp</strong> to {PHONE}: the safe's front, the keypad or dial, the brand label, and roughly how big it is.</li>
+<li><strong>Get the price first.</strong> We tell you the price and the likely method before we set off.</li>
+<li><strong>Proof of ownership.</strong> We confirm the safe is yours, or that you're authorised by the business, before touching it.</li>
+<li><strong>We open it the right way for that safe.</strong> Where the safe allows, it's opened without damage and stays usable. Where the lock has failed, we drill at a precise point, not through the door.</li>
+<li><strong>Your options afterwards.</strong> A new code, a <a href="~/safe-combination-change/">replacement lock</a>, or advice on whether the safe is worth keeping.</li>
+</ol>
 
-<h2>Opening a safe without drilling</h2>
-<p>Uncle Thomas is trained in <strong>safe manipulation</strong>: opening high-security Group 2M combination locks by feel and sound, with no drilling and no damage. A safe can take anywhere from 5 minutes to 5 hours, depending on the lock and its condition. When drilling is the only way in, it's done precisely, and about 90% of drilled safes can be repaired and used again. Comparing safe locksmiths? Read <a href="~/guides/how-to-choose-a-safe-locksmith/">how to choose a safe locksmith in Singapore</a>.</p>
+<h2>How much does a locksmith charge to open a safe?</h2>
+<p>Opening a safe starts <strong>from {P_SAFE}</strong>. The exact price depends on the safe's make, size, lock type and fault. A small home keypad safe with a battery problem is a very different job from a heavy commercial safe with a failed dial lock. WhatsApp {PHONE} photos of the safe and we'll give you a price before we come. The price we agree is the price you pay. Businesses can get an invoice.</p>
 
-<h2>Who we open safes for</h2>
-<ul>
-<li><strong>Homes:</strong> HDB flats, condos and landed houses.</li>
-<li><strong>Businesses:</strong> commercial offices, shops, pawnshops and banks. See <a href="~/commercial-safe-services/">commercial safe services</a>.</li>
-<li><strong>Government ministries and agencies.</strong></li>
-<li><strong>Ships and vessels</strong> in Singapore waters and overseas.</li>
-</ul>
+<h2>Can a locksmith open a safe without drilling?</h2>
+<p>Often, yes. Uncle Thomas is trained in <strong>safe manipulation</strong>: opening high-security Group 2M combination locks by feel and sound, with no drilling and no damage. A safe can take anywhere from 5 minutes to 5 hours, depending on the lock and its condition. When drilling is the only way in, it's done precisely, and about 90% of drilled safes can be repaired and used again. Comparing safe locksmiths? Read <a href="~/guides/how-to-choose-a-safe-locksmith/">how to choose a safe locksmith in Singapore</a>.</p>
+
+<h2>Will my safe need to be drilled?</h2>
+<p>It depends on the safe and what's wrong with it. A safe with a forgotten code or a lost key can often be opened and stays fully usable. A safe whose lock has <strong>failed</strong>, such as a dead keypad board, a broken motor or a jammed bolt, usually needs drilling, because the lock can no longer respond to any code. Professional drilling is precise: a small hole at a specific point to reach the lock, chosen to avoid the relockers. On many safes the lock can then be replaced, and the safe used again. We'll always explain this, and the price, before starting. Read more in <a href="~/guides/safe-drilling-explained/">does my safe need drilling?</a></p>
 
 <h2>Safes we open</h2>
 <p>Every type of safe, including:</p>
@@ -216,48 +235,23 @@ dict(
 <li><strong>Safes on ships.</strong></li>
 </ul>
 
-<h2>What's wrong with your safe?</h2>
-<table class="price-table info-table"><thead><tr><th scope="col">What you see</th><th scope="col">Likely cause</th><th scope="col">Try this first</th></tr></thead><tbody>
-<tr><td>Keypad is dead, no lights or beeps</td><td>Flat batteries, or a failed keypad</td><td>Change the batteries. Many safes have an external battery point under the keypad.</td></tr>
-<tr><td>Keypad beeps and accepts the code, but the door won't open</td><td>Weak batteries, or a jammed bolt or motor</td><td>New batteries. Then gently ease the handle while entering the code. Don't force it.</td></tr>
-<tr><td>Keypad flashes or locks you out after tries</td><td>Wrong-code lockout</td><td>Wait out the lockout (often several minutes), then try once, slowly.</td></tr>
-<tr><td>Forgot the code or the dial combination</td><td>Code lost</td><td>Look for the override key and the paperwork. Check whether the maker can reset it with proof of ownership.</td></tr>
-<tr><td>Lost the key or override key</td><td>Key missing</td><td>Check paperwork for a key number; some makers can supply a key with proof of ownership.</td></tr>
-<tr><td>Dial turns stiffly, or spins freely</td><td>Worn or broken lock parts</td><td>Stop turning it. Forcing a dial can make the job much harder.</td></tr>
-<tr><td>Inherited a safe and nobody knows the code</td><td>Code never passed on</td><td>Gather proof that you have the right to open it, such as being the executor or the property owner.</td></tr>
-</tbody></table>
-<p>For step-by-step help, read <a href="~/guides/forgot-safe-combination/">forgot your safe combination: what to do</a>.</p>
-
-<h2>How we open your safe</h2>
-<ol>
-<li><strong>Send photos on WhatsApp</strong> to {PHONE}: the safe's front, the keypad or dial, the brand label, and roughly how big it is.</li>
-<li><strong>Get the price first.</strong> We tell you the price and the likely method before we set off.</li>
-<li><strong>Proof of ownership.</strong> We confirm the safe is yours, or that you're authorised by the business, before touching it.</li>
-<li><strong>We open it the right way for that safe.</strong> Where the safe allows, it's opened without damage and stays usable. Where the lock has failed, we drill at a precise point, not through the door.</li>
-<li><strong>Your options afterwards.</strong> A new code, a <a href="~/safe-combination-change/">replacement lock</a>, or advice on whether the safe is worth keeping.</li>
-</ol>
-
-<h2>Will my safe need to be drilled?</h2>
-<p>It depends on the safe and what's wrong with it. A safe with a forgotten code or a lost key can often be opened and stays fully usable. A safe whose lock has <strong>failed</strong>, such as a dead keypad board, a broken motor or a jammed bolt, usually needs drilling, because the lock can no longer respond to any code. Professional drilling is precise: a small hole at a specific point to reach the lock, chosen to avoid the relockers. On many safes the lock can then be replaced, and the safe used again. We'll always explain this, and the price, before starting. Read more in <a href="~/guides/safe-drilling-explained/">does my safe need drilling?</a></p>
-
 <h2 id="brands">Safe brands we open</h2>
 <p>All makes. Brand guides with battery, override key and code-reset help:</p>
 {SAFE_BRAND_PILLS}
 <p>We also open """ + ", ".join(C.SAFE_BRANDS_MORE) + """ and every other make.</p>
 
-<h2>Common safe box problems</h2>
+<h2>Who we open safes for</h2>
 <ul>
-<li><a href="~/guides/forgot-safe-combination/">Safe box forgot password or combination</a></li>
-<li><a href="~/guides/safe-box-battery-dead/">Safe box battery dead: how to open it</a></li>
-<li><a href="~/guides/safe-wont-open-correct-code/">Safe won't open, even with the correct code</a></li>
-<li><a href="~/guides/lost-safe-key/">Lost safe key or override key</a></li>
-<li><a href="~/guides/safe-drilling-explained/">Does my safe need drilling?</a></li>
+<li><strong>Homes:</strong> HDB flats, condos and landed houses.</li>
+<li><strong>Businesses:</strong> commercial offices, shops, pawnshops and banks. See <a href="~/commercial-safe-services/">commercial safe services</a>.</li>
+<li><strong>Government ministries and agencies.</strong></li>
+<li><strong>Ships and vessels</strong> in Singapore waters and overseas.</li>
 </ul>
 
-<div class="callout"><p><strong>Proof of ownership:</strong> Before opening any safe we confirm it belongs to you or your business, for example a purchase receipt, company authorisation, or proof of residence where the safe is kept. A safesmith who opens any safe without checking is a risk to everyone. Jobs are handled discreetly.</p></div>
+<h2>Why call a locksmith trained in safes</h2>
+<p>Opening a safe is a different skill from opening a door. Safes are built to resist forced entry, and many have hidden relockers that fire if the safe is attacked the wrong way. A wrong approach can make the job far harder or damage what's inside. A locksmith who specialises in safes is sometimes called a <strong>safesmith</strong>, and few locksmiths in Singapore have formal safe training. In 1999 Uncle Thomas went to a locksmith convention in Los Angeles and trained with <strong>ALOA</strong> (the Associated Locksmiths of America) and <strong>SAVTA</strong> (the Safe and Vault Technicians Association): the fundamentals of locksmithing, opening safe combination locks, and servicing and troubleshooting problem locks. He has since opened safes for multinational companies, on board ships and cruise liners, and in Thailand, Malaysia, China and Hong Kong.</p>
 
-<h2>How much does safe opening cost?</h2>
-<p>Safe opening starts <strong>from {P_SAFE}</strong>. The exact price depends on the safe's make, size, lock type and fault. A small home keypad safe with a battery problem is a very different job from a heavy commercial safe with a failed dial lock. WhatsApp {PHONE} photos of the safe and we'll give you a price before we come. The price we agree is the price you pay. Businesses can get an invoice.</p>
+<div class="callout"><p><strong>Proof of ownership:</strong> Before opening any safe we confirm it belongs to you or your business, for example a purchase receipt, company authorisation, or proof of residence where the safe is kept. A locksmith who opens any safe without checking is a risk to everyone. Jobs are handled discreetly.</p></div>
 
 <h2>More safe services</h2>
 <ul>
@@ -271,46 +265,51 @@ dict(
 <p>Read more about <a href="~/about/">Uncle Thomas's background</a>.</p>
 """,
  faqs=[
-  ("Can you open a safe without destroying it?", "Often, yes. Safes with a forgotten code or lost key can usually be opened and stay usable. When the lock has failed, the safe usually needs precise drilling, and the lock can often be replaced afterwards. We explain the method and price before we start."),
-  ("I forgot my safe code. Can you help?", "Yes. Try fresh batteries and the override key first (see our guide). If that doesn't work, WhatsApp us photos of the safe and we'll quote you."),
+  ("Can a locksmith open a safe box without destroying it?", "Often, yes. Safes with a forgotten code or lost key can usually be opened and stay usable. When the lock has failed, the safe usually needs precise drilling, and the lock can often be replaced afterwards. We explain the method and price before we start."),
+  ("I forgot my safe box password. Can you open it?", "Yes. Try fresh batteries and the override key first (see our guide). If that doesn't work, WhatsApp us photos of the safe and we'll quote you."),
   ("What types of safes do you open?", "All types: electronic keypad, mechanical dial, key, dual-control, biometric, hotel and wardrobe safes, cash and drop safes, fire and filing safes, vault and strongroom doors, and safes on ships."),
   ("Do you open safes for businesses?", "Yes. Uncle Thomas has worked for commercial offices, pawnshops, banks and government ministries. We need authorisation from the business, and we issue invoices."),
   ("Do I need to bring the safe to you?", "No. We come to you, anywhere in Singapore, 24/7. Most safes are opened where they stand."),
   ("Can you change the combination after opening?", "Yes. We can set a new code, or fit a new lock if the old one has failed."),
   ("Do you check that the safe is mine?", "Always. We ask for proof of ownership or business authorisation before opening any safe."),
-  ("How much does safe opening cost?", "From {P_SAFE}. The exact price depends on the safe and what's wrong with it, so send photos on WhatsApp to {PHONE} and we'll confirm the price before we come."),
+  ("How much does it cost to open a locked safe?", "From {P_SAFE}. The exact price depends on the safe and what's wrong with it, so send photos on WhatsApp to {PHONE} and we'll confirm the price before we come."),
  ],
 ),
 # ----------------------------------------------------------------------
 dict(
- path="car-locksmith/", short="Car locksmith & key fobs", icon="car",
- card="Keys locked in the car, or need a spare key fob? Car unlocking and key fob cloning for all major brands, 24/7.",
- title="Car Locksmith Singapore 24/7 | Unlocking & Key Fob Cloning",
- title_exp="Car Locksmith Singapore | Car Key Fob Cloning, All Brands",
- desc="Keys locked in the car or need a spare key fob? Uncle Thomas unlocks cars and clones key fobs for all major brands, 24/7 islandwide. Call 9224 9224.",
- h1="Car Locksmith Singapore: Car Unlocking &amp; Key Fob Cloning",
- sub="Keys locked inside, remote not working, or only one key fob left? Uncle Thomas opens cars of all major brands without damage, and clones car key fobs so you have a spare.",
+ path="car-locksmith/", short="Car locksmith", icon="car",
+ card="Keys locked in the car or boot? We open all major brands without damage, 24/7.",
+ title="Car Locksmith Singapore 24/7 | Car Door Unlock From S$80",
+ title_exp="Car Locksmith Singapore 24/7 | Car Door Unlock From S$80",
+ desc="Locked out of your car in Singapore? 24/7 car door unlocking from S$80 without damage, usually there in 25–30 min. All major brands. Call 9224 9224.",
+ h1="Car Locksmith Singapore: 24/7 Car Unlocking",
+ sub="Keys locked in the car or boot, or a remote that won't open the door? Uncle Thomas comes to you and opens cars of all major brands without damage.",
  badges=["Non-destructive entry", "All major brands", "24/7 islandwide"],
  body="""
-<h2>Two things we do for cars</h2>
-<h3>1. Car unlocking (keys locked inside)</h3>
-<ul>
-<li>Keys locked inside the car or boot.</li>
-<li>Remote key battery dead and the door won't open.</li>
-<li>Car locked at a carpark, petrol station or roadside, anywhere in Singapore.</li>
-<li>Cars, vans and light commercial vehicles.</li>
-</ul>
-<p>We use professional car entry tools that open the door without damaging the paintwork, rubber seals or windows. It's much cheaper than breaking a window, and safer than trying a coat hanger yourself, which can damage the door's wiring and airbag sensors.</p>
+<p><strong>The short answer:</strong> locked out of your car? Call {PHONE}, 24/7. Car unlocking starts from {P_CAR}, we usually arrive in {ARRIVAL}, and we open the door without damaging the paint, seals or windows.</p>
 
-<h3>2. Car key fob cloning (spare key)</h3>
-<p>Down to your last key fob? A spare from the dealer can take time and cost a lot. Uncle Thomas clones car key fobs, remote and smart (keyless), so you have a working spare. It's the one kind of key we copy. Cloning costs S$100–S$1,000 depending on the car and takes from a few minutes to a few hours, so call or WhatsApp to check yours first. We don't cut or copy house keys.</p>
-<ul>
-<li>Spare key fob for your car, so one lost key doesn't leave you stranded.</li>
-<li>Replacement fob for family members or a second driver.</li>
-<li>Remote keys, flip keys and smart keys for push-start cars.</li>
-</ul>
-<p>More on how it works: <a href="~/car-key-duplicate/">car key duplicate and spare key fob cloning</a>.</p>
-<p>WhatsApp {PHONE} your car's make, model and year, plus a photo of your key (front and back), and we'll confirm we can do it and the price before you book. Lost a key already? Read <a href="~/guides/lost-car-key-fob/">lost your car key fob: what to do next</a>. Key locked inside the car? Read <a href="~/guides/keys-locked-in-car/">keys locked in the car: what to do</a>.</p>
+<div class="callout"><p><strong>Child, elderly person or pet inside?</strong> Call 995 now, before you call any locksmith. A parked car heats up fast.</p></div>
+
+<h2>Emergency car locksmith: locked out of your car</h2>
+<ol>
+<li><strong>Call or WhatsApp {PHONE}.</strong> Tell us your car's make and model and where it is. In a carpark, the level and lot number save time, because the signal in a basement is often weak.</li>
+<li><strong>Get the price first.</strong> We confirm it before we set off.</li>
+<li><strong>We come to you,</strong> anywhere in Singapore: HDB and condo carparks, malls, petrol stations or the roadside.</li>
+<li><strong>Quick ownership check,</strong> then Uncle Thomas or one of his team opens the door and checks that the car locks and unlocks normally.</li>
+</ol>
+
+<h2>Car door unlocking: what we can help with</h2>
+<table class="price-table info-table"><thead><tr><th scope="col">What happened</th><th scope="col">What we do</th></tr></thead><tbody>
+<tr><td>Keys locked inside the car or boot</td><td>Open the car without damage, from {P_CAR}. First steps: <a href="~/guides/keys-locked-in-car/">keys locked in the car</a>.</td></tr>
+<tr><td>Key fob battery is flat and the door won't open</td><td>Many fobs hide a small metal key. Try that first (see your brand below), or call us to open the door.</td></tr>
+<tr><td>Fob still doesn't work after a new battery</td><td>Try these <a href="~/guides/car-key-fob-not-working/">key fob fixes</a> before paying for a new key.</td></tr>
+<tr><td>One working key left</td><td>Clone a spare fob: see <a href="~/car-key-duplicate/">car key duplicate</a>.</td></tr>
+<tr><td>Every key is lost</td><td>We can open the car. A new key programmed to the car usually comes from the dealer: see <a href="~/guides/lost-car-key-fob/">lost car key</a>.</td></tr>
+</tbody></table>
+<p>We open cars, vans and light commercial vehicles with professional car entry tools. It's much cheaper than breaking a window, and safer than trying a coat hanger yourself, which can damage the door's wiring and airbag sensors.</p>
+
+<h2>A locksmith who knows car locks</h2>
+<p>Uncle Thomas has been a locksmith since {FOUNDED}. In 2000 he was one of the first locksmiths in Singapore to open BMWs and Volkswagen Beetles, using tools he made himself. Read <a href="~/about/">his story</a>.</p>
 
 <h2>All car brands</h2>
 <p>We work on all the major makes on Singapore roads. Tap your brand for tips and details:</p>
@@ -320,28 +319,29 @@ dict(
 <div class="callout"><p><strong>Proof of ownership:</strong> Before unlocking a car or cloning a key, we check that the car is yours, for example your NRIC against the vehicle log card on OneMotoring, or a rental or company car agreement.</p></div>
 
 <h2>Price</h2>
-<p>Car lockouts are from {P_CAR}. Spare key fob cloning is {P_FOB}, depending on the make, model and key type. WhatsApp {PHONE} your location, car model and a photo of the key, and we'll confirm the exact price before we set off. See all <a href="~/prices/">prices</a>.</p>
+<p>Car unlocking is from {P_CAR}. WhatsApp {PHONE} your location and car model, and we'll confirm the exact price before we set off. See all <a href="~/prices/">prices</a>.</p>
+<p><strong>Need a spare key too?</strong> We clone remote and smart key fobs from a working key, {P_FOB} depending on the car. See <a href="~/car-key-duplicate/">car key duplicate</a>.</p>
 """,
  faqs=[
   ("Can you open my car without damaging it?", "Yes. We use non-destructive car entry tools that don't damage the paint, seals or windows."),
   ("Which cars can you open?", "All major makes and models, including Toyota, Honda, Mercedes-Benz, BMW, Audi, Volkswagen, Mazda, Lexus, Land Rover, Hyundai, Kia, Nissan, Porsche, Volvo, Mitsubishi and Subaru, plus vans and light commercial vehicles. Not sure about yours? Call or WhatsApp to check."),
-  ("Can you make a spare car key fob?", "Yes, for remote and smart (keyless) key fobs on all major brands. It costs S$100–S$1,000 depending on the car; send us the make, model, year and a photo of the key for a quote."),
-  ("Do you cut house keys too?", "No. Car key fobs are the only keys we copy. We don't do house key cutting or duplication."),
-  ("How much is a car lockout?", "From {P_CAR}. Spare key fob cloning is {P_FOB}, depending on the car. We'll confirm the price before we set off."),
+  ("How much does a car locksmith cost in Singapore?", "Car unlocking is from {P_CAR}. We'll confirm the price before we set off."),
+  ("How fast can a car locksmith reach me?", "We usually arrive in {ARRIVAL}, 24/7. Far areas and heavy traffic can take longer, and we'll give you an honest estimate on the phone."),
+  ("Do you copy keys?", "Only car key fobs (remote and smart), cloned from a working key. We don't cut or copy house keys."),
  ],
 ),
 # ----------------------------------------------------------------------
 dict(
  path="lock-replacement/", short="Lock replacement", icon="lock",
  card="Main door, gate, room and toilet door locks replaced with quality hardware — warranty with no expiry.",
- title="Lock Change & Replacement Singapore | No-Expiry Warranty",
- title_exp="Lock Change & Replacement Singapore | No-Expiry Warranty",
+ title="Door Lock Replacement Singapore | Change Locks From S$100",
+ title_exp="Door Lock Replacement Singapore | Change Locks From S$100",
  desc="Need to change a lock? Main door, HDB gate, room and toilet door lock change and replacement islandwide, with a no-expiry warranty. Call 9224 9224.",
- h1="Lock Change &amp; Replacement in Singapore: Doors and Gates",
+ h1="Door Lock Replacement in Singapore: Change Door &amp; Gate Locks",
  sub="Lost your keys, moved into a new home, or have a lock that's worn out? Uncle Thomas replaces main door, gate and room door locks with quality hardware — and every replacement has a warranty that never expires.",
  badges=["Price agreed first", "No-expiry warranty", "Same-visit replacement"],
  body="""
-<h2>When to change your locks</h2>
+<h2>When to change your door lock</h2>
 <p>A lock change (lock replacement) means taking out the old lock and fitting a new one with new keys, so any old keys stop working.</p>
 <ul>
 <li><strong>You moved into a new home</strong> — you never know how many old keys are out there.</li>
@@ -475,7 +475,7 @@ def related_html(current_path):
         heading, lead = "Related services", "One call covers it all — 24/7, islandwide."
     elif current_path in SAFE_PATHS:
         pool = [SERVICE_BY_PATH["safe-opening/"]] + SAFE_SERVICES + [SERVICE_BY_PATH["commercial-locksmith/"], SERVICE_BY_PATH["emergency-locksmith/"]]
-        heading, lead = "Other safe services", "From opening a locked safe to fitting a new one: one safesmith, 24/7, islandwide."
+        heading, lead = "Other safe services", "From opening a locked safe to fitting a new one: one safe locksmith, 24/7, islandwide."
     else:
         pool = SERVICES
         heading, lead = "Other locksmith services", "One call covers it all — 24/7, islandwide."
@@ -483,18 +483,17 @@ def related_html(current_path):
         if s["path"] == current_path:
             continue
         cards.append(f'<a class="card svc" href="~/{s["path"]}"><span class="ico" aria-hidden="true">{icons.svg(s["icon"])}</span>'
-                     f'<h3>{s["short"]}</h3><p>{s["card"]}</p><span class="more">Learn more →</span></a>')
+                     f'<h3>{s["short"]}</h3><p>{s["card"]}</p></a>')
     return (f'<section class="section section-alt"><div class="container"><h2 class="section-title">{heading}</h2>'
             f'<p class="section-lead">{lead}</p>'
-            f'<div class="grid g3">{"".join(cards[:6])}</div></div></section>')
+            f'<div class="grid svc-board">{"".join(cards[:6])}</div></div></section>')
 
 
 def service_cards(with_price=True):
     out = []
     for s in SERVICES:
-        tag = '<span class="more">See details →</span>'
         out.append(f'<a class="card svc" href="~/{s["path"]}"><span class="ico" aria-hidden="true">{icons.svg(s["icon"])}</span>'
-                   f'<h3>{s["short"]}</h3><p>{s["card"]}</p>{tag}</a>')
+                   f'<h3>{s["short"]}</h3><p>{s["card"]}</p></a>')
     return "".join(out)
 
 
@@ -574,8 +573,8 @@ def build_home(x):
     C_ = x["C"]
     hero_photo = x["photo"]("hero", eager=True, cls="photo hero-photo")
     if hero_photo.startswith("<!--"):
-        hero_art = (hero_photo + '<picture><source srcset="~/assets/img/logo-badge-v4-320.webp 320w, ~/assets/img/logo-badge-v4-640.webp 640w" sizes="340px" type="image/webp">'
-                    '<img src="~/assets/img/logo-badge-v4-640.jpg" alt="Uncle Thomas Locksmith mascot holding keys" width="340" height="340" fetchpriority="high"></picture>')
+        hero_art = (hero_photo + '<picture><source srcset="~/assets/img/logo-badge-v5-320.webp 320w, ~/assets/img/logo-badge-v5-640.webp 640w" sizes="340px" type="image/webp">'
+                    '<img src="~/assets/img/logo-badge-v5-640.jpg" alt="Uncle Thomas Locksmith mascot holding keys" width="340" height="340" fetchpriority="high"></picture>')
     else:
         # The hero photo only shows from 960px up. A 1x1 placeholder source for narrower
         # screens stops phones downloading (and prioritising) an image they never display.
@@ -592,7 +591,8 @@ def build_home(x):
     work = x["photo"]("home_work")
     _towns = {t["slug"]: t["name"] for t in x["areas"].TOWNS}
     latest_jobs = "".join(
-        f'<li>{j["date"]}, {j["text"]} <a href="~/areas/{j["area"]}/">More on {_towns.get(j["area"], "this area")} →</a></li>'
+        f'<li><strong>{j.get("date") or j["label"]}</strong> {j["text"][0].upper() + j["text"][1:]} '
+        + (f'<a href="~/areas/{j["area"]}/">More on {_towns.get(j["area"], "this area")} →</a></li>' if not j.get("page") else f'<a href="~/{j["page"]}">{j["link"]} →</a></li>')
         for j in C_.JOBS[:6])
     work_section = "" if work.startswith("<!--") else f"""
 <section class="section" id="work">
@@ -616,9 +616,9 @@ def build_home(x):
       <p class="hero-lead">{x["face_img"](72, cls="hero-face", eager=True)}<span>Led by <strong>Uncle Thomas</strong>: Singapore locksmith since {C_.FOUNDED}, safe and car specialist.</span></p>
       {rating_html}
       <ul class="hero-tiles">
-        <li><a href="~/safe-opening/"><span class="t-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="15" rx="2"/><circle cx="12" cy="11" r="3.5"/><path d="M12 7.5V9M12 13v1.5M8.5 11H10M14 11h1.5"/><path d="M6.5 18.5V21M17.5 18.5V21"/></svg></span><span class="t-txt"><strong>Safes</strong><span>All safes and bolts: combination dials and smart keypads</span></span><svg class="t-go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a></li>
-        <li><a href="~/car-locksmith/"><span class="t-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16.5V12l1.8-4.6A2 2 0 0 1 7.7 6h8.6a2 2 0 0 1 1.9 1.4L20 12v4.5"/><path d="M3 16.5h18"/><path d="M4.5 12h15"/><circle cx="7.5" cy="16.5" r="1.8"/><circle cx="16.5" cy="16.5" r="1.8"/></svg></span><span class="t-txt"><strong>Cars</strong><span>Car unlocking and key fob cloning, all major brands</span></span><svg class="t-go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a></li>
-        <li><a href="~/emergency-locksmith/"><span class="t-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 21V4.5A1.5 1.5 0 0 1 7.5 3h9A1.5 1.5 0 0 1 18 4.5V21"/><path d="M3.5 21h17"/><path d="M14.5 12.5h.01"/></svg></span><span class="t-txt"><strong>Doors</strong><span>Any door: HDB, condo, landed, office, digital &amp; smart locks</span></span><svg class="t-go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a></li>
+        <li><a href="~/safe-opening/"><span class="t-ico">{icons.svg("safe")}</span><span class="t-txt"><strong>Safes</strong><span>All safes and bolts: combination dials and smart keypads</span></span><svg class="t-go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a></li>
+        <li><a href="~/car-locksmith/"><span class="t-ico">{icons.svg("car")}</span><span class="t-txt"><strong>Cars</strong><span>Locked out of your car or boot: all major brands opened</span></span><svg class="t-go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a></li>
+        <li><a href="~/emergency-locksmith/"><span class="t-ico">{icons.svg("door")}</span><span class="t-txt"><strong>Doors</strong><span>Any door: HDB, condo, landed, office, digital &amp; smart locks</span></span><svg class="t-go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a></li>
       </ul>
       {x["cta_buttons"]()}
       <p class="hero-note">Price agreed before we start · No-expiry warranty</p>
@@ -651,9 +651,9 @@ def build_home(x):
   <div class="container">
     <h2 class="section-title">Locksmith Services in Singapore</h2>
     <p class="section-lead">Doors, digital locks, safes and cars — for HDB flats, condos, landed homes, offices and shops.</p>
-    <div class="grid g4">{service_cards()}</div>
+    <div class="grid svc-board">{service_cards()}</div>
     <p class="hdb-links"><strong>For HDB flats:</strong> <a href="~/hdb-main-door-lock-replacement/">main door lock replacement</a> · <a href="~/hdb-gate-lock-replacement/">HDB gate lock replacement</a> · <a href="~/hdb-gate-digital-lock/">digital lock for HDB gate</a> · <a href="~/letterbox-lock-replacement/">letterbox locks</a></p>
-    <p class="note">We specialise in opening and replacing locks. We do <strong>not</strong> offer key duplication, key cutting or lock repair. The one exception: we clone car key fobs.</p>
+    <p class="note">We specialise in opening and replacing locks. Repairs are quoted case by case: send a photo. We do <strong>not</strong> offer key duplication or key cutting. The one exception: we clone car key fobs.</p>
   </div>
 </section>
 
@@ -688,16 +688,16 @@ def build_home(x):
       <div class="shifu-item"><strong>Ships &amp; overseas</strong><p>Opened safes on ships and cruise liners, and in Thailand, Malaysia, China and Hong Kong.</p></div>
       <div class="shifu-item"><strong>Digital lock specialist</strong><p>Developed his own damage-free ways to open faulty digital locks.</p></div>
     </div>
-    <div class="cta-row center"><a href="~/about/" class="btn btn-light">Read Uncle Thomas's story</a></div>
+    <div class="cta-row"><a href="~/about/" class="btn btn-light">Read Uncle Thomas's story</a></div>
   </div>
 </section>
 
 
 <section class="section" id="areas">
-  <div class="container narrow" style="text-align:center">
+  <div class="container narrow">
     <h2 class="section-title">Locksmith Near You — Islandwide</h2>
     <p class="section-lead">Wherever you are in Singapore, Uncle Thomas can reach you. Find your town:</p>
-    <details class="m-fold towns-box" open><summary>Find your town ({len(x["areas"].TOWNS)} areas)</summary><div class="town-links" style="justify-content:center">{town_links}</div></details>
+    <details class="m-fold towns-box" open><summary>Find your town ({len(x["areas"].TOWNS)} areas)</summary><div class="town-links">{town_links}</div></details>
     <p style="margin-top:20px"><a href="~/areas/" class="btn btn-outline">See all areas we serve</a></p>
   </div>
 </section>
@@ -708,7 +708,7 @@ def build_home(x):
     <h2 class="section-title">Helpful Guides</h2>
     <p class="section-lead">Quick answers for when something goes wrong with a lock.</p>
     <div class="grid g4">{guide_cards}</div>
-    <p style="text-align:center;margin-top:24px"><a href="~/guides/" class="btn btn-outline">See all guides</a></p>
+    <p style="margin-top:24px"><a href="~/guides/" class="btn btn-outline">See all guides</a></p>
   </div>
 </section>
 
@@ -727,10 +727,10 @@ def build_home(x):
          "inLanguage": "en-SG", "publisher": {"@id": x["BUSINESS_ID"]}},
         {"@type": "WebPage", "@id": C_.SITE + "/#webpage", "url": C_.SITE + "/", "name": title, "description": desc,
          "isPartOf": {"@id": C_.SITE + "/#website"}, "about": {"@id": x["BUSINESS_ID"]}, "inLanguage": "en-SG",
-         "primaryImageOfPage": {"@type": "ImageObject", "url": C_.SITE + "/assets/img/og-v4.jpg"}},
+         "primaryImageOfPage": {"@type": "ImageObject", "url": C_.SITE + "/assets/img/og-v5.jpg"}},
         biz, x["person_node"](), x["faq_node"](HOME_FAQS),
     ]
-    x["render"]("", title, desc, body, nodes, preload_img=None if hero_photo.startswith("<figure") else "assets/img/logo-badge-v4-320.webp",
+    x["render"]("", title, desc, body, nodes, preload_img=None if hero_photo.startswith("<figure") else "assets/img/logo-badge-v5-320.webp",
                 priority="1.0", alternates={"en-SG": "", "zh-SG": "zh/"})
 
 
@@ -751,7 +751,7 @@ def build_services(x):
     body = (x["page_hero"](crumbs, "Locksmith Services in Singapore",
             "Everything Uncle Thomas and his team can help with — 24/7, islandwide. Tap a service for details and prices.",
             ["24/7 islandwide", "Price before work", "No-expiry warranty"]) +
-            f'<section class="section"><div class="container"><h2 class="section-title">All locksmith services</h2><div class="grid g4" style="margin-top:24px">{service_cards()}</div>'
+            f'<section class="section"><div class="container"><h2 class="section-title">All locksmith services</h2><div class="grid svc-board" style="margin-top:24px">{service_cards()}</div>'
             f'<p class="note">{NO_REPAIR}</p></div></section>' +
             f'''<section class="section section-alt"><div class="container narrow prose">
 <h2>Which service do you need?</h2>
@@ -772,7 +772,7 @@ def build_services(x):
 <tr><td>Need a new safe code, or a faulty safe lock replaced</td><td><a href="~/safe-combination-change/">Safe combination &amp; lock change</a></td></tr>
 <tr><td>Buying a safe, or need one installed</td><td><a href="~/safe-installation/">Safe installation &amp; advice</a></td></tr>
 <tr><td>A safe at your office, shop, pawnshop or bank</td><td><a href="~/commercial-safe-services/">Commercial safe services</a></td></tr>
-<tr><td>Keys locked in the car, or need a spare key fob</td><td><a href="~/car-locksmith/">Car locksmith &amp; key fobs</a></td></tr>
+<tr><td>Keys locked in the car or boot</td><td><a href="~/car-locksmith/">Car locksmith</a></td></tr>
 <tr><td>HDB gate lock rusty, stiff or broken</td><td><a href="~/hdb-gate-lock-replacement/">HDB gate lock replacement</a></td></tr>
 <tr><td>Want a digital lock on your HDB gate</td><td><a href="~/hdb-gate-digital-lock/">Digital lock for HDB gate</a></td></tr>
 <tr><td>Lost your letterbox key</td><td><a href="~/letterbox-lock-replacement/">Letterbox lock</a></td></tr>
@@ -806,7 +806,7 @@ def build_services(x):
     for s in SERVICES + SAFE_SERVICES + NICHE_SERVICES:
         crumbs = [("Home", ""), ("Services", "services/"), (s["short"], s["path"])]
         body = (x["page_hero"](crumbs, s["h1"], s["sub"], s["badges"]) +
-                f'<section class="section"><div class="container narrow prose">{s["body"]}{service_jobs_html(s["path"])}{x["photo"](s["path"])}{guides_html(s["path"])}</div></section>' +
+                f'<section class="section"><div class="container narrow prose">{s["body"].replace("<!-- PHOTOS HERE -->", x["photo"](s["path"]))}{service_jobs_html(s["path"])}{"" if "<!-- PHOTOS HERE -->" in s["body"] else x["photo"](s["path"])}{guides_html(s["path"])}</div></section>' +
                 f'<section class="section section-alt"><div class="container narrow">{x["faq_html"](s["faqs"])}</div></section>' +
                 x["cta_band"]() + related_html(s["path"]))
         pr = C_.price(s["path"])
@@ -851,6 +851,8 @@ def build_prices(x):
             f'''<section class="section"><div class="container narrow">{price_table()}
 <p class="price-foot">All prices in Singapore dollars.</p>
 <div class="prose" style="margin-top:36px">
+<h2>Locksmith price to open a door</h2>
+<p>Opening a locked door starts from {{P_LOCKOUT}} between 9am and 6pm, and from {{P_AFTERHOURS}} after hours, at weekends and on public holidays. A digital lock starts from {{P_DIGITAL_OPEN}}, a car door from {{P_CAR}} and a safe from {{P_SAFE}}.</p>
 <h2>What affects the price?</h2>
 <ul>
 <li><strong>Type of lock</strong> — a standard HDB mortise lock is quicker to open than a high-security deadbolt or a digital lock with a dead battery.</li>

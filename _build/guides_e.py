@@ -7,9 +7,9 @@ GUIDES_E = [
 dict(
  slug="safe-drilling-explained",
  short="Does my safe need drilling?",
- title="Does My Safe Need Drilling? A Safesmith Explains (2026)",
- desc="When can a safe be opened without drilling, and when is drilling the only way? A US-trained safesmith explains what's involved and what happens after.",
- h1="Does My Safe Need Drilling? A Safesmith Explains",
+ title="Does My Safe Need Drilling? A Safe Locksmith Explains",
+ desc="When can a safe be opened without drilling, and when is drilling the only way? A US-trained safe locksmith explains what's involved and what happens after.",
+ h1="Does My Safe Need Drilling? A Safe Locksmith Explains",
  card="When a safe can be opened and still work, when it has to be drilled, and what professional drilling really involves.",
  body="""
 <p>"Will you have to drill it?" is the first thing most people ask when their safe won't open. It's a fair worry. You bought the safe to protect something, and the idea of someone drilling into it sounds like the end of it.</p>
@@ -21,11 +21,11 @@ dict(
 <li><strong>Flat batteries.</strong> Weak batteries cause more "broken" electronic safes than anything else. The keypad may light up and accept the code, but there isn't enough power to move the bolt. Fresh batteries often solve it.</li>
 <li><strong>The override key.</strong> Most home and hotel-style electronic safes have one, often hidden behind a cover near the keypad or behind the brand badge.</li>
 <li><strong>A manufacturer reset.</strong> Some brands will provide a reset code or a replacement key if you can prove ownership, with the serial number and receipt.</li>
-<li><strong>A safesmith's non-destructive methods.</strong> Some mechanical and electronic locks can be opened by a trained safesmith without drilling, depending on the lock model. This is specialist work and needs the right training and equipment.</li>
+<li><strong>A safe locksmith's non-destructive methods.</strong> Some mechanical and electronic locks can be opened by a trained safe locksmith without drilling, depending on the lock model. This is specialist work and needs the right training and equipment.</li>
 </ul>
 
 <h2>When drilling is usually the only way</h2>
-<p>Most <strong>faulty</strong> safes need drilling. When the lock has failed, no code, key or reset will make it respond, so the safesmith has to reach the lock directly. Typical examples:</p>
+<p>Most <strong>faulty</strong> safes need drilling. When the lock has failed, no code, key or reset will make it respond, so the safe locksmith has to reach the lock directly. Typical examples:</p>
 <ul>
 <li>The keypad's circuit board or the lock's motor has died, and new batteries change nothing.</li>
 <li>The bolt is jammed or a part inside the lock has broken.</li>
@@ -34,8 +34,8 @@ dict(
 </ul>
 
 <h2>What professional drilling actually is</h2>
-<p>It isn't cutting the door open. A trained safesmith drills a <strong>small hole at a precise point</strong>, chosen for that safe and lock, to reach the lock mechanism and open it. Better safes are designed against this: they have hardened plates to stop drills, and <strong>relockers</strong>, hidden extra bolts that fire if the safe is attacked, locking the bolts in place. Knowing where those are, and how to work around them, is exactly what safesmith training is for.</p>
-<p>Once the door is open, the old lock comes out. On many safes a <strong>new lock</strong> can then be fitted, and the safe goes back into use. For a small, light safe, buying a new safe can sometimes cost less than refitting the old one. A good safesmith tells you which before starting, not after.</p>
+<p>It isn't cutting the door open. A trained safe locksmith drills a <strong>small hole at a precise point</strong>, chosen for that safe and lock, to reach the lock mechanism and open it. Better safes are designed against this: they have hardened plates to stop drills, and <strong>relockers</strong>, hidden extra bolts that fire if the safe is attacked, locking the bolts in place. Knowing where those are, and how to work around them, is exactly what safe locksmith training is for.</p>
+<p>Once the door is open, the old lock comes out. On many safes a <strong>new lock</strong> can then be fitted, and the safe goes back into use. For a small, light safe, buying a new safe can sometimes cost less than refitting the old one. A good safe locksmith tells you which before starting, not after.</p>
 
 <h2>Why you should never drill a safe yourself</h2>
 <ul>
@@ -54,7 +54,7 @@ dict(
 <li><strong>Test the override key</strong> and keep it somewhere secure outside the safe.</li>
 <li><strong>Act on early warning signs</strong>: a keypad that needs several tries, a sticky dial, or a bolt that drags.</li>
 <li><strong>Write the code down</strong> and keep it securely outside the safe, for example sealed with a trusted family member.</li>
-<li><strong>Never force a stuck handle or dial.</strong> Stop and call a safesmith.</li>
+<li><strong>Never force a stuck handle or dial.</strong> Stop and call a safe locksmith.</li>
 </ul>
 
 <h2>How we help</h2>
@@ -65,7 +65,7 @@ dict(
   ("Does a locksmith always have to drill a safe?", "No. If the lock still works, a safe with a forgotten code or lost key can often be opened and stays usable. Most safes whose lock has failed do need drilling."),
   ("Can a safe be used again after drilling?", "Often, yes. Professional drilling makes a small, precise hole to reach the lock, and on many safes a new lock can then be fitted. For small, light safes, a new safe can sometimes cost less."),
   ("What are relockers in a safe?", "Hidden extra bolts that fire if the safe is attacked, locking it shut. They're a key reason never to drill or force a safe yourself."),
-  ("Will drilling damage what's inside my safe?", "A trained safesmith drills at a precise point to reach the lock, which keeps the risk to contents low. DIY drilling is far riskier."),
+  ("Will drilling damage what's inside my safe?", "A trained safe locksmith drills at a precise point to reach the lock, which keeps the risk to contents low. DIY drilling is far riskier."),
   ("How long does it take to open a safe by drilling?", "It depends on the safe's size, security grade and lock. Small home safes are much quicker than heavy commercial safes. We'll give you an idea from photos before we come."),
  ],
 ),
@@ -73,12 +73,12 @@ dict(
 dict(
  slug="how-to-choose-a-safe-singapore",
  short="Choosing a safe",
- title="How to Choose a Safe in Singapore: A Safesmith's Guide",
- desc="Buying a safe in Singapore? Fire vs burglary ratings, lock types, size, bolting down, humidity and insurance, explained by a US-trained safesmith.",
- h1="How to Choose a Safe in Singapore: A Safesmith's Guide",
+ title="How to Choose a Safe in Singapore: A Locksmith's Guide",
+ desc="Buying a safe in Singapore? Fire vs burglary ratings, lock types, size, bolting down, humidity and insurance, explained by a US-trained safe locksmith.",
+ h1="How to Choose a Safe in Singapore: A Locksmith's Guide",
  card="Fire or burglary rating, keypad or dial, how big, and whether to bolt it down: what to check before you buy.",
  body="""
-<p>Most people choose a safe by price and size. A safesmith chooses one by what it has to stop. Uncle Thomas has opened safes of every type since he trained with ALOA and SAVTA in the USA in 1999, so he's seen which ones hold up and which ones don't. Here's how to choose one that fits what you're protecting.</p>
+<p>Most people choose a safe by price and size. A safe locksmith chooses one by what it has to stop. Uncle Thomas has opened safes of every type since he trained with ALOA and SAVTA in the USA in 1999, so he's seen which ones hold up and which ones don't. Here's how to choose one that fits what you're protecting.</p>
 
 <h2>1. Start with what you're protecting</h2>
 <table class="price-table info-table"><thead><tr><th scope="col">You're keeping</th><th scope="col">The main threat</th><th scope="col">Look for</th></tr></thead><tbody>
@@ -235,7 +235,7 @@ dict(
 <p>Mechanical dial combinations are unforgiving. Dial slowly, stop exactly on each number, and follow your manual's turn directions (for example, the number of full turns before the first number). If the dial feels stiff or spins freely, stop: the lock may be worn.</p>
 
 <h2>8. The lock has failed</h2>
-<p>If fresh power, the override key and careful entry all fail, the lock itself (keypad board, motor or bolt mechanism) may have broken. That's when a safe needs a safesmith, and usually drilling at a precise point. On many safes a new lock can then be fitted. See <a href="~/guides/safe-drilling-explained/">does my safe need drilling?</a></p>
+<p>If fresh power, the override key and careful entry all fail, the lock itself (keypad board, motor or bolt mechanism) may have broken. That's when a safe needs a safe locksmith, and usually drilling at a precise point. On many safes a new lock can then be fitted. See <a href="~/guides/safe-drilling-explained/">does my safe need drilling?</a></p>
 
 <h2>Hotel safe won't open?</h2>
 <p>Call the hotel's front desk. Hotel safes have a master override that staff can use after checking you're the guest.</p>
@@ -258,7 +258,7 @@ dict(
  title="Lost Your Safe Key or Override Key? What to Do (SG)",
  desc="Lost the key to your safe box, or the emergency override key? How to get a replacement from the maker, what proof you need, and when a safe locksmith is faster.",
  h1="Lost Your Safe Key or Override Key? What to Do",
- card="Key safe, dual-lock safe or a lost override key: replacement options, the proof you'll need, and when to call a safesmith.",
+ card="Key safe, dual-lock safe or a lost override key: replacement options, the proof you'll need, and when to call a safe locksmith.",
  body="""
 <p>Safe keys get lost in drawers, moves and spring cleans, and override keys are often put away so carefully that nobody can find them. What you can do depends on whether the safe is open or locked, and what kind of key it is.</p>
 

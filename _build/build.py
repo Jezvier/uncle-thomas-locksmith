@@ -72,17 +72,17 @@ T = {
             cta_title="Need a Locksmith Right Now?",
             cta_lead="Call or WhatsApp Uncle Thomas — 24/7, islandwide. We usually arrive in {ARRIVAL}.",
             bottom="Singapore · 24/7 Emergency Locksmith", wa_link=C.WA_LINK, other_lang="中文"),
- "zh": dict(topbar_long=f"24小时紧急锁匠 · 全岛服务 · 自{C.FOUNDED}年",
+ "zh": dict(topbar_long=f"24小时紧急开锁 · 全岛服务 · 自{C.FOUNDED}年",
             topbar_short=f"24小时 · 全岛 · 自{C.FOUNDED}年",
             call=f"致电 {C.PHONE}", wa="WhatsApp", call_now="立即致电", wa_short="WhatsApp",
-            skip="跳到内容", menu_open="打开菜单", home="首页", services="服务（英文）", more="更多",
-            prices="价格", areas="服务地区", guides="指南", about="关于 Uncle Thomas",
+            skip="跳到内容", menu_open="打开菜单", home="首页", services="服务", more="更多",
+            prices="价格", areas="服务地区（英文）", guides="指南（英文）", about="关于 Uncle Thomas",
             hotline="24小时热线", email="电邮", hours="营业时间", hours_v="全天24小时，全年无休（包括公共假期）",
             coverage="服务范围", coverage_v="新加坡全岛", google="在 Google 上找到我们",
-            f_services="服务", f_areas="地区", f_guides="指南", all_areas="所有地区 →",
-            cta_title="现在需要锁匠吗？",
-            cta_lead="致电或 WhatsApp Uncle Thomas — 24小时，全岛服务。通常25–30分钟内到达。",
-            bottom="新加坡 · 24小时紧急锁匠", wa_link=C.WA_LINK_ZH, other_lang="English"),
+            f_services="服务", f_areas="地区（英文）", f_guides="指南（英文）", all_areas="所有地区 →",
+            cta_title="现在需要开锁吗？",
+            cta_lead="致电或 WhatsApp Uncle Thomas，24小时全岛上门，通常25–30分钟内到达。",
+            bottom="新加坡 · 24小时上门开锁", wa_link=C.WA_LINK_ZH, other_lang="English"),
 }
 
 
@@ -99,8 +99,8 @@ def business_node(full=False):
         "name": C.NAME,
         "url": C.SITE + "/",
         "telephone": C.PHONE_E164,
-        "image": C.SITE + "/assets/img/logo-badge-v4-640.jpg",
-        "logo": C.SITE + "/assets/img/logo-badge-v4-640.jpg",
+        "image": C.SITE + "/assets/img/logo-badge-v5-640.jpg",
+        "logo": C.SITE + "/assets/img/logo-badge-v5-640.jpg",
         "priceRange": C.PRICE_RANGE,
         "address": {"@type": "PostalAddress", "addressLocality": "Singapore", "addressCountry": "SG"},
         "areaServed": {"@type": "Country", "name": "Singapore"},
@@ -180,7 +180,7 @@ def person_node():
         "knowsAbout": ["Locksmithing", "Safesmithing", "Safe opening", "Safe combination change", "Digital locks", "Smart locks", "Car key fob cloning"],
         "worksFor": {"@id": BUSINESS_ID},
         "url": C.SITE + "/about/",
-        "image": (photo_schema("about_headshot") or photo_schema("about_portrait") or {}).get("contentUrl", C.SITE + "/assets/img/logo-badge-v4-640.jpg"),
+        "image": (photo_schema("about_headshot") or photo_schema("about_portrait") or {}).get("contentUrl", C.SITE + "/assets/img/logo-badge-v5-640.jpg"),
     }
     return node
 
@@ -288,8 +288,8 @@ def photos_schema(key):
 
 
 # ---------- HTML building blocks ----------
-WA_ICON = '<svg class="bi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.6 8.6 0 0 1-3.8-.9L3 21l1.9-5A8.4 8.4 0 1 1 21 11.5z"/></svg>'
-PHONE_ICON = '<svg class="bi bi-phone" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>'
+WA_ICON = icons.svg("chat", cls="bi")
+PHONE_ICON = icons.svg("phone", cls="bi bi-phone")
 
 
 def cta_buttons(size="btn-lg", center=False, wa_text=None, lang="en", pos="hero"):
@@ -312,7 +312,8 @@ def cta_band(title=None, lead=None, lang="en"):
     t = T[lang]
     return (f'<section class="section cta-band"><div class="container narrow">'
             f'<h2 class="section-title">{title or t["cta_title"]}</h2><p class="section-lead">{lead or t["cta_lead"]}</p>'
-            f'{cta_buttons(center=True, wa_text=None, lang=lang, pos="cta_band")}</div></section>')
+            f'{cta_buttons(wa_text=None, lang=lang, pos="cta_band")}</div>'
+            f'<img class="cta-mascot" src="~/assets/img/mascot-v5-480.webp" srcset="~/assets/img/mascot-v5-240.webp 240w, ~/assets/img/mascot-v5-480.webp 480w" sizes="240px" alt="" width="240" height="228" loading="lazy"></section>')
 
 
 def breadcrumb_html(crumbs):
@@ -387,7 +388,7 @@ def header_html(path, lang="en", alt_path=None):
 <header class="header">
   <div class="container header-inner">
     <a href="{home}" class="brand" aria-label="{C.NAME} — {t["home"]}">
-      <picture><source srcset="~/assets/img/logo-head-v4-60.webp 1x, ~/assets/img/logo-head-v4-120.webp 2x, ~/assets/img/logo-head-v4-180.webp 3x" type="image/webp"><img src="~/assets/img/logo-head-v4-120.png" alt="{C.NAME} logo" width="60" height="60"></picture>
+      <picture><source srcset="~/assets/img/logo-head-v5-60.webp 1x, ~/assets/img/logo-head-v5-120.webp 2x, ~/assets/img/logo-head-v5-180.webp 3x" type="image/webp"><img src="~/assets/img/logo-head-v5-120.png" alt="{C.NAME} logo" width="60" height="60"></picture>
       <span class="brand-text"><strong>Uncle Thomas</strong><small>Locksmith · Since {C.FOUNDED}</small></span>
     </a>
     <nav class="nav" aria-label="Main">{"".join(nav)}</nav>
@@ -423,7 +424,7 @@ def footer_html(lang="en"):
     return f'''<footer class="footer">
   <div class="container footer-grid">
     <div>
-      <div class="footer-brand"><img src="~/assets/img/logo-icon-v4-96.webp" srcset="~/assets/img/logo-icon-v4-48.webp 1x, ~/assets/img/logo-icon-v4-96.webp 2x, ~/assets/img/logo-icon-v4-144.webp 3x" alt="" width="48" height="48" loading="lazy"><div><strong>{C.NAME}</strong><br>{C.SLOGAN}</div></div>
+      <div class="footer-brand"><img src="~/assets/img/logo-head-v5-120.webp" srcset="~/assets/img/logo-head-v5-60.webp 1x, ~/assets/img/logo-head-v5-120.webp 2x, ~/assets/img/logo-head-v5-180.webp 3x" alt="" width="48" height="48" loading="lazy"><div><strong>{C.NAME}</strong><br>{C.SLOGAN}</div></div>
       <ul class="contact-list">
         <li><span class="lbl">{t["hotline"]}:</span> <a href="tel:{C.PHONE_E164}" data-pos="footer">{C.PHONE}</a></li>
         <li><span class="lbl">WhatsApp:</span> <a href="{t["wa_link"]}" target="_blank" rel="noopener" data-pos="footer">{C.PHONE}</a></li>
@@ -437,7 +438,7 @@ def footer_html(lang="en"):
     </div>
     <details class="m-fold fgroup" open><summary><h2>{t["f_services"]}</h2></summary><ul>{svc}<li><a href="~/hdb-main-door-lock-replacement/">{"组屋大门锁（英文）" if lang == "zh" else "HDB main door locks"}</a></li><li><a href="~/hdb-gate-lock-replacement/">{"组屋铁门锁（英文）" if lang == "zh" else "HDB gate locks"}</a></li><li><a href="~/hdb-gate-digital-lock/">{"组屋铁门电子锁（英文）" if lang == "zh" else "Digital lock for HDB gate"}</a></li><li><a href="~/{loc("prices/", lang)}">{t["prices"]}</a></li></ul></details>
     <details class="m-fold fgroup" open><summary><h2>{t["f_areas"]}</h2></summary><ul>{towns}<li><a href="~/areas/">{t["all_areas"]}</a></li></ul></details>
-    <details class="m-fold fgroup" open><summary><h2>{t["f_guides"]}</h2></summary><ul>{gd}<li><a href="~/guides/">All guides →</a></li><li><a href="~/about/">About Uncle Thomas</a></li><li><a href="~/contact/">Contact</a></li><li><a href="~/privacy/">Privacy</a></li><li><a href="~/zh/" hreflang="zh-SG">中文</a></li></ul></details>
+    <details class="m-fold fgroup" open><summary><h2>{t["f_guides"]}</h2></summary><ul>{gd}<li><a href="~/guides/">{"所有指南 →" if lang == "zh" else "All guides →"}</a></li><li><a href="~/about/">{t["about"]}</a></li><li><a href="~/contact/">{"联系我们" if lang == "zh" else "Contact"}</a></li><li><a href="~/privacy/">{"隐私政策（英文）" if lang == "zh" else "Privacy"}</a></li><li><a href="~/zh/" hreflang="zh-SG">中文</a></li></ul></details>
   </div>
   <script>if(matchMedia("(max-width:639px)").matches)document.querySelectorAll("details.m-fold").forEach(function(d){{d.removeAttribute("open")}})</script>
   <div class="footer-bottom"><div class="container">© <span data-year>{date.today().year}</span> {C.NAME}{uen} · {t["bottom"]}</div></div>
@@ -504,7 +505,7 @@ def render(path, title, desc, body, schema_nodes, og_type="website", preload_img
 <meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{url}">{hreflang}
 <meta name="robots" content="index, follow, max-image-preview:large">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#021b3a">
 <meta property="og:type" content="{og_type}">
 <meta property="og:site_name" content="{C.NAME}">
 <meta property="og:locale" content="{og_locale}">
@@ -520,9 +521,10 @@ def render(path, title, desc, body, schema_nodes, og_type="website", preload_img
 <meta name="twitter:image" content="{C.SITE}/{og_image(path)}">
 <meta name="geo.region" content="SG">
 <meta name="geo.placename" content="Singapore">
-<link rel="icon" href="~/assets/img/favicon-v4.ico" sizes="48x48">
-<link rel="icon" type="image/png" sizes="32x32" href="~/assets/img/favicon-v4-32.png">
-<link rel="apple-touch-icon" href="~/assets/img/apple-touch-icon-v4.png">
+<link rel="icon" href="~/assets/img/favicon-v5.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="~/assets/img/favicon-v5-32.png">
+<link rel="icon" type="image/png" sizes="96x96" href="~/assets/img/favicon-v5-96.png">
+<link rel="apple-touch-icon" href="~/assets/img/apple-touch-icon-v5.png">
 <link rel="manifest" href="~/site.webmanifest">
 <link rel="preload" href="~/assets/fonts/poppins-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="~/assets/fonts/poppins-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>{pre}
@@ -541,6 +543,9 @@ def render(path, title, desc, body, schema_nodes, og_type="website", preload_img
 </html>
 '''
     doc = fill(doc, prefix)
+    # keep the phone number on one line (no-break space) in the visible page text
+    _head, _sep, _main = doc.partition('<main id="main">')
+    doc = _head + _sep + _main.replace(C.PHONE, C.PHONE.replace(" ", "\u00a0"))
     out = os.path.join(ROOT, path, "index.html") if path else os.path.join(ROOT, "index.html")
     os.makedirs(os.path.dirname(out), exist_ok=True)
     with open(out, "w", encoding="utf-8") as f:
@@ -833,6 +838,7 @@ def main():
             stable = re.sub(r'<a class="g-rating".*?</a>', "", stable, flags=re.S)
             stable = re.sub(r'class="rv-score">[^<]*', 'class="rv-score">', stable)
             stable = re.sub(r"\b\d+(\.\d+)?(?= Google reviews| reviews on Google| reviews\b)", "N", stable)
+            stable = stable.replace(C.PHONE.replace(" ", "\u00a0"), C.PHONE)   # layout only, not a content change
             digest = "v2:" + hashlib.md5(stable.encode()).hexdigest()
             legacy = hashlib.md5(body_html.encode()).hexdigest()
             old = lm.get(p or "/")
@@ -865,8 +871,8 @@ def main():
     with open(os.path.join(ROOT, "site.webmanifest"), "w") as f:
         json.dump({"name": C.NAME, "short_name": "Uncle Thomas", "start_url": "./", "display": "standalone",
                    "background_color": "#ffffff", "theme_color": "#ffffff",
-                   "icons": [{"src": "assets/img/icon-v4-192.png", "sizes": "192x192", "type": "image/png"},
-                             {"src": "assets/img/icon-v4-512.png", "sizes": "512x512", "type": "image/png"}]}, f, indent=2)
+                   "icons": [{"src": "assets/img/icon-v5-192.png", "sizes": "192x192", "type": "image/png"},
+                             {"src": "assets/img/icon-v5-512.png", "sizes": "512x512", "type": "image/png"}]}, f, indent=2)
 
     # llms.txt (summary for AI assistants / answer engines); links follow llmstxt.org: "- [Title](url)"
     def llms_title(p):
@@ -900,7 +906,7 @@ def main():
         lines.append(f"- Email: {C.EMAIL}")
     # Every list item under an H2 links to a page (llmstxt.org format): jobs -> the town page.
     lines += ["", "## Recent jobs (real, owner-confirmed)"] + [
-        f"- [{j['date']}]({abs_url('areas/' + j['area'] + '/')}): {j['text']}" for j in C.JOBS]
+        f"- [{j.get('date') or j['label']}]({abs_url(j.get('page') or 'areas/' + j['area'] + '/')}): {j['text']}" for j in C.JOBS]
     lines += ["", "## Prices (from)"]
     for label, p, price, note in C.PRICES:
         amount = "from S$" + str(price) if isinstance(price, int) else price

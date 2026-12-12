@@ -102,7 +102,7 @@ DATA = {
  battery="Bumil electronic safes run on batteries. If the keypad goes dark, try fresh batteries first, following the manual for where they go on your model.",
  key="Check whether your Bumil model has an emergency key, and keep it outside the safe.",
  code="Codes are changed with the door open, following your model's manual.",
- forgot="If the code is forgotten and there's no emergency key, a safesmith can open the safe. When a Bumil keypad lock has failed, the lock can often be replaced so you keep the safe.",
+ forgot="If the code is forgotten and there's no emergency key, a safe locksmith can open the safe. When a Bumil keypad lock has failed, the lock can often be replaced so you keep the safe.",
  quirk="When an older Bumil keypad stops working even with new batteries, the keypad lock itself may have failed. We've opened Bumil safes like this and fitted a new electronic keypad lock, so the owner kept the same safe.",
  sources=[("Korea JoongAng Daily: Korean safes (Bumilsafe Mfg.)", "https://www.koreajoongangdaily.com/business/korean-safes-are-cracking-open-new-market/10061036"), ("Bumil: certifications and manual downloads (official)", "https://www.bumilsafe.com/article/%EC%84%A4%EB%AA%85%EC%84%9C-%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C/7/95/")],
  faqs=[("My Bumil safe keypad is dead even with new batteries. Do I need a new safe?", "Usually not. The keypad lock can often be replaced after the safe is opened. See our photos on the safe combination change page."),
@@ -122,12 +122,12 @@ DATA = {
 "Chubb": dict(
  about="Chubbsafes traces back to the Chubb brothers' lock workshop founded in 1818 in England. Since 2000 the Chubbsafes brand has been owned under licence by Sweden's Gunnebo Group. Older Chubb safes still turn up in Singapore offices and shophouses.",
  battery="Electronic safe locks run on batteries; mechanical dial and key locks need none. Check which yours has before buying batteries.",
- key="If your Chubb safe has a key lock and the key is lost, the lock usually has to be opened by a safesmith and a new lock fitted.",
- code="Changing the combination on a mechanical dial lock needs a change key and care, because a mistake can lock you out. It's a safesmith's job.",
- forgot="Forgotten combinations on old Chubb dial safes are a classic safesmith job. Don't keep spinning the dial or force the handle.",
+ key="If your Chubb safe has a key lock and the key is lost, the lock usually has to be opened by a safe locksmith and a new lock fitted.",
+ code="Changing the combination on a mechanical dial lock needs a change key and care, because a mistake can lock you out. It's a safe locksmith's job.",
+ forgot="Forgotten combinations on old Chubb dial safes are a classic safe locksmith job. Don't keep spinning the dial or force the handle.",
  quirk="Chubbsafes are graded for burglary resistance (grades I to VI for safes) by the European Certification Body, and certified for 30, 60 or 120 minutes of fire protection for paper or data.",
  sources=[("Chubbsafes (Wikipedia)", "https://en.wikipedia.org/wiki/Chubbsafes"), ("Chubbsafes (official)", "https://www.chubbsafes.com/")],
- faqs=[("Can you open an old Chubb safe without the combination?", "Yes. Old Chubb dial safes are a safesmith's job. We check ownership first, then open it and can fit a new lock."),
+ faqs=[("Can you open an old Chubb safe without the combination?", "Yes. Old Chubb dial safes are a safe locksmith's job. We check ownership first, then open it and can fit a new lock."),
        ("Who owns Chubb safes now?", "Since 2000, the Chubbsafes brand has been owned under licence by Gunnebo Group.")]),
 
 "Burg-Wächter": dict(
@@ -148,7 +148,7 @@ DATA = {
  battery="Most digital safe boxes like the Morries models run on AA batteries in a compartment on the inside of the door, which you can't reach while the safe is locked. That's why the emergency key matters: it's the usual way in when the batteries have died.",
  key="The emergency key is the usual way in when the battery is flat or the code is forgotten, which is why so many people search \"Morries safe box cannot open without key\". It usually sits behind a small cover near the keypad. If the key is lost, or it turns but the door still won't open, don't force the handle or the keyhole.",
  code="On most safe boxes of this type, the code is changed from inside the open door, using a small reset button and then entering a new code on the keypad. Because Morries hasn't published its manual online, check the paper manual that came with the safe, or test a new code with the door open before you close it.",
- forgot="If you've forgotten the code, the emergency key is your first option. With no key and no code, the safe needs a safesmith: we open it after checking that it's yours, and where the lock still works we keep the safe usable.",
+ forgot="If you've forgotten the code, the emergency key is your first option. With no key and no code, the safe needs a safe locksmith: we open it after checking that it's yours, and where the lock still works we keep the safe usable.",
  quirk="A digital safe box that beeps but won't open with the right code usually has weak batteries, or the bolt is pressed against the door frame. Try pressing the door firmly shut while you turn the knob.",
  sources=[],
  faqs=[("My Morries safe box cannot open without the key. What now?", "If the batteries are flat or the code is forgotten, the emergency key is the normal way in. If the key is lost, call us: we open the safe after checking ownership."),
@@ -159,12 +159,12 @@ DATA = {
  about="Uchida fire-resistant safes, with digital or dial locks, are listed by retailers in the region: for example the UBO-140E digital fire-resistant safe, listed by <a href=\"https://mall.lapasar.com/products/156448\" target=\"_blank\" rel=\"noopener\">Lapasar</a>. Many are heavy (the UBO-140E is listed at 140 kg) and are used in homes, shops and offices.",
  battery="On Uchida digital safes, as on most heavy fire-resistant safes with keypads, a dead battery leaves the keypad dark or makes it beep without the bolt moving. Change the batteries if you can reach them. If they're inside the locked door, use the key.",
  key="Many Uchida models combine a keypad or dial with a key, and models differ in what the key does: the UBO-140E listing describes a magnetic touch key for overriding a forgotten password, while on some dual-lock safes the key only works together with the code. That's why \"Uchida safe box how to open\" is such a common search. Check which lock your model has before calling.",
- code="Uchida doesn't publish its manuals online. On most digital fire-resistant safes, the code is changed with the door open, using a reset or programming button inside the door. On dial models, changing the combination is a job for a safesmith, because a mistake can lock you out for good.",
- forgot="For an Uchida digital safe with a forgotten code, try the key first if your model has a key-only override. For dial models, or safes where the key doesn't override the code, a safesmith is the way in. Many dial locks can be opened without drilling.",
+ code="Uchida doesn't publish its manuals online. On most digital fire-resistant safes, the code is changed with the door open, using a reset or programming button inside the door. On dial models, changing the combination is a job for a safe locksmith, because a mistake can lock you out for good.",
+ forgot="For an Uchida digital safe with a forgotten code, try the key first if your model has a key-only override. For dial models, or safes where the key doesn't override the code, a safe locksmith is the way in. Many dial locks can be opened without drilling.",
  quirk="Like most heavy fire-resistant safes, an older Uchida can have a door that sits tight in its frame, so the bolt binds. Push the door in firmly before turning the handle.",
  sources=[],
  faqs=[("How do I open an Uchida safe box?", "Use your code, or the override key if your model has one. If the code is forgotten or the dial won't open, call us: we open Uchida digital and dial safes after checking ownership."),
-       ("I forgot my Uchida safe box password. What can I do?", "Try the key if your model has a key override. If the key doesn't override the code on your model, or it's a dial safe, a safesmith can open it, often without drilling."),
+       ("I forgot my Uchida safe box password. What can I do?", "Try the key if your model has a key override. If the key doesn't override the code on your model, or it's a dial safe, a safe locksmith can open it, often without drilling."),
        ("Can you change the combination on an Uchida dial safe?", "Yes. Uncle Thomas changes combinations on mechanical dial safes and tests the new one with you before he leaves.")]),
 
 "Leeco": dict(
@@ -172,7 +172,7 @@ DATA = {
  battery="On Leeco safes with an electronic keypad, flat batteries are the most common reason the safe won't respond. If the battery box is on the outside or reachable, replace them with fresh alkaline batteries first. If the keypad stays dark, use the key.",
  key="Many Leeco fire-resistant safes have a key lock as well as a keypad or dial. Find out whether yours needs the key alone or the key and the code together. Keep the key outside the safe and away from the paperwork inside it.",
  code="People search \"Leeco safe box forgot password\" because the manuals are hard to find in English, and Leeco doesn't publish them online. On most keypad models, the code is reset from inside the open door. Dial models differ: the ES-7's listing says its factory-set dial combination can't be changed.",
- forgot="If you've forgotten the code on a Leeco safe and the key alone won't open it, a safesmith can. We open it after checking ownership, and where possible we keep the safe usable and set a new code with you.",
+ forgot="If you've forgotten the code on a Leeco safe and the key alone won't open it, a safe locksmith can. We open it after checking ownership, and where possible we keep the safe usable and set a new code with you.",
  quirk="Leeco's office safes and steel cabinets are often moved between premises. A safe that won't open after a move may have a door that's dropped slightly on its hinges, pressing the bolts against the frame.",
  sources=[],
  faqs=[("I forgot my Leeco safe box password. Can you open it?", "Yes. We open Leeco safes after checking ownership, and set a new code with you where the lock still works."),
@@ -184,7 +184,7 @@ DATA = {
  battery="Like most small electronic safe boxes, a Premier safe box runs on batteries. If the keypad is dim, slow to respond or beeps without opening, weak batteries are the first suspect. Where the battery cover is on the inside of the door, you'll need the emergency key to reach them.",
  key="Small safe boxes usually come with two emergency keys, often behind a cover beside the keypad. Store one away from the safe, ideally at a different address. Never keep the spare key inside the safe it opens.",
  code="To reset the password on a small electronic safe box, the usual method is: open the door, press the small reset button on the inside of the door, enter a new code and confirm it. Then test it twice with the door open before closing it.",
- forgot="Forgot the code and lost the keys? A safesmith can open a Premier safe box, usually with little or no damage, after checking that it's yours. In a rented room or office, we may need the landlord or manager to confirm.",
+ forgot="Forgot the code and lost the keys? A safe locksmith can open a Premier safe box, usually with little or no damage, after checking that it's yours. In a rented room or office, we may need the landlord or manager to confirm.",
  quirk="If a Premier safe box opens only sometimes, the battery contacts may be loose or corroded. Clean them, use fresh alkaline batteries, and don't mix old and new.",
  sources=[],
  faqs=[("How do I reset the password on a Premier safe box?", "On most small safe boxes like this, you open the door, press the reset button on the inside of the door, then enter a new code and confirm it. Test it with the door open before closing. If the safe is locked and the code is forgotten, use the emergency key or call us."),
@@ -237,7 +237,9 @@ def pills_html():
 
 # 17 Nov 2026: Yale safe searches are "battery dead (no key)" and "how to get into a Yale safe
 # when the battery is dead" (Search Console), so the title leads with that.
-TITLE_OVERRIDE = {"Yale": "Yale Safe Battery Dead or Won't Open? How to Get In"}
+# 12 Dec 2026: "bumil safe singapore" is the most common safe search we show for in Singapore.
+TITLE_OVERRIDE = {"Yale": "Yale Safe Battery Dead or Won't Open? How to Get In",
+                  "Bumil": "Bumil Safe Singapore: Forgot Password or Won't Open?"}
 DESC_OVERRIDE = {"Yale": "Yale safe battery dead, no override key, or won't open with the correct code? How a 9V battery can wake some models, what to try next, and 24/7 safe opening."}
 
 
@@ -292,7 +294,7 @@ def build(x):
 <p>This is the kind of {n} call we often get: {SCENARIO.get(n, "")}</p>
 {pic}{recent}
 <h2>When to call a safe locksmith</h2>
-<p>Call or WhatsApp {{PHONE}}, 24/7: safe opening from {{P_SAFE}}, priced from photos of the front and brand label, ownership checked first. More: <a href="~/safe-opening/">safe opening</a> · <a href="~/safe-combination-change/">lock replacement</a> · <a href="~/safe-installation/">safe installation</a> · <a href="~/guides/safe-drilling-explained/">drilling explained</a>. Not affiliated with {n}.</p>
+<p>Call or WhatsApp {{PHONE}}, 24/7: safe opening from {{P_SAFE}}, priced from photos of the front and brand label, ownership checked first. More: <a href="~/safe-opening/">safe locksmith service</a> · <a href="~/safe-combination-change/">lock replacement</a> · <a href="~/safe-installation/">safe installation</a> · <a href="~/guides/safe-drilling-explained/">drilling explained</a>. Not affiliated with {n}.</p>
 {src}
 <p>Other safe brands: {others} · <a href="~/safe-opening/#brands">all safe brands</a></p>
 </div></section>
