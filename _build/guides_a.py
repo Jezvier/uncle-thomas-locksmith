@@ -59,7 +59,7 @@ dict(
 </ul>
 
 <h2>8. After you're back in</h2>
-<p>If your keys were lost or stolen — especially together with anything showing your address — change the lock cylinder. It's the only way to be sure the old keys can't be used. If a key snapped because the lock was stiff, that lock is worn and is likely to fail again. Our <a href="~/lock-replacement/">lock replacement</a> service covers HDB main doors and gates, with a warranty that has no expiry date.</p>
+<p>If your keys were lost or stolen — especially together with anything showing your address — change the lock cylinder. It's the only way to be sure the old keys can't be used. If a key snapped because the lock was stiff, that lock is worn and is likely to fail again. Our <a href="~/lock-replacement/">lock replacement</a> service covers HDB main doors and gates, with our {WARRANTY_NAME}.</p>
 
 <h2>What it costs</h2>
 <p>The price depends on the lock, the time of day and whether anything needs replacing. You'll always know it before we start — see the full <a href="~/prices/">price list</a> and our <a href="~/guides/locksmith-cost-singapore/">guide to locksmith costs in Singapore</a>.</p>
@@ -121,7 +121,7 @@ dict(
 <p>If none of the above works, please don't pull hard on the handle or try to pry the lock off. Digital locks contain motors and electronics that break easily under force, and damage can turn a simple opening into a full replacement. Call a locksmith who works with digital locks. Uncle Thomas has developed his own damage-free methods for opening faulty digital locks of all brands — see <a href="~/digital-lock-opening/">digital lock opening</a>.</p>
 
 <h2>What it costs</h2>
-<p>The price depends on the brand, model and fault, and you'll know it before we come. WhatsApp a photo of the lock (front and inside if possible) to {PHONE}. If the lock is beyond saving, we can install a new one, and every installation comes with our no-expiry warranty. Whether a faulty lock can be repaired instead depends on the lock and the fault: the photo lets us tell you and quote. See all <a href="~/prices/">prices</a>.</p>
+<p>The price depends on the brand, model and fault, and you'll know it before we come. WhatsApp a photo of the lock (front and inside if possible) to {PHONE}. If the lock is beyond saving, we can install a new one, and every installation comes with our {WARRANTY_NAME}. Whether a faulty lock can be repaired instead depends on the lock and the fault: the photo lets us tell you and quote. See all <a href="~/prices/">prices</a>.</p>
 
 <h2>How to avoid a digital lock lockout</h2>
 <ul>
@@ -139,7 +139,7 @@ dict(
   ("How long do digital lock batteries last?", "Typically several months to about a year, depending on the lock and how often it's used. Replace them as soon as the low-battery warning appears."),
   ("Will a flat battery reset my codes?", "Usually not — most locks keep their codes when the batteries run out. Check your lock's manual to be sure."),
   ("Can I use any 9V battery for emergency power?", "Usually yes, if your lock uses 9V emergency power. Hold it firmly to the contacts. If your model uses USB, a power bank and the right cable will work."),
-  ("Do you repair digital locks?", "It depends on the lock and the fault: send a photo and we'll quote. If a repair isn't worth it, we replace the lock, with a no-expiry warranty."),
+  ("Do you repair digital locks?", "It depends on the lock and the fault: send a photo and we'll quote. If a repair isn't worth it, we replace the lock, with our {WARRANTY_NAME}."),
  ],
 ),
 # ---------------------------------------------------------------------------
@@ -242,7 +242,7 @@ dict(
 <p>Most lockouts can be opened without drilling or damaging the door. If a locksmith goes straight for the drill, ask why, and ask what a replacement lock will cost <em>before</em> they start. Drilling a lock out is sometimes necessary — for a broken lock body or some high-security locks — but it shouldn't be the first move on a standard HDB lock.</p>
 
 <h2>6. Ask about the warranty</h2>
-<p>If a lock is replaced or installed, ask what warranty comes with the work and for how long. A locksmith who stands behind their work will tell you clearly. Uncle Thomas covers every lock replacement and installation with a warranty that has no expiry date.</p>
+<p>If a lock is replaced or installed, ask what warranty comes with the work and for how long. A locksmith who stands behind their work will tell you clearly. With Uncle Thomas, if a lock we install turns out to be faulty, we swap it 1-to-1, for up to 2 years.</p>
 
 <h2>7. Get a receipt</h2>
 <p>Ask for a receipt or invoice showing the business name, what was done, and what you paid. You'll need it if anything goes wrong with the lock, and it helps if there's a dispute.</p>
@@ -277,7 +277,7 @@ dict(
 <li>Receipt?</li>
 </ol>
 
-<div class="callout navy"><p><strong>Uncle Thomas Locksmith:</strong> price before work, ID verified, damage-free first, and a no-expiry warranty. Call or WhatsApp {PHONE}, 24/7. <a href="~/about/">Meet Uncle Thomas</a>.</p></div>
+<div class="callout navy"><p><strong>Uncle Thomas Locksmith:</strong> price before work, ID verified, damage-free first, and our {WARRANTY_NAME}. Call or WhatsApp {PHONE}, 24/7. <a href="~/about/">Meet Uncle Thomas</a>.</p></div>
 """,
  faqs=[
   ("What's a fair price for a locksmith in Singapore?", "Published prices vary widely, and a low headline price can grow at the door. Compare the total for the whole job: digital locks, safes and replacements cost more than a basic lockout. Always confirm the total before work begins."),

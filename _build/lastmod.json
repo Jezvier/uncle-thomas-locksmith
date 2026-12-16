@@ -1,19 +1,19 @@
 {
 "/": {
-"date": "2026-12-12",
-"hash": "v2:4aa5446b502719b58a309d9ceb3a2c96"
+"date": "2026-12-16",
+"hash": "v2:cfca5477d849f7ee146ac60c8f1c8671"
 },
 "about/": {
-"date": "2026-11-17",
-"hash": "v2:6a4511d42bf44e9bf5b4fbd21743a0fa"
+"date": "2026-12-16",
+"hash": "v2:9ab0bf1c2d843ea1d39f361262682ee2"
 },
 "areas/": {
 "date": "2026-11-17",
 "hash": "v2:9fcda3fc4b055ef6f0ed44f0960f237a"
 },
 "areas/ang-mo-kio/": {
-"date": "2026-11-17",
-"hash": "v2:7fbf6037fec7e1218074554aade8f566"
+"date": "2026-12-16",
+"hash": "v2:01e7559b2d1eb1d7b14cd05a8b2fab1b"
 },
 "areas/bedok/": {
 "date": "2026-12-12",
@@ -32,8 +32,8 @@
 "hash": "v2:e089fbfa9117ce5f32faf9245bb4358b"
 },
 "areas/bukit-panjang/": {
-"date": "2026-11-17",
-"hash": "v2:cec932ac20286f0a4cf113d858eaf250"
+"date": "2026-12-16",
+"hash": "v2:7c8577864ca97ae11451a3eb7ad061bc"
 },
 "areas/bukit-timah/": {
 "date": "2026-11-17",
@@ -44,12 +44,12 @@
 "hash": "v2:f8b7c10fe313d61d94a4c697028f879b"
 },
 "areas/choa-chu-kang/": {
-"date": "2026-11-17",
-"hash": "v2:17bfdadda8bcd477688a9b24ce5a2d2f"
+"date": "2026-12-16",
+"hash": "v2:67e546537833cba1c7ab22d87ee0333f"
 },
 "areas/clementi/": {
-"date": "2026-12-12",
-"hash": "v2:cc97cc81e7ac26a4f94ae47d1ce8d1be"
+"date": "2026-12-16",
+"hash": "v2:25c24f73b42ea2f2cdac3f70405bfa45"
 },
 "areas/geylang/": {
 "date": "2026-12-12",
@@ -60,8 +60,8 @@
 "hash": "v2:e48c327fc417a8708e6f15e74747b1c8"
 },
 "areas/hougang/": {
-"date": "2026-11-17",
-"hash": "v2:64d347db21862f4cb798ac949412f11d"
+"date": "2026-12-16",
+"hash": "v2:0c99f3ec9a20624d3a36373a15c93e2f"
 },
 "areas/jurong/": {
 "date": "2026-10-29",
@@ -92,12 +92,12 @@
 "hash": "v2:a40ac69fbe374ac0d2181615df2b8314"
 },
 "areas/punggol/": {
-"date": "2026-12-12",
-"hash": "v2:f9c3ef0019825cfb8ab8b88e33e8f790"
+"date": "2026-12-16",
+"hash": "v2:91823e01928697b93565836f36537eda"
 },
 "areas/queenstown/": {
-"date": "2026-11-17",
-"hash": "v2:938ce96b738c0775e4c1ef19d98a37dc"
+"date": "2026-12-16",
+"hash": "v2:a9f8acff715c720ef25d9dcecead3cf9"
 },
 "areas/river-valley/": {
 "date": "2026-11-17",
@@ -116,16 +116,16 @@
 "hash": "v2:215f3a8c5a55f01afc42064ad14e9e7c"
 },
 "areas/serangoon/": {
-"date": "2026-12-12",
-"hash": "v2:3e22f587b1b8349e30da5b2d8276203c"
+"date": "2026-12-16",
+"hash": "v2:f1aed43ddbd8b17374bd2c326651e2c1"
 },
 "areas/tampines/": {
-"date": "2026-12-12",
-"hash": "v2:be7e2c1b4175ce4fd73a0c42a160c59a"
+"date": "2026-12-16",
+"hash": "v2:430cb8337988d8f643e467a32d0e4bca"
 },
 "areas/tanglin/": {
-"date": "2026-11-17",
-"hash": "v2:41815c79200861f8ac51c47986fc2957"
+"date": "2026-12-16",
+"hash": "v2:07f0eef83a854f624daaa077105be173"
 },
 "areas/toa-payoh/": {
 "date": "2026-11-17",
@@ -136,24 +136,24 @@
 "hash": "v2:8fb9569491b4c9cf9468a437d076ae0b"
 },
 "areas/yishun/": {
-"date": "2026-11-17",
-"hash": "v2:932169bc0ff4407ea1591e46a01c274c"
+"date": "2026-12-16",
+"hash": "v2:d343d50d740b8c7673a8b62aa05a9eef"
 },
 "broken-key-extraction/": {
-"date": "2026-11-15",
-"hash": "v2:4c4bf91714628f807afeb10589fd29e1"
+"date": "2026-12-16",
+"hash": "v2:718e40f1596f4f61610c407e0ced38ca"
 },
 "cabinet-lock/": {
 "date": "2026-11-17",
 "hash": "v2:6bdf06a6e7c6c59e3e0e15396994c238"
 },
 "car-key-duplicate/": {
-"date": "2026-12-12",
-"hash": "v2:9950a2cf265d29510d232141f023d7f4"
+"date": "2026-12-16",
+"hash": "v2:4d96f5675aea4e7378c75181a9a7cfdd"
 },
 "car-locksmith/": {
-"date": "2026-12-12",
-"hash": "v2:6ba46e5b3de92e22d719e5b9b2f886b2"
+"date": "2026-12-16",
+"hash": "v2:b5515dc3e6867562c381ae46ab0632a2"
 },
 "car-locksmith/audi/": {
 "date": "2026-11-17",
@@ -244,8 +244,8 @@
 "hash": "v2:0b640d29ec0306a59d8b059032f0a347"
 },
 "commercial-locksmith/": {
-"date": "2026-12-12",
-"hash": "v2:9474070f8d21f67d37bf4b5d89e12c62"
+"date": "2026-12-16",
+"hash": "v2:ac7af681f254bdbd2d21db0cbbc869fd"
 },
 "commercial-safe-services/": {
 "date": "2026-11-15",
@@ -256,12 +256,12 @@
 "hash": "v2:0b8735a130be0586e21c14d9a214faf0"
 },
 "digital-lock-installation/": {
-"date": "2026-12-12",
-"hash": "v2:6c1e5b99e5897bf84d4c8a92000accab"
+"date": "2026-12-16",
+"hash": "v2:4f1164d29482169082f91d5956207170"
 },
 "digital-lock-opening/": {
-"date": "2026-12-12",
-"hash": "v2:e964f2f1d666765fa65a719bd863bc66"
+"date": "2026-12-16",
+"hash": "v2:46b28ad3ddf3f31815302f17ee224be1"
 },
 "digital-lock-opening/aqara/": {
 "date": "2026-11-17",
@@ -340,48 +340,48 @@
 "hash": "v2:b430c40b298787cf4a24e590f1645187"
 },
 "emergency-locksmith/": {
-"date": "2026-12-12",
-"hash": "v2:862a504d99d061f234d5bc544450f3f5"
+"date": "2026-12-16",
+"hash": "v2:c7fdf9e2e89aafb1b0c9ebc6ddc7c99b"
 },
 "glass-door-lock/": {
-"date": "2026-11-17",
-"hash": "v2:dd38bbda555b5d98649b4a0a1eb3289a"
+"date": "2026-12-16",
+"hash": "v2:12c5dd6c1408953874e0a4090f22cbc6"
 },
 "guides/": {
 "date": "2026-11-17",
 "hash": "v2:58eacdbd7a85ec572a76a01ccbcc3405"
 },
 "guides/after-a-break-in/": {
-"date": "2026-11-15",
-"hash": "v2:98604c7de42c7e503c7f41f93654be97"
+"date": "2026-12-16",
+"hash": "v2:59093e1bbc7f079a66e35979f989e235"
 },
 "guides/car-key-fob-not-working/": {
 "date": "2026-11-17",
 "hash": "v2:c5fdac9f4cc5367293c1af88f5e9b4d8"
 },
 "guides/change-locks-new-home/": {
-"date": "2026-11-17",
-"hash": "v2:431d3b2a7a433207be422dfb7ad46bf7"
+"date": "2026-12-16",
+"hash": "v2:caad3ce4aafdf399be50e83566f61bc5"
 },
 "guides/digital-lock-battery-dead/": {
-"date": "2026-12-12",
-"hash": "v2:473275c7bc299e6d1aa1d96e49cce324"
+"date": "2026-12-16",
+"hash": "v2:5b6b14109cfc7142cce498797905b542"
 },
 "guides/digital-lock-fire-rated-door-scdf/": {
-"date": "2026-11-17",
-"hash": "v2:4d3d4fb1953bef2b82081d4e6ee17fb9"
+"date": "2026-12-16",
+"hash": "v2:a7c866cb69119eca3e099b81b22b9b05"
 },
 "guides/digital-lock-repair/": {
-"date": "2026-11-17",
-"hash": "v2:1b648134966dbb1b04f523b08d005717"
+"date": "2026-12-16",
+"hash": "v2:521a5dba41b3fcef2b6ec5dacf652cb2"
 },
 "guides/digital-vs-traditional-lock-hdb/": {
-"date": "2026-11-17",
-"hash": "v2:9d45e97cad0d910c47fc1de1e1fa1cc5"
+"date": "2026-12-16",
+"hash": "v2:5ff3164a67f0f74ea83eaeb99c8c5367"
 },
 "guides/door-lock-jammed/": {
-"date": "2026-11-17",
-"hash": "v2:2c3a0702d8432b8299dd13c285d786cb"
+"date": "2026-12-16",
+"hash": "v2:c292fb0723f58f82a729bd8f32964eff"
 },
 "guides/forgot-digital-lock-pin/": {
 "date": "2026-11-17",
@@ -392,12 +392,12 @@
 "hash": "v2:547fc5e221f354fddb0490c8619b1e7d"
 },
 "guides/hdb-gate-lock-types/": {
-"date": "2026-11-17",
-"hash": "v2:797962dad545cd9b7d46e00e8757112c"
+"date": "2026-12-16",
+"hash": "v2:794827696e52b4ebf4f94b4e314b3416"
 },
 "guides/how-to-choose-a-locksmith/": {
-"date": "2026-11-17",
-"hash": "v2:b663cad4232acc9d1df657c654a4fbfa"
+"date": "2026-12-16",
+"hash": "v2:c0541366cab76beb9575f8da6385672b"
 },
 "guides/how-to-choose-a-safe-locksmith/": {
 "date": "2026-12-12",
@@ -412,16 +412,16 @@
 "hash": "v2:8d236192098e28ed9adbad0627726892"
 },
 "guides/landlord-tenant-lock-change/": {
-"date": "2026-11-15",
-"hash": "v2:f05438c48879dd8e793b95dcc6172791"
+"date": "2026-12-16",
+"hash": "v2:c703ec358bd9623c270a9cf2acfe2e71"
 },
 "guides/locked-out-of-hdb-flat/": {
-"date": "2026-11-17",
-"hash": "v2:c32fe93ce6eff1120846e6ed84d5d3d4"
+"date": "2026-12-16",
+"hash": "v2:3caf3af4655068256b0fbf0df584913a"
 },
 "guides/locksmith-cost-singapore/": {
-"date": "2026-11-17",
-"hash": "v2:3f89bc496ef3e7f4674b5ce7d02e24e8"
+"date": "2026-12-16",
+"hash": "v2:9a4cf6d3266990950eb5562c6278321a"
 },
 "guides/lost-car-key-fob/": {
 "date": "2026-12-12",
@@ -432,8 +432,8 @@
 "hash": "v2:6d669dd2221ce3fedd6714ba103977a0"
 },
 "guides/lost-letterbox-key/": {
-"date": "2026-11-15",
-"hash": "v2:615cb64f093c333aeefde5a371ec09b0"
+"date": "2026-12-16",
+"hash": "v2:c5943028cf46f8236954fe2d458fce68"
 },
 "guides/lost-safe-key/": {
 "date": "2026-11-17",
@@ -468,40 +468,40 @@
 "hash": "v2:5400b3a63ce9f30c570bd6661c65abde"
 },
 "guides/smart-lock-for-hdb-gate/": {
-"date": "2026-11-17",
-"hash": "v2:00e2101e7bf73b02ca6f4062c0e2b6e2"
+"date": "2026-12-16",
+"hash": "v2:131ca072c38b98f3e994aa194576ecaa"
 },
 "hdb-gate-digital-lock/": {
-"date": "2026-11-17",
-"hash": "v2:2a30cf286fd59861446024b13dd87fff"
+"date": "2026-12-16",
+"hash": "v2:ba5ccade5f7e96c7b1d73dc3d1163016"
 },
 "hdb-gate-lock-replacement/": {
-"date": "2026-11-17",
-"hash": "v2:5d8ee0fadb861a595fb9aee75ccf3bf2"
+"date": "2026-12-16",
+"hash": "v2:f3fdc20d6cf3f8c6a7d1bbadd005844c"
 },
 "hdb-main-door-lock-replacement/": {
-"date": "2026-11-17",
-"hash": "v2:3ef2892043af525e6defe051ec36af58"
+"date": "2026-12-16",
+"hash": "v2:a0eefe89be1d7e61dc87c244ff2fcb28"
 },
 "hotel-safe-opening/": {
 "date": "2026-11-15",
 "hash": "v2:9595e928ffa7bb49d0d12de5be76f53d"
 },
 "letterbox-lock-replacement/": {
-"date": "2026-12-12",
-"hash": "v2:2b232706f0dc8583ac6551092a2442fd"
+"date": "2026-12-16",
+"hash": "v2:38084cd436552efae341bea8e73566da"
 },
 "lock-replacement/": {
-"date": "2026-12-12",
-"hash": "v2:1bbd5bee1de8aa8f14c813d740a63b17"
+"date": "2026-12-16",
+"hash": "v2:37694481dbc78d15f5c56e518037f38d"
 },
 "padlock-cutting/": {
-"date": "2026-12-12",
-"hash": "v2:3426c40987adf1b87165354772879d80"
+"date": "2026-12-16",
+"hash": "v2:dd88f59bbe8962c3ac4e79c308c7d902"
 },
 "prices/": {
-"date": "2026-12-12",
-"hash": "v2:ccd95eb2a8543db834cca4421856cc61"
+"date": "2026-12-16",
+"hash": "v2:533f41eb69afc3f04754f654c791b58f"
 },
 "privacy/": {
 "date": "2026-11-17",
@@ -584,32 +584,32 @@
 "hash": "v2:d0369fedb9594462b1a88e78fb8e1361"
 },
 "services/": {
-"date": "2026-12-12",
-"hash": "v2:2613ab8da58670eae054937b6c6417df"
+"date": "2026-12-16",
+"hash": "v2:43ae0b71d1f82b8babd9229eeaba9cfb"
 },
 "zh/": {
-"date": "2026-12-12",
-"hash": "v2:d22f0832da2ab4db61582f9dd9f136b7"
+"date": "2026-12-16",
+"hash": "v2:2539562d6ef3fafcdec45b7d7b1096e6"
 },
 "zh/car-locksmith/": {
 "date": "2026-12-12",
 "hash": "v2:7b428f229bce50eac1459817325ee606"
 },
 "zh/digital-lock-opening/": {
-"date": "2026-12-12",
-"hash": "v2:b45e0172c1ef099c907e33d1da3d7a97"
+"date": "2026-12-16",
+"hash": "v2:94b3f962884a1bf2999463a17812555d"
 },
 "zh/emergency-locksmith/": {
-"date": "2026-12-12",
-"hash": "v2:fc827c3050338b66df488185e834b9e3"
+"date": "2026-12-16",
+"hash": "v2:a085bf8da82c2564f3c020d786d43a15"
 },
 "zh/lock-replacement/": {
-"date": "2026-12-12",
-"hash": "v2:84d6e2a5035afe6a72673f078320918d"
+"date": "2026-12-16",
+"hash": "v2:f2c890e66f0d646e7a473ad7dc6213f5"
 },
 "zh/prices/": {
-"date": "2026-12-12",
-"hash": "v2:3d3524cbfa0594c9089cd90060c1857c"
+"date": "2026-12-16",
+"hash": "v2:6a89a2ebc8f1fa697fb0627763faddcc"
 },
 "zh/safe-opening/": {
 "date": "2026-12-12",

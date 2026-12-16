@@ -33,7 +33,7 @@ ZH_PRICES = [
 REVIEW_NOTE = "<!-- FILL: 中文内容须由母语人士审核后才正式上线 (a native Chinese speaker must review this page before launch). -->"
 
 ID_ZH = "为了您的安全，我们在开任何门、车或保险箱之前，都会先核对您的身份证、Singpass 或其他身份证明，以及居住或拥有证明，例如附有地址的身份证、租约、水电账单或车辆登记文件。"
-WARRANTY_ZH = "所有换锁及安装工作均享有保修，涵盖门锁本身和安装工程，且保修没有期限。"
+WARRANTY_ZH = "我们安装的锁如果有故障，最长2年内可一对一更换。"
 
 
 def price_table():
@@ -85,7 +85,7 @@ def build(x):
       <h1>新加坡开锁服务，<span class="hl">24小时上门开锁</span></h1>
       <p class="hero-sub">被锁在门外？打电话给 Uncle Thomas。大门、铁门、电子锁、保险箱和汽车都能开，尽可能不损坏门锁。出发前先报价，通常25至30分钟内到达。</p>
       {cta(lang="zh")}
-      <ul class="badges"><li>24小时，包括公共假期</li><li>全岛服务</li><li>美国受训，专开保险箱</li><li>核对身份</li><li>保修无期限</li></ul>
+      <ul class="badges"><li>24小时，包括公共假期</li><li>全岛服务</li><li>美国受训，专开保险箱</li><li>核对身份</li><li>最长2年一对一更换</li></ul>
     </div>
     <div class="hero-art"><picture><source srcset="~/assets/img/logo-badge-v5-320.webp 320w, ~/assets/img/logo-badge-v5-640.webp 640w" sizes="340px" type="image/webp">
       <img src="~/assets/img/logo-badge-v5-640.jpg" alt="Uncle Thomas 锁匠吉祥物手拿钥匙" width="340" height="340" fetchpriority="high"></picture></div>
@@ -97,7 +97,7 @@ def build(x):
     <div class="trust-item"><strong>自{C.FOUNDED}年</strong><span>{C.YEARS}年以上经验</span></div>
     <div class="trust-item"><strong>24小时</strong><span>夜间、周末、公共假期</span></div>
     <div class="trust-item"><strong>全岛服务</strong><span>新加坡每个地区</span></div>
-    <div class="trust-item"><strong>保修无期限</strong><span>所有换锁及安装</span></div>
+    <div class="trust-item"><strong>一对一更换</strong><span>新锁有故障，最长2年</span></div>
   </div>
 </section>
 
@@ -364,10 +364,10 @@ ZH_PAGES = {
  svc="Car locksmith: car unlocking", minp=80),
 "lock-replacement/": dict(
  title="新加坡换锁服务 | 组屋大门锁、铁门锁更换 S$100起",
- desc="换锁多少钱？大门或铁门换锁 S$100 起，包括新锁和安装。搬新家、钥匙不见、门锁坏了都可以上门换锁，全岛服务，保修无期限。电话 9224 9224。",
+ desc="换锁多少钱？大门或铁门换锁 S$100 起，包括新锁和安装。搬新家、钥匙不见、门锁坏了都可以上门换锁，全岛服务，最长2年保修。电话 9224 9224。",
  h1="新加坡换锁服务：大门锁、铁门锁、房门锁",
- sub="刚搬新家、钥匙不见了，或门锁坏了？Uncle Thomas 上门为您换锁，先报价再开工，每次换锁的保修都没有期限。",
- badges=["开工前报价", "保修无期限", "当场更换"],
+ sub="刚搬新家、钥匙不见了，或门锁坏了？Uncle Thomas 上门为您换锁，先报价再开工，新锁有故障，最长2年内一对一更换。",
+ badges=["开工前报价", "最长2年保修", "当场更换"],
  body="""
 <h2>什么时候应该换锁</h2>
 <ul>
@@ -394,7 +394,7 @@ ZH_PAGES = {
 <p>{WARRANTY}</p>
 """,
  faqs=[("搬新家应该换锁吗？", "应该。之前的屋主、租客或装修师傅可能还有钥匙。"),
-       ("你们修锁吗？", "要看锁的型号和故障：请发照片给我们报价。不值得修的话，我们为您换上新锁，比修理更可靠，并享有无期限保修。"),
+       ("你们修锁吗？", "要看锁的型号和故障：请发照片给我们报价。不值得修的话，我们为您换上新锁，比修理更可靠，如有故障，最长2年内可一对一更换。"),
        ("被锁在门外，可以顺便换锁吗？", "可以。我们先开门，如有需要，同一次上门就能换锁。"),
        ("换锁要多少钱？", "大门或铁门换锁 S$100 起，包括新锁和安装，开工前先确认价格。")],
  svc="Lock change and replacement", minp=100),
@@ -412,7 +412,7 @@ ZH_PAGES = {
 <ul>
 <li><strong>时间：</strong>白天（上午9点至傍晚6点）开锁 S$70 起；晚上、周末和公共假期 S$90 起。</li>
 <li><strong>锁的种类：</strong>普通门锁、电子锁或智能锁、汽车和保险箱的价格不同。电子锁开锁 S$150 起，汽车开锁 S$80 起。</li>
-<li><strong>是否需要换锁：</strong>如果锁已经坏了，换锁的价格包括新锁和安装，大门或铁门换锁 S$100 起，保修无期限。</li>
+<li><strong>是否需要换锁：</strong>如果锁已经坏了，换锁的价格包括新锁和安装，大门或铁门换锁 S$100 起，新锁有故障，最长2年内可一对一更换。</li>
 <li><strong>保险箱：</strong>{P_SAFE} 起，实际价格视牌子、大小、锁和故障而定。</li>
 <li><strong>汽车遥控钥匙复制：</strong>约 S$100–S$1,000，视车型而定（遥控钥匙和智能钥匙）。</li>
 </ul>

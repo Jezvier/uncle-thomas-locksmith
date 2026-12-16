@@ -3,7 +3,7 @@ Niche service pages (added 29 Oct 2026), built from Google SG autocomplete resea
 "hdb main door lock replacement (price)", "hdb gate lock replacement (price)",
 "car key duplicate singapore", "car key replacement singapore", "key fob duplicate".
 Uses only owner-confirmed facts: lock replacement from P_REPLACE incl. lock and
-installation, no-expiry warranty, no repairs, car key fob cloning for all major
+installation, 1-to-1 exchange warranty (up to 2 years), no repairs, car key fob cloning for all major
 brands (never Tesla) from a working key, NRIC checked against the log card.
 """
 import config as C
@@ -12,15 +12,15 @@ NICHE_SERVICES = [
 # ----------------------------------------------------------------------
 dict(
  path="hdb-main-door-lock-replacement/", short="HDB main door lock replacement", icon="lock",
- card="New lock for your HDB main door, from {P_REPLACE} including the lock and installation, with a no-expiry warranty.",
+ card="New lock for your HDB main door, from {P_REPLACE} including the lock and installation, with our {WARRANTY_NAME}.",
  title="HDB Main Door Lock Replacement Singapore | From S$100",
  title_exp="HDB Main Door Lock Replacement | Price Agreed First",
- desc="Change your HDB main door lock: lost keys, new flat, worn or jammed lock. From S$100 including lock and installation, no-expiry warranty. Call 9224 9224.",
+ desc="Change your HDB main door lock: lost keys, new flat, worn or jammed lock. From S$100 including lock and installation, up to 2-year warranty. Call 9224 9224.",
  h1="HDB Main Door Lock Replacement",
- sub="Lost keys, a new flat, a tenant moving out, or a lock that's stiff and jamming: Uncle Thomas replaces HDB main door locks across Singapore, with the price agreed first and a warranty that never expires.",
- badges=["From {P_REPLACE}", "No-expiry warranty", "Price agreed first"],
+ sub="Lost keys, a new flat, a tenant moving out, or a lock that's stiff and jamming: Uncle Thomas replaces HDB main door locks across Singapore, with the price agreed first and our {WARRANTY_NAME}.",
+ badges=["From {P_REPLACE}", "Up to 2-year warranty", "Price agreed first"],
  body="""
-<p><strong>The short answer:</strong> an HDB main door lock change starts from {P_REPLACE}, including the new lock and installation. WhatsApp {PHONE} photos of your lock from both sides and the door edge, and we'll confirm the exact price before we come. Every lock we fit comes with our warranty, with no expiry date.</p>
+<p><strong>The short answer:</strong> an HDB main door lock change starts from {P_REPLACE}, including the new lock and installation. WhatsApp {PHONE} photos of your lock from both sides and the door edge, and we'll confirm the exact price before we come. Every lock we fit comes with our {WARRANTY_NAME}.</p>
 
 <h2>When to change your HDB main door lock</h2>
 <ul>
@@ -51,7 +51,7 @@ dict(
 <li><strong>We test it with you</strong> and hand over the new keys. Every old key stops working.</li>
 </ol>
 
-<div class="callout navy"><p><strong>Our warranty:</strong> every lock replacement and installation comes with our warranty, with no expiry date.</p></div>
+<div class="callout navy"><p><strong>Our warranty:</strong> if a lock we install turns out to be faulty, we'll swap it 1-to-1, for up to 2 years.</p></div>
 
 <h2>Locked out with a broken lock?</h2>
 <p>We open the door first, then repair or replace the lock in the same visit if it needs it. Whether a repair is worth it depends on the lock and the fault; we quote before we start. See <a href="~/emergency-locksmith/">emergency locksmith</a>.</p>
@@ -59,23 +59,23 @@ dict(
 <p>Doing the gate as well? See <a href="~/hdb-gate-lock-replacement/">HDB gate lock replacement</a>, or find out which metal gate lock you have in our <a href="~/guides/hdb-gate-lock-types/">guide to HDB gate lock types</a>.</p>
 """,
  faqs=[
-  ("How much does it cost to change an HDB main door lock?", "From {P_REPLACE}, including the new lock and installation, with a no-expiry warranty. The price depends on the lock you choose, and we confirm it before we come."),
+  ("How much does it cost to change an HDB main door lock?", "From {P_REPLACE}, including the new lock and installation, with our {WARRANTY_NAME}. The price depends on the lock you choose, and we confirm it before we come."),
   ("Will a new lock fit my HDB door's existing holes?", "We choose a lock that suits your door's cut-out. If the old lock left extra holes, a stainless cover plate hides them neatly; on a fire-rated door we avoid making new ones."),
   ("Can you change the lock on a fire-rated HDB main door?", "Yes. We keep the door intact and leave the door closer in place. For digital locks on fire-rated doors, the lock must be certified for fire resistance, rated at least as high as the door."),
-  ("Do you repair HDB door locks?", "No. We replace faulty locks with new ones, which are more reliable and come with our no-expiry warranty."),
+  ("Do you repair HDB door locks?", "No. We replace faulty locks with new ones, which are more reliable and come with our {WARRANTY_NAME}."),
   ("Can you change the lock the same day?", "Often, yes. WhatsApp photos of your lock to {PHONE} and we'll tell you when we can come."),
  ],
 ),
 # ----------------------------------------------------------------------
 dict(
  path="hdb-gate-lock-replacement/", short="HDB gate lock replacement", icon="lock",
- card="Rusty, stiff or broken HDB gate lock? New gate lock from {P_REPLACE}, supply and installation, no-expiry warranty.",
+ card="Rusty, stiff or broken HDB gate lock? New gate lock from {P_REPLACE}, supply and installation, with our {WARRANTY_NAME}.",
  title="HDB Gate Lock Replacement Singapore | From S$100",
  title_exp="HDB Gate Lock Replacement & Change | Price Agreed First",
- desc="Rusty, stiff or broken HDB gate lock, or lost the key? New gate lock from S$100 including installation, with a no-expiry warranty. Digital gate locks too.",
+ desc="Rusty, stiff or broken HDB gate lock, or lost the key? New gate lock from S$100 including installation, up to 2-year warranty. Digital gate locks too.",
  h1="HDB Gate Lock Replacement",
  sub="HDB gate locks face rain, corridor washing and daily slamming, so they wear out faster than door locks. Uncle Thomas replaces HDB gate locks across Singapore, mechanical or digital, with the price agreed first.",
- badges=["From {P_REPLACE}", "Mechanical or digital", "No-expiry warranty"],
+ badges=["From {P_REPLACE}", "Mechanical or digital", "Up to 2-year warranty"],
  body="""
 <p><strong>The short answer:</strong> an HDB gate lock change starts from {P_REPLACE}, including the new lock and installation. Send photos of your gate lock from both sides to {PHONE} for the exact price before we come.</p>
 
@@ -117,12 +117,12 @@ dict(
 <li><strong>We fit the new lock</strong>, check the bolt lines up with the frame, and hand over new keys.</li>
 </ol>
 
-<div class="callout navy"><p><strong>Our warranty:</strong> every lock replacement and installation comes with our warranty, with no expiry date.</p></div>
+<div class="callout navy"><p><strong>Our warranty:</strong> if a lock we install turns out to be faulty, we'll swap it 1-to-1, for up to 2 years.</p></div>
 
 <p>Changing the main door lock too? See <a href="~/hdb-main-door-lock-replacement/">HDB main door lock replacement</a>.</p>
 """,
  faqs=[
-  ("How much does it cost to replace an HDB gate lock?", "From {P_REPLACE}, including the new lock and installation, with a no-expiry warranty. We confirm the price from photos before we come."),
+  ("How much does it cost to replace an HDB gate lock?", "From {P_REPLACE}, including the new lock and installation, with our {WARRANTY_NAME}. We confirm the price from photos before we come."),
   ("Can you put a digital lock on my HDB gate?", "Yes. We install digital gate locks of every brand, and can match them to your door lock."),
   ("My gate lock is rusty and hard to turn. Can you repair it?", "It depends on how far the rust has gone: send a photo and we'll quote. A badly rusted gate lock is best replaced, so it doesn't jam with you outside."),
   ("Why won't my HDB gate bolt slot in properly?", "Often the gate has dropped slightly on its hinges, so the bolt no longer lines up. If the lock itself is worn, replacing it fixes the problem."),
@@ -242,7 +242,7 @@ dict(
 </ul>
 
 <h2>After the key is out</h2>
-<p>If the lock still works, you're done. If the lock was worn enough to snap a key, or was damaged in the process, we replace it rather than repair it, so it doesn't happen again. Every replacement comes with our no-expiry warranty. See <a href="~/lock-replacement/">lock replacement</a>. We don't cut new keys: if you've no working key left, the lock is replaced and you get a new set.</p>
+<p>If the lock still works, you're done. If the lock was worn enough to snap a key, or was damaged in the process, we replace it rather than repair it, so it doesn't happen again. Every replacement comes with our {WARRANTY_NAME}. See <a href="~/lock-replacement/">lock replacement</a>. We don't cut new keys: if you've no working key left, the lock is replaced and you get a new set.</p>
 
 <h2>Why keys snap</h2>
 <ul>
@@ -352,9 +352,9 @@ dict(
  desc="Glass door or sliding door lock stuck, broken or key lost? We open and replace glass door locks for offices and shops, and sliding door locks for homes, 24/7.",
  h1="Glass Door and Sliding Door Locks: Opening and Replacement",
  sub="Frameless glass doors at offices and shops, and sliding doors at home, use their own kinds of locks. Uncle Thomas opens them when they're stuck and replaces them when they fail.",
- badges=["Offices, shops & homes", "Price agreed first", "No-expiry warranty"],
+ badges=["Offices, shops & homes", "Price agreed first", "Up to 2-year warranty"],
  body="""
-<p><strong>The short answer:</strong> WhatsApp {PHONE} a photo of the lock and the door. We'll tell you how we'd open or replace it and the price before we come. Every replacement lock comes with our no-expiry warranty.</p>
+<p><strong>The short answer:</strong> WhatsApp {PHONE} a photo of the lock and the door. We'll tell you how we'd open or replace it and the price before we come. Every replacement lock comes with our {WARRANTY_NAME}.</p>
 
 <h2>Glass door locks</h2>
 <p>Frameless glass doors at offices, shops and clinics usually lock in one of these ways:</p>
@@ -369,14 +369,14 @@ dict(
 <p>Sliding doors to balconies, patios and shop fronts use hook locks and latches built into the frame. Over time they stop catching, the key stops turning, or the door locks and won't release. We open stuck sliding doors and replace the lock or latch.</p>
 
 <h2>Why replace, not repair</h2>
-<p>Some glass door and sliding door locks can be repaired, depending on the fault: send a photo and we'll quote. A badly worn lock is replaced with a new one, so the problem doesn't come back, with our no-expiry warranty.</p>
+<p>Some glass door and sliding door locks can be repaired, depending on the fault: send a photo and we'll quote. A badly worn lock is replaced with a new one, so the problem doesn't come back, with our {WARRANTY_NAME}.</p>
 
 <h2>For businesses</h2>
 <p>We work 24/7 so you can open on time, confirm authorisation from the business first, and issue invoices. See <a href="~/commercial-locksmith/">commercial locksmith</a>.</p>
 """,
  faqs=[
   ("Can you change the lock on a glass office door?", "Yes. We replace glass door patch locks, rail locks and locking handles, after confirming authorisation from the business."),
-  ("My sliding door won't lock any more. Can you fix it?", "We replace worn sliding door locks and latches rather than repair them, with our no-expiry warranty."),
+  ("My sliding door won't lock any more. Can you fix it?", "We replace worn sliding door locks and latches rather than repair them, with our {WARRANTY_NAME}."),
   ("We lost the key to our glass shop door. Can you open it?", "Yes, 24/7. We open it and can replace the lock so the lost key no longer works."),
   ("How much does a glass door lock replacement cost?", "It depends on the lock type. WhatsApp a photo of the lock and door to {PHONE} for a price before we come."),
  ],
@@ -438,19 +438,19 @@ RELATED.update({
 # gate" etc. landing on the buying guide. This is the matching service page
 # (supply + install). Facts: digital lock installation labour from
 # P_DIGITAL_INSTALL, lock "supplied by you or us" (config.PRICES), all brands,
-# no-expiry warranty, no repairs. HDB gate rule cites the HDB renovation
+# 1-to-1 exchange warranty (up to 2 years), no repairs. HDB gate rule cites the HDB renovation
 # guidelines (same source as guides/hdb-gate-lock-types). SCDF rule covers
 # digital locks on fire-rated DOORS only.
 NICHE_SERVICES += [
 dict(
  path="hdb-gate-digital-lock/", short="Digital lock for HDB gate", icon="lock",
- card="A digital or smart lock for your HDB gate: supplied and installed, or fitted to one you bought, with a no-expiry warranty.",
+ card="A digital or smart lock for your HDB gate: we supply and install one, or fit the one you bought.",
  title="Digital Lock for HDB Gate Singapore | Supply & Install",
- title_exp="HDB Gate Digital Lock Installation | No-Expiry Warranty",
- desc="Digital or smart lock for your HDB gate: we check your gate, supply a lock or fit the one you bought, and set it up with you. All brands, no-expiry warranty.",
+ title_exp="HDB Gate Digital Lock Installation | Up to 2-Year Warranty",
+ desc="Digital or smart lock for your HDB gate: we check your gate, supply a lock or fit the one you bought, and set it up with you. All brands, up to 2-year warranty.",
  h1="Digital Lock for Your HDB Gate: Supply and Installation",
  sub="Keyless at the gate as well as the door. Uncle Thomas fits digital and smart locks on HDB metal gates across Singapore: he checks your gate first, supplies a lock that suits it or fits the one you bought, and sets it up with you.",
- badges=["Installation from {P_DIGITAL_INSTALL}", "Your lock or ours", "No-expiry warranty"],
+ badges=["Installation from {P_DIGITAL_INSTALL}", "Your lock or ours", "Up to 2-year warranty"],
  body="""
 <p><strong>The short answer:</strong> installing a digital lock on an HDB gate starts from {P_DIGITAL_INSTALL} for labour. We can supply the lock, or fit one you've already bought. WhatsApp photos of your gate (front, back and the edge where the lock goes) to {PHONE}, and we'll confirm what fits and give you the full price before we come.</p>
 
@@ -494,7 +494,7 @@ dict(
 <li><strong>We set it up with you:</strong> PINs, fingerprints, cards and app, and where the emergency power point is.</li>
 </ol>
 
-<div class="callout navy"><p><strong>Our warranty:</strong> every lock we install comes with our warranty, with no expiry date.</p></div>
+<div class="callout navy"><p><strong>Our warranty:</strong> if a lock we install turns out to be faulty, we'll swap it 1-to-1, for up to 2 years.</p></div>
 
 <h2>Locked out at the gate?</h2>
 <p>Flat batteries, or a keypad that stopped responding after rain? We open digital gate locks of every brand: see <a href="~/digital-lock-opening/">digital lock opening</a>. If the lock has failed, we repair or replace it in the same visit, depending on the fault, and quote before we start.</p>
@@ -507,7 +507,7 @@ dict(
   ("Can my HDB gate take a digital lock?", "Most HDB metal gates can take a rim digital lock, and some can take a mortise lock. Send us photos of your gate so we can confirm before you buy."),
   ("Does a digital lock on an HDB gate need fire certification?", "SCDF's rule on fire-resistance certification covers digital locks on fire-rated doors. If you're fitting a matching gate and door set, the main door lock is the one to check."),
   ("Will rain damage a digital gate lock?", "Rain and corridor washing are the main reasons gate locks fail. Choose a model sold for gates, with its water resistance stated, and wipe the keypad dry after heavy rain."),
-  ("Is there a warranty?", "Yes. Every installation comes with our warranty, with no expiry date."),
+  ("Is there a warranty?", "Yes. {WARRANTY_FULL} Ask us how long the cover is for the lock you choose."),
  ],
 ),
 ]

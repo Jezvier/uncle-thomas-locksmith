@@ -10,7 +10,7 @@ BRANDS = ", ".join(C.DIGITAL_LOCK_BRANDS)
 
 ID_POLICY = ("For your security, we check ID before every job — your NRIC, Singpass or other ID proof — "
              "and proof of residence or ownership, for example NRIC with your address, a tenancy agreement or utility bill, or the car's log card on OneMotoring.")
-WARRANTY = "Every lock replacement and installation comes with our warranty, covering both the lock and our installation, with no expiry date."
+WARRANTY = C.TOKENS["WARRANTY_FULL"]
 NO_REPAIR = ("We don't do key duplication or key cutting (the one exception is car key fobs, which we clone). "
              "Whether a faulty lock can be repaired depends on the lock and the fault: send a photo and we'll quote. If a repair isn't worth it, we replace the lock, so the problem doesn't come back.")
 
@@ -54,7 +54,7 @@ dict(
 </ul>
 
 <h2>Damage-free first</h2>
-<p>With {YEARS}+ years in the trade, Uncle Thomas opens most mechanical and digital locks without drilling or forcing the door. If a lock is badly worn or broken and can't be opened cleanly, we explain your options and the price <em>before</em> doing anything else. If the lock then needs changing, we can <a href="~/lock-replacement/">replace it on the spot</a> — and every replacement comes with our no-expiry warranty.</p>
+<p>With {YEARS}+ years in the trade, Uncle Thomas opens most mechanical and digital locks without drilling or forcing the door. If a lock is badly worn or broken and can't be opened cleanly, we explain your options and the price <em>before</em> doing anything else. If the lock then needs changing, we can <a href="~/lock-replacement/">replace it on the spot</a> — and every replacement comes with our {WARRANTY_NAME}.</p>
 
 <div class="callout"><p><strong>Why we ask for ID:</strong> {ID_POLICY} It protects you — a locksmith who opens any door without checking is a risk to everyone.</p></div>
 
@@ -117,7 +117,7 @@ dict(
   ("Can you open a digital lock without damaging it?", "In most cases, yes. Uncle Thomas has developed his own damage-free techniques. If a lock is completely broken we'll explain the options before doing anything."),
   ("Which digital lock and smart lock brands do you open?", "All brands — including " + ", ".join(C.DIGITAL_LOCK_BRANDS) + "."),
   ("My digital lock battery is flat. What should I do?", "Most digital locks have an emergency power point (often a 9V battery terminal) or a backup key. If those don't work, call or WhatsApp {PHONE} and we'll open it for you."),
-  ("Do you repair digital locks?", "It depends on the lock and the fault. WhatsApp a photo of the lock (front and inside) and we'll tell you whether it's worth repairing and quote before we come. If it isn't, we replace it with a new one, covered by our no-expiry warranty on the lock and installation."),
+  ("Do you repair digital locks?", "It depends on the lock and the fault. WhatsApp a photo of the lock (front and inside) and we'll tell you whether it's worth repairing and quote before we come. If it isn't, we replace it with a new one, covered by our {WARRANTY_NAME}."),
   ("Is a smart lock different from a digital lock?", "A smart lock is a digital lock that also connects to an app, Wi-Fi or a smart home hub. Both run on batteries and can lock you out in the same ways, and we open both."),
   ("How much does it cost to open a digital lock?", "From {P_DIGITAL_OPEN}. Send a photo on WhatsApp for an exact price before we come."),
  ],
@@ -125,13 +125,13 @@ dict(
 # ----------------------------------------------------------------------
 dict(
  path="digital-lock-installation/", short="Digital & smart lock installation", icon="wrench",
- card="Neat, correct digital and smart lock installation for HDB doors, gates, condos and offices, with a no-expiry warranty.",
+ card="Neat, correct digital and smart lock installation for HDB doors, gates, condos and offices, with our {WARRANTY_NAME}.",
  title="Digital & Smart Lock Installation Singapore | HDB & Condo",
- title_exp="Digital & Smart Lock Installation Singapore | No-Expiry Warranty",
- desc="Digital lock and smart lock installation for HDB doors & gates, condos and offices. All brands, set up with you, no-expiry warranty. Call 9224 9224.",
+ title_exp="Digital & Smart Lock Installation Singapore | All Brands",
+ desc="Digital lock and smart lock installation for HDB doors & gates, condos and offices. All brands, set up with you, up to 2-year warranty. Call 9224 9224.",
  h1="Digital Lock &amp; Smart Lock Installation in Singapore",
- sub="Thinking of going keyless? Uncle Thomas installs digital locks and smart locks of every brand on HDB main doors and gates, condo doors and offices — fitted properly, set up with you, and covered by a warranty that never expires.",
- badges=["Set up with you", "All brands", "No-expiry warranty"],
+ sub="Thinking of going keyless? Uncle Thomas installs digital locks and smart locks of every brand on HDB main doors and gates, condo doors and offices — fitted properly, set up with you, and covered by our {WARRANTY_NAME}.",
+ badges=["Set up with you", "All brands", "Up to 2-year warranty"],
  body="""
 <h2>Why installation matters</h2>
 <p>Most digital lock problems we're called out for start with a poor installation — a misaligned strike plate, a cable pinched in the door, or a lock that doesn't suit the door. A digital lock is only as good as how it's fitted. With {YEARS}+ years of opening and fitting locks, Uncle Thomas knows exactly what makes a lock last in Singapore's humid weather.</p>
@@ -159,7 +159,7 @@ dict(
 <li>WhatsApp {PHONE} a photo of your door (outside and inside edge) and the lock you want.</li>
 <li>We confirm the lock fits and give you a fixed price.</li>
 <li>We install, test every function, and set up your PIN, fingerprints and cards with you.</li>
-<li>You get our <strong>no-expiry warranty</strong> on the installation.</li>
+<li>You're covered by our <strong>{WARRANTY_NAME}</strong>.</li>
 </ol>
 
 <div class="callout navy"><p><strong>Our warranty:</strong> {WARRANTY}</p></div>
@@ -173,7 +173,7 @@ dict(
   ("Does a digital lock on a fire-rated door need certification?", "Yes. Since 1 March 2024, SCDF requires digital locks on fire doors to be certified for fire resistance, rated at least as high as the door, with a mechanical fail-safe. Ask the seller for the Certificate of Conformity."),
   ("Can you install a lock I bought online?", "Yes. Send us a photo of the lock and your door first so we can confirm it will fit."),
   ("How long does installation take?", "Most installations are completed in one visit. We test every function and set up your codes and fingerprints before we leave."),
-  ("Is there a warranty?", "Yes — every installation comes with our warranty, with no expiry date."),
+  ("Is there a warranty?", "Yes. {WARRANTY_FULL} Ask us how long the cover is for the lock you choose."),
   ("Do you repair digital locks?", "It depends on the lock and the fault: send a photo and we'll quote. If a repair isn't worth it, we replace the lock with a new one."),
  ],
 ),
@@ -333,13 +333,13 @@ dict(
 # ----------------------------------------------------------------------
 dict(
  path="lock-replacement/", short="Lock replacement", icon="lock",
- card="Main door, gate, room and toilet door locks replaced with quality hardware — warranty with no expiry.",
+ card="Main door, gate, room and toilet door locks replaced with quality hardware, with our {WARRANTY_NAME}.",
  title="Door Lock Replacement Singapore | Change Locks From S$100",
  title_exp="Door Lock Replacement Singapore | Change Locks From S$100",
- desc="Need to change a lock? Main door, HDB gate, room and toilet door lock change and replacement islandwide, with a no-expiry warranty. Call 9224 9224.",
+ desc="Need to change a lock? Main door, HDB gate, room and toilet door lock change and replacement islandwide, up to 2-year warranty. Call 9224 9224.",
  h1="Door Lock Replacement in Singapore: Change Door &amp; Gate Locks",
- sub="Lost your keys, moved into a new home, or have a lock that's worn out? Uncle Thomas replaces main door, gate and room door locks with quality hardware — and every replacement has a warranty that never expires.",
- badges=["Price agreed first", "No-expiry warranty", "Same-visit replacement"],
+ sub="Lost your keys, moved into a new home, or have a lock that's worn out? Uncle Thomas replaces main door, gate and room door locks with quality hardware, covered by our {WARRANTY_NAME}.",
+ badges=["Price agreed first", "Up to 2-year warranty", "Same-visit replacement"],
  body="""
 <h2>When to change your door lock</h2>
 <p>A lock change (lock replacement) means taking out the old lock and fitting a new one with new keys, so any old keys stop working.</p>
@@ -372,10 +372,10 @@ dict(
 """,
  faqs=[
   ("Should I change my locks after moving into a new flat?", "Yes, it's a good idea. Previous owners, tenants or contractors may still have keys."),
-  ("How much does a lock change cost in Singapore?", "With us, a main door or gate lock change starts from {P_REPLACE}, including the new lock and installation, with a no-expiry warranty. We confirm the price before we start."),
-  ("Do you repair locks?", "No. We replace faulty locks with new ones, which are more reliable and come with our no-expiry warranty."),
+  ("How much does a lock change cost in Singapore?", "With us, a main door or gate lock change starts from {P_REPLACE}, including the new lock and installation, with our {WARRANTY_NAME}. We confirm the price before we start."),
+  ("Do you repair locks?", "No. We replace faulty locks with new ones, which are more reliable and come with our {WARRANTY_NAME}."),
   ("Can you replace my lock if I'm locked out?", "Yes — we open the door first, then replace the lock in the same visit if needed."),
-  ("Is there a warranty on replacement locks?", "Yes. Every lock replacement comes with our warranty, with no expiry date."),
+  ("Is there a warranty on replacement locks?", "Yes. {WARRANTY_FULL} Ask us how long the cover is for the lock you choose."),
  ],
 ),
 # ----------------------------------------------------------------------
@@ -384,10 +384,10 @@ dict(
  card="Lost your letterbox key? We open and replace HDB and condo letterbox locks.",
  title="Letterbox Lock & Key Replacement Singapore | HDB & Condo",
  title_exp="Letterbox Lock Replacement Singapore | Since 1998",
- desc="Lost your HDB or condo letterbox key, or the lock is broken? Uncle Thomas replaces letterbox locks with new keys islandwide, no-expiry warranty. Call 9224 9224.",
+ desc="Lost your HDB or condo letterbox key, or broken lock? Uncle Thomas replaces letterbox locks with new keys islandwide. Up to 2-year warranty. Call 9224 9224.",
  h1="Letterbox Lock and Key Replacement in Singapore",
  sub="Lost the key to your HDB or condo letterbox, or the lock is broken? We open it and fit a new lock with new keys — quickly, with proof of residence checked first.",
- badges=["Price agreed first", "HDB & condo", "No-expiry warranty"],
+ badges=["Price agreed first", "HDB & condo", "Up to 2-year warranty"],
  body="""
 <h2>We can help if…</h2>
 <ul>
@@ -621,7 +621,7 @@ def build_home(x):
         <li><a href="~/emergency-locksmith/"><span class="t-ico">{icons.svg("door")}</span><span class="t-txt"><strong>Doors</strong><span>Any door: HDB, condo, landed, office, digital &amp; smart locks</span></span><svg class="t-go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a></li>
       </ul>
       {x["cta_buttons"]()}
-      <p class="hero-note">Price agreed before we start · No-expiry warranty</p>
+      <p class="hero-note">Price agreed before we start · Up to 2&#8209;year warranty</p>
     </div>
     <div class="hero-art">{hero_art}</div>
   </div>
@@ -632,7 +632,7 @@ def build_home(x):
     <div class="trust-item"><strong>Since {C_.FOUNDED}</strong><span>{C_.YEARS}+ years in the trade</span></div>
     <div class="trust-item"><strong>24/7</strong><span>Nights, weekends, PH</span></div>
     <div class="trust-item"><strong>Islandwide</strong><span>Every town in Singapore</span></div>
-    <div class="trust-item"><strong>No-expiry</strong><span>Warranty on every lock we fit</span></div>
+    <div class="trust-item"><strong>1-to-1 swap</strong><span>Faulty locks we fit, up to 2 years</span></div>
   </div>
 </section>
 
@@ -674,7 +674,7 @@ def build_home(x):
   <div class="container narrow">
     <h2 class="section-title">The Price Is Agreed Before We Start</h2>
     <p class="section-lead">No call-out tricks and no surprises at the door. Send a photo of the lock, and Uncle Thomas gives you a firm price before anyone sets off. The price we agree is the price you pay.</p>
-    <p class="price-foot">Every lock we replace or install comes with a warranty that never expires · <a href="~/prices/">See how pricing works</a></p>
+    <p class="price-foot">{WARRANTY} · <a href="~/prices/">See how pricing works</a></p>
     {x["quote_form"]("home")}
   </div>
 </section>
@@ -750,7 +750,7 @@ def build_services(x):
     desc = "All Uncle Thomas Locksmith services: emergency lockouts, digital lock opening & installation, safes, cars, lock and letterbox replacement. 24/7, islandwide."
     body = (x["page_hero"](crumbs, "Locksmith Services in Singapore",
             "Everything Uncle Thomas and his team can help with — 24/7, islandwide. Tap a service for details and prices.",
-            ["24/7 islandwide", "Price before work", "No-expiry warranty"]) +
+            ["24/7 islandwide", "Price before work", "Up to 2-year warranty"]) +
             f'<section class="section"><div class="container"><h2 class="section-title">All locksmith services</h2><div class="grid svc-board" style="margin-top:24px">{service_cards()}</div>'
             f'<p class="note">{NO_REPAIR}</p></div></section>' +
             f'''<section class="section section-alt"><div class="container narrow prose">
@@ -847,7 +847,7 @@ def build_prices(x):
     faqs = [f for f in PRICE_FAQS if "OWNER TO CONFIRM" not in f[1]]
     body = (x["page_hero"](crumbs, "Locksmith Prices in Singapore (2026)",
             "Clear starting prices for every service — and your final price confirmed before any work begins. No surprise charges at the door.",
-            ["Price confirmed first", "No hidden fees", "No-expiry warranty"]) +
+            ["Price confirmed first", "No hidden fees", "Up to 2-year warranty"]) +
             f'''<section class="section"><div class="container narrow">{price_table()}
 <p class="price-foot">All prices in Singapore dollars.</p>
 <div class="prose" style="margin-top:36px">

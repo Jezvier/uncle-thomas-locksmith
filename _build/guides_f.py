@@ -95,14 +95,14 @@ dict(
 </ul>
 
 <h2>When to call</h2>
-<p>If you're locked out, locked in, or the lock won't turn with gentle pressure, call or WhatsApp {PHONE}, 24/7. We open the door, damage-free wherever possible, and replace the jammed lock in the same visit if it's worn out. Some locks can be repaired, depending on the fault; if not, a new lock is more reliable and comes with our no-expiry warranty. See <a href="~/hdb-main-door-lock-replacement/">HDB main door lock replacement</a> and <a href="~/hdb-gate-lock-replacement/">HDB gate lock replacement</a>.</p>
+<p>If you're locked out, locked in, or the lock won't turn with gentle pressure, call or WhatsApp {PHONE}, 24/7. We open the door, damage-free wherever possible, and replace the jammed lock in the same visit if it's worn out. Some locks can be repaired, depending on the fault; if not, a new lock is more reliable and comes with our {WARRANTY_NAME}. See <a href="~/hdb-main-door-lock-replacement/">HDB main door lock replacement</a> and <a href="~/hdb-gate-lock-replacement/">HDB gate lock replacement</a>.</p>
 <div class="callout navy"><p><strong>Lock jammed?</strong> Don't force it. Call or WhatsApp {PHONE}, 24/7.</p></div>
 """,
  faqs=[
   ("Why won't my key turn in the lock?", "Often the door has dropped or swollen so the bolt rubs on the frame, the key is worn, or there's dirt or rust inside. Push the door towards the frame while turning, and try a spare key."),
   ("Can I use WD-40 on a jammed lock?", "Use a lubricant made for locks, such as dry graphite or PTFE spray. Heavy oils can collect dirt and make the lock stickier over time."),
   ("My door is locked and the lock is jammed. Can you open it?", "Yes, 24/7. We open it damage-free wherever possible and can replace the lock in the same visit."),
-  ("Do you repair jammed locks?", "No. We replace worn or jammed locks with new ones, which come with our no-expiry warranty."),
+  ("Do you repair jammed locks?", "No. We replace worn or jammed locks with new ones, which come with our {WARRANTY_NAME}."),
  ],
 ),
 # ----------------------------------------------------------------------
@@ -193,7 +193,7 @@ dict(
 <p>Moving in is a natural time to switch to a digital lock, so there are no keys to lose or hand over. If your main door is fire-rated, the digital lock must be certified for fire resistance, rated at least as high as the door: see <a href="~/guides/digital-lock-fire-rated-door-scdf/">digital locks on fire-rated doors</a>. Not sure which type you want? Read <a href="~/guides/main-door-lock-types/">main door lock types explained</a>.</p>
 
 <h2>What it costs</h2>
-<p>Main door and gate lock replacement starts from {P_REPLACE} per lock, and letterbox locks from {P_LETTERBOX}, including the lock and installation. Every lock comes with our no-expiry warranty, and we confirm the price before we come. WhatsApp {PHONE} photos of your locks for a quote.</p>
+<p>Main door and gate lock replacement starts from {P_REPLACE} per lock, and letterbox locks from {P_LETTERBOX}, including the lock and installation. Every lock comes with our {WARRANTY_NAME}, and we confirm the price before we come. WhatsApp {PHONE} photos of your locks for a quote.</p>
 <div class="callout navy"><p><strong>Moving in?</strong> WhatsApp photos of your main door, gate and letterbox locks to {PHONE} for one quote for all three.</p></div>
 """,
  faqs=[
@@ -281,14 +281,14 @@ dict(
 <p>Digital letterbox locks open with a code, so there's no key to lose. We've fitted them on condo letterboxes. See <a href="~/letterbox-lock-replacement/">letterbox lock replacement</a>.</p>
 
 <h2>What it costs</h2>
-<p>Letterbox lock replacement starts from {P_LETTERBOX}, including the new lock and keys, with our no-expiry warranty. Letterboxes rarely need a midnight call-out, so we'll come at a time that suits you. WhatsApp {PHONE} your block and a photo of the letterbox.</p>
+<p>Letterbox lock replacement starts from {P_LETTERBOX}, including the new lock and keys, with our {WARRANTY_NAME}. Letterboxes rarely need a midnight call-out, so we'll come at a time that suits you. WhatsApp {PHONE} your block and a photo of the letterbox.</p>
 <p>Lost your house keys too? See <a href="~/guides/lost-house-key/">lost your house key</a>.</p>
 <div class="callout navy"><p><strong>Lost your letterbox key?</strong> WhatsApp a photo of the letterbox to {PHONE}.</p></div>
 """,
  faqs=[
   ("I lost my HDB letterbox key. What should I do?", "Have a locksmith open the letterbox and fit a new lock with new keys. We check your proof of residence first."),
   ("Can a lost letterbox key be duplicated?", "Not without a key to copy. A new lock is the safer fix anyway, as the lost key stops working. We don't duplicate keys."),
-  ("How much does letterbox lock replacement cost?", "From {P_LETTERBOX}, including the new lock and keys, with a no-expiry warranty."),
+  ("How much does letterbox lock replacement cost?", "From {P_LETTERBOX}, including the new lock and keys, with our {WARRANTY_NAME}."),
   ("Do I need to ask condo management first?", "It's a good idea. Some condos use a standard letterbox lock or have rules about replacing it."),
  ],
 ),

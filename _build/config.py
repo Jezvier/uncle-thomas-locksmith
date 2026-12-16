@@ -390,5 +390,9 @@ TOKENS = {
     "P_SAFE": "S$120",
     "ARRIVAL": "25–30 minutes",
     "P_LOWEST": f"S${LOWEST_PRICE}",
+    # Owner, 16 Dec 2026 (replaces the old no-expiry warranty). Always keep "up to".
+    # Titles, meta descriptions, badges and zh.py say it by hand: change those too.
+    "WARRANTY_NAME": "1-to-1 exchange warranty of up to 2 years",
+    "WARRANTY_FULL": "If a lock we install turns out to be faulty, we'll swap it 1-to-1, for up to 2 years.",
     "UEN": UEN or "",
 }

@@ -242,7 +242,7 @@ dict(
 <li><strong>Agree who gets which keys.</strong> Staff may need the service gate and kitchen door, but not the study or the front door.</li>
 <li><strong>Replace and test</strong> each cylinder, then hand over the new keys with a simple record of what opens what.</li>
 </ol>
-<p>Main door and gate lock replacement starts from {P_REPLACE}, supplied and installed, with our no-expiry warranty. See <a href="~/lock-replacement/">lock replacement</a> and <a href="~/guides/change-locks-new-home/">changing locks in a new home</a>.</p>
+<p>Main door and gate lock replacement starts from {P_REPLACE}, supplied and installed, with our {WARRANTY_NAME}. See <a href="~/lock-replacement/">lock replacement</a> and <a href="~/guides/change-locks-new-home/">changing locks in a new home</a>.</p>
 
 <h2>Safes, staff changes and discretion</h2>
 <p>Tanglin homes often keep more than one safe: a wall or floor safe in the master bedroom, a watch or jewellery safe in the dressing room, a document safe in the study. Most of our safe calls here come from one of two moments. Either nobody can remember a code, or the household has changed and a member of staff who knew the code has moved on. In the second case the safe still opens, and the fix is a <a href="~/safe-combination-change/">combination change</a> that only the family knows.</p>
@@ -473,7 +473,7 @@ dict(slug="queenstown", name="Queenstown", region="Central",
  access="Queenstown's older estates have many low blocks spread out — sending your block number and street name helps us find you fastest.",
  faqs=[
   ("Do you serve one-north and Science Park offices?", "Yes. We handle office lockouts, lock changes and safes, and can come outside working hours."),
-  ("Can you replace a worn lock in an old Queenstown flat?", "Yes. We replace main door and gate locks on the spot, with our no-expiry warranty."),
+  ("Can you replace a worn lock in an old Queenstown flat?", "Yes. We replace main door and gate locks on the spot, with our {WARRANTY_NAME}."),
  ],
  nearby=["bukit-merah", "clementi"]),
 
@@ -568,7 +568,7 @@ dict(slug="tampines", name="Tampines", region="East",
  jobs=["HDB main door and gate lockouts", "Digital lock installation in new Tampines North flats", "Office lockouts in the regional centre", "Car lockouts at mall carparks"],
  access="Tampines has many similar-looking blocks — the street number (e.g. Tampines Street 81) plus block number gets us there fastest.",
  faqs=[
-  ("Can you install a digital lock in my new Tampines North BTO?", "Yes. We'll check your door and recommend a lock that fits, then install it with our no-expiry warranty."),
+  ("Can you install a digital lock in my new Tampines North BTO?", "Yes. We'll check your door and recommend a lock that fits, then install it with our {WARRANTY_NAME}."),
   ("Do you do car lockouts at Tampines malls?", "Yes. Tell us the carpark and level, and your car model."),
  ],
  nearby=["pasir-ris", "bedok"]),
@@ -665,7 +665,7 @@ dict(slug="hougang", name="Hougang", region="North-East",
  access="Hougang Avenues run long — share the Avenue and block number. For Kovan shophouses, tell us front or back lane.",
  faqs=[
   ("My child locked the bedroom door from inside in Hougang. What should I do?", "Keep talking to them calmly and call us — interior door locks are usually quick to open without damage. If there's any danger, call 995."),
-  ("Do you replace old HDB main door locks?", "Yes, with quality hardware and our no-expiry warranty."),
+  ("Do you replace old HDB main door locks?", "Yes, with quality hardware and our {WARRANTY_NAME}."),
  ],
  nearby=["serangoon", "sengkang"]),
 
@@ -703,7 +703,7 @@ dict(slug="punggol", name="Punggol", region="North-East",
  jobs=["Digital lock lockouts and forgotten PINs", "Replacing or upgrading digital locks fitted at key collection", "Gate digital lock installation", "Office and shop locks in the Digital District", "Car lockouts in HDB and condo carparks"],
  access="Punggol's newest blocks can be hard to find on maps — your block number plus the nearest LRT station helps.",
  faqs=[
-  ("The digital lock that came with my Punggol BTO keeps failing. Can you replace it?", "Yes. We open it if you're locked out, then recommend and install a reliable replacement with our no-expiry warranty."),
+  ("The digital lock that came with my Punggol BTO keeps failing. Can you replace it?", "Yes. We open it if you're locked out, then recommend and install a reliable replacement with our {WARRANTY_NAME}."),
   ("Do you cover Punggol Point and Northshore?", "Yes, all of Punggol, 24/7."),
   ("I'm locked out of my car in a Punggol carpark. How fast can you come?", "Usually within {ARRIVAL}, and on a recent Punggol job we arrived within 15. We check the log card on OneMotoring before opening the car."),
  ],
@@ -743,7 +743,7 @@ dict(slug="yishun", name="Yishun", region="North",
  jobs=["Digital lock lockouts in new BTO flats", "Older main door locks jamming", "Letterbox lock replacements", "Bedroom and toilet doors locked from inside"],
  access="Yishun Ring Road loops around the town — share the street and block number and we'll find you.",
  faqs=[
-  ("Can you change the locks in my new Yishun flat?", "Yes — main door, gate and letterbox locks, with our no-expiry warranty."),
+  ("Can you change the locks in my new Yishun flat?", "Yes — main door, gate and letterbox locks, with our {WARRANTY_NAME}."),
   ("Do you serve Khatib and Chong Pang?", "Yes, all of Yishun."),
  ],
  nearby=["sembawang", "woodlands"]),
@@ -783,7 +783,7 @@ dict(slug="clementi", name="Clementi", region="West",
  access="If you're a tenant, have your tenancy agreement or a letter with your name and address ready — we need proof of residence before opening.",
  faqs=[
   ("I'm a tenant in Clementi and locked out of my room. Can you open it?", "Yes, if you can show you live there — for example your tenancy agreement. For a lock change, we'll usually need the landlord's agreement."),
-  ("Do you change locks for landlords between tenants?", "Yes, main door, gate and room door locks, with our no-expiry warranty."),
+  ("Do you change locks for landlords between tenants?", "Yes, main door, gate and room door locks, with our {WARRANTY_NAME}."),
  ],
  nearby=["jurong", "queenstown"]),
 
@@ -821,7 +821,7 @@ dict(slug="bukit-panjang", name="Bukit Panjang", region="West",
  access="Your nearest LRT station (e.g. Senja or Petir) plus block number is the quickest way to tell us where you are.",
  faqs=[
   ("Do you cover all the Bukit Panjang LRT estates?", "Yes — Senja, Fajar, Pending, Petir, Segar, Jelapang and the rest of Bukit Panjang."),
-  ("Can you replace my digital lock in Bukit Panjang?", "Yes. We install all brands, with our no-expiry warranty."),
+  ("Can you replace my digital lock in Bukit Panjang?", "Yes. We install all brands, with our {WARRANTY_NAME}."),
  ],
  nearby=["choa-chu-kang", "bukit-batok"]),
 
@@ -839,7 +839,7 @@ dict(slug="choa-chu-kang", name="Choa Chu Kang", region="West",
  jobs=["Stiff or failing main door locks", "Digital lock lockouts", "Gate padlocks cut and replaced", "Letterbox lock replacements"],
  access="Yew Tee and Keat Hong blocks are numbered by street — share your street and block number, or send a pin on WhatsApp.",
  faqs=[
-  ("My main door lock in Choa Chu Kang is getting stiff. Should I replace it?", "A stiff lock often fails at the worst time. We can replace it on the spot with quality hardware and our no-expiry warranty."),
+  ("My main door lock in Choa Chu Kang is getting stiff. Should I replace it?", "A stiff lock often fails at the worst time. We can replace it on the spot with quality hardware and our {WARRANTY_NAME}."),
   ("Do you cover Yew Tee and Tengah?", "Yes, both — and the rest of Choa Chu Kang."),
  ],
  nearby=["bukit-panjang", "bukit-batok"]),
@@ -997,7 +997,7 @@ LOCAL_NOTES = {
 "jurong": "Jurong's industrial estates mean we do more commercial work here than in most towns: factory doors, warehouse shutters, cabinets and safes. For businesses, we recommend keeping a simple key register and changing locks when staff leave — it's the cheapest security upgrade there is. If your factory has a safe, keep the make, model and serial number on file, along with proof of ownership; it helps us quote accurately. In the large HDB estates of Jurong West, the usual jobs are lockouts, worn gate locks and digital lock problems. Mall carparks at Jurong Gateway and Jurong Point see regular car lockouts — tell us the carpark and level.",
 "clementi": "Because so many Clementi flats and rooms are rented, we're often asked who can authorise a lockout or a lock change. Tenants can usually get help with a lockout by showing their tenancy agreement or a letter with their name and the address. Changing the lock on a rented flat, though, normally needs the landlord's agreement, so check your tenancy agreement first. Landlords: replacing the main door cylinder between tenants is a small cost compared with the risk of old keys still being in circulation. For students in rented rooms, a small key safe or a trusted friend holding a spare key can save an expensive call-out.",
 "bukit-batok": "Bukit Batok's hilly streets and spread-out estates can make addresses hard to find, especially at night — a pinned location on WhatsApp is the fastest way to guide us. In the mature estates around Bukit Batok Central and Bukit Gombak, worn gate locks and stiff main door cylinders are the usual call-outs. The newer flats on the western edge of town and in nearby Tengah have more digital locks; if you're choosing one, check that it suits your door before buying. Condo residents around Hillview should keep their digital lock's backup key somewhere outside the unit, not in a drawer inside.",
-"bukit-panjang": "The Bukit Panjang LRT stations make handy landmarks — telling us you're near Senja, Petir or Fajar narrows things down quickly. Many Bukit Panjang flats are now old enough that their original locks are wearing out, so stiff keys and jammed cylinders are a common call. Families living near the nature reserves sometimes find that humidity and damp affect gate locks and padlocks more than elsewhere; a lock designed for outdoor use lasts longer. For condo residents along Upper Bukit Timah Road, the usual issues are digital lock batteries and forgotten PINs. We install and replace digital locks of all brands, with our no-expiry warranty.",
+"bukit-panjang": "The Bukit Panjang LRT stations make handy landmarks — telling us you're near Senja, Petir or Fajar narrows things down quickly. Many Bukit Panjang flats are now old enough that their original locks are wearing out, so stiff keys and jammed cylinders are a common call. Families living near the nature reserves sometimes find that humidity and damp affect gate locks and padlocks more than elsewhere; a lock designed for outdoor use lasts longer. For condo residents along Upper Bukit Timah Road, the usual issues are digital lock batteries and forgotten PINs. We install and replace digital locks of all brands, with our {WARRANTY_NAME}.",
 "choa-chu-kang": "Many Choa Chu Kang flats were built in the 1990s, which means their original locks have now seen decades of daily use. If your key has to be pushed, pulled or jiggled, the cylinder is worn and is likely to fail — replacing it now avoids a late-night lockout. Families in Yew Tee and Keat Hong often ask about digital locks so that children can come home without a key; if that's you, choose a lock with a mechanical backup and a low-battery warning. Further out towards the farms and landed homes, gates and padlocks are the common jobs. Send a pinned location on WhatsApp if you're somewhere hard to find.",
 }
 
@@ -1022,8 +1022,8 @@ EXTRA_FAQS = {
 "tampines": ("Do you serve Simei and Tampines West?", "Yes — all of Tampines, including Simei, Tampines West, East, North and Central."),
 "bedok": ("Can you open a warehouse shutter in Kaki Bukit?", "Yes. We open locked shutters and cut seized padlocks, then fit a new padlock so you can lock up again."),
 "pasir-ris": ("Do you serve Loyang and the landed homes near Pasir Ris Park?", "Yes. We cover all of Pasir Ris, including Loyang's industrial estate and the private homes near the park."),
-"ang-mo-kio": ("Can you install a digital lock for my elderly parents in Ang Mo Kio?", "Yes. We'll recommend an easy-to-use model with a mechanical backup and install it with our no-expiry warranty."),
-"serangoon": ("Can you replace an old landed-home gate lock in Serangoon Gardens?", "Yes. We'll match the lock to your gate and fit it with our no-expiry warranty."),
+"ang-mo-kio": ("Can you install a digital lock for my elderly parents in Ang Mo Kio?", "Yes. We'll recommend an easy-to-use model with a mechanical backup and install it with our {WARRANTY_NAME}."),
+"serangoon": ("Can you replace an old landed-home gate lock in Serangoon Gardens?", "Yes. We'll match the lock to your gate and fit it with our {WARRANTY_NAME}."),
 "hougang": ("Do you serve Kovan shophouses?", "Yes. We open shutters and doors and replace worn padlocks and locks for shops around Kovan and Upper Serangoon Road."),
 "sengkang": ("My digital lock's keypad stopped working after rain. What can I do?", "Let it dry and try again after a while. If it still won't respond, try the backup key or emergency power — or call us and we'll open it."),
 "punggol": ("Can you install a digital lock on my Punggol BTO gate?", "Yes. We check that your gate and the lock are compatible, then install it and set it up with you."),
@@ -1063,7 +1063,7 @@ TYPICAL = {
 "serangoon": "A Serangoon Gardens homeowner's heavy main gate lock finally refuses to turn after years of daily use, with the car parked inside. We open the gate, check the lock body and replace it with a sturdier gate lock, so the family can lock up properly that night.",
 "hougang": "A toddler in a Hougang flat pushes the button lock on the bathroom door and can't work out how to open it. The parent is on the other side, worried. We arrive, open the privacy lock from outside in under a minute without damage, and show the parent how the emergency release works on that type of door.",
 "sengkang": "A Sengkang BTO owner comes home after a heavy downpour and the gate's digital lock keypad won't respond. The family has never used the backup key and isn't sure where it is. We open the lock, check that it has dried properly, and show them where the emergency power point and key override are.",
-"punggol": "A Punggol homeowner's budget digital lock keeps failing to read fingerprints and drains its batteries every few weeks. Tonight it won't open at all. We get the family inside, then recommend a more reliable model suited to their door, and install it with our no-expiry warranty.",
+"punggol": "A Punggol homeowner's budget digital lock keeps failing to read fingerprints and drains its batteries every few weeks. Tonight it won't open at all. We get the family inside, then recommend a more reliable model suited to their door, and install it with our {WARRANTY_NAME}.",
 "woodlands": "A Woodlands resident comes back from Johor Bahru late at night and realises the house keys were left behind across the Causeway. We check proof of residence, open the main door, and because the keys are with someone else for now, the resident decides to keep the old lock and pick the keys up the next day.",
 "yishun": "A Yishun resident loses the tiny letterbox key and has a bank letter waiting inside. After checking proof of residence, we open the letterbox and fit a new lock with new keys, so the old key no longer matters.",
 "sembawang": "A family staying in one of Sembawang's quiet landed streets near the park gets locked out of the side gate late at night. The road is dark and hard to find, so they send a pinned location on WhatsApp. We find the house first time and open the gate without damaging the old ironwork.",

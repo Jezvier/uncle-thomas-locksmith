@@ -12,7 +12,7 @@ dict(
  card="Lock acting up? What you can fix yourself, when repair isn't worth paying for, and what to do if you're locked out.",
  body="""
 <p>If you searched for <strong>digital lock repair</strong>, your lock is probably doing something it shouldn't: a dead keypad, a fingerprint reader that's stopped working, a handle that spins, or a lock that beeps but won't open. This guide covers what you can safely fix yourself, when a repair makes sense, and when replacing the lock is the better deal. It applies to smart locks too.</p>
-<p>A note on us: Uncle Thomas Locksmith repairs a lock only when it's worth it. We <a href="~/digital-lock-opening/">open faulty digital and smart locks</a>, and if a lock is beyond saving we <a href="~/digital-lock-installation/">replace it</a> with a no-expiry warranty on the lock and installation. Send a photo and we'll tell you which makes sense, and quote before we come.</p>
+<p>A note on us: Uncle Thomas Locksmith repairs a lock only when it's worth it. We <a href="~/digital-lock-opening/">open faulty digital and smart locks</a>, and if a lock is beyond saving we <a href="~/digital-lock-installation/">replace it</a> with our {WARRANTY_NAME}. Send a photo and we'll tell you which makes sense, and quote before we come.</p>
 
 <h2>First: are you locked out right now?</h2>
 <p>If you're outside and the lock won't open, getting in comes first. Try the quick checks in our guide <a href="~/guides/digital-lock-battery-dead/">digital lock battery dead or won't open</a>: emergency power, the backup key and waiting out a wrong-code lockout. If none of them work, call or WhatsApp {PHONE}. We open digital and smart locks of every brand, 24/7, damage-free wherever possible.</p>
@@ -38,7 +38,7 @@ dict(
 
 <h2>Repair or replace: how to decide</h2>
 <p>A repair makes sense when the lock is fairly new and the fault is a single, available part, especially if it's still under the manufacturer's warranty. In that case, contact the brand or the shop that sold it first, because a third party opening the lock can void the warranty.</p>
-<p>Replacing makes more sense when the lock is out of warranty, parts are hard to get, or the repair cost comes close to a new lock. A new lock also resets the clock on reliability: new batteries, new motor, new keypad, and a fresh warranty. With us, that's labour from <strong>{P_DIGITAL_INSTALL}</strong> plus the lock, and the lock and installation are covered by our warranty with no expiry date.</p>
+<p>Replacing makes more sense when the lock is out of warranty, parts are hard to get, or the repair cost comes close to a new lock. A new lock also resets the clock on reliability: new batteries, new motor, new keypad, and a fresh warranty. With us, that's labour from <strong>{P_DIGITAL_INSTALL}</strong> plus the lock, with our {WARRANTY_NAME}.</p>
 
 <h2>What not to do</h2>
 <ul>
@@ -49,7 +49,7 @@ dict(
 <div class="callout navy"><p>Locked out by a faulty digital or smart lock? Call or WhatsApp {PHONE}, 24/7. We open it first, then give you honest options.</p></div>
 """,
  faqs=[
-  ("Do you repair digital locks?", "It depends on the lock and the fault: send a photo and we'll quote. We open faulty digital and smart locks, and if a lock can't be saved we replace it, with a no-expiry warranty on the lock and installation. For repairs under the maker's warranty, contact the brand or the shop that sold the lock."),
+  ("Do you repair digital locks?", "It depends on the lock and the fault: send a photo and we'll quote. We open faulty digital and smart locks, and if a lock can't be saved we replace it, with our {WARRANTY_NAME}. For repairs under the maker's warranty, contact the brand or the shop that sold the lock."),
   ("Is it worth repairing an old digital lock?", "Often not. If the lock is out of warranty, parts are hard to find, or the repair costs close to a new lock, replacing it is usually the better value."),
   ("My digital lock beeps but won't open. Is it broken?", "Check the batteries first. If fresh batteries don't help and the motor runs but the bolt doesn't move, the lock body has likely failed. Don't force the handle; call us."),
   ("Can you open a smart lock that's not working?", "Yes. We open digital and smart locks of every brand, 24/7, damage-free wherever possible."),
@@ -91,7 +91,7 @@ dict(
 <li><strong>Upgrading:</strong> many people switch to a <a href="~/digital-lock-installation/">digital or smart lock</a> after a break-in, so there are no keys to steal and they can change the code at any time.</li>
 <li><strong>Safe tampered with:</strong> don't keep trying it. A <a href="~/safe-opening/">safe locksmith</a> can open it and assess the damage.</li>
 </ul>
-<p>Uncle Thomas Locksmith works 24/7 islandwide. We confirm the price before we start, and every lock replacement comes with our no-expiry warranty.</p>
+<p>Uncle Thomas Locksmith works 24/7 islandwide. We confirm the price before we start, and every lock replacement comes with our {WARRANTY_NAME}.</p>
 
 <h2>8. Look after yourself</h2>
 <p>A break-in can leave people shaken for days. Let family or colleagues know, and don't hesitate to talk to someone about it. Making the home feel secure again, with new locks and a clear plan, often helps a lot.</p>
@@ -122,7 +122,7 @@ dict(
  card="Rim or mortise, weatherproofing, power and matching sets: what to check before you buy a gate lock.",
  body="""
 <p>A digital or smart lock on your HDB gate means no more fumbling for keys with shopping bags in hand. But a gate lock lives a tougher life than a door lock: it's outside, it gets wet, and it takes knocks. Choosing the right one saves you a lot of trouble later. Here's what Uncle Thomas looks at before recommending a gate lock.</p>
-<div class="callout"><p><strong>Want one fitted?</strong> Uncle Thomas supplies and installs a <a href="~/hdb-gate-digital-lock/">digital lock for your HDB gate</a>, or fits the one you bought, with installation from {P_DIGITAL_INSTALL} and a no-expiry warranty.</p></div>
+<div class="callout"><p><strong>Want one fitted?</strong> Uncle Thomas supplies and installs a <a href="~/hdb-gate-digital-lock/">digital lock for your HDB gate</a>, or fits the one you bought, with installation from {P_DIGITAL_INSTALL}.</p></div>
 
 <h2>Rim lock or mortise lock?</h2>
 <ul>
@@ -156,7 +156,7 @@ dict(
 <p>If you rent, ask your landlord before changing the gate lock. If you own the flat and are also changing the gate itself, HDB doesn't require a permit, but the new gate must keep the original width, number of panels and swing.</p>
 
 <h2>Brands we install and open</h2>
-<p>We work with every brand, including Samsung, Yale, Philips, Igloohome, Kaadas, Solity, Gateman, Häfele, Aqara, Xiaomi and Lenovo. Bought a lock online? We'll install it. Send a photo first so we can confirm it fits. See <a href="~/hdb-gate-digital-lock/">digital lock for HDB gate: supply and installation</a> and <a href="~/digital-lock-installation/">digital and smart lock installation</a> (labour from <strong>{P_DIGITAL_INSTALL}</strong>, no-expiry warranty).</p>
+<p>We work with every brand, including Samsung, Yale, Philips, Igloohome, Kaadas, Solity, Gateman, Häfele, Aqara, Xiaomi and Lenovo. Bought a lock online? We'll install it. Send a photo first so we can confirm it fits. See <a href="~/hdb-gate-digital-lock/">digital lock for HDB gate: supply and installation</a> and <a href="~/digital-lock-installation/">digital and smart lock installation</a> (labour from <strong>{P_DIGITAL_INSTALL}</strong>).</p>
 <div class="callout navy"><p>Want a recommendation for your gate? WhatsApp a photo to {PHONE}.</p></div>
 """,
  faqs=[

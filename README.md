@@ -37,7 +37,7 @@ The `.html` pages are **generated**. Don't edit them directly; your changes will
 
 ## 🔑 Facts the site states (keep these true)
 
-24/7 islandwide · since 1998 · Uncle Thomas leads a small team · US-trained safesmith · ID/proof of residence checked before opening · warranty on every lock replacement and installation with no expiry · all digital lock brands · **no** key duplication or lock repair.
+24/7 islandwide · since 1998 · Uncle Thomas leads a small team · US-trained safesmith · ID/proof of residence checked before opening · 1-to-1 exchange warranty of up to 2 years on locks we install · all digital lock brands · **no** key duplication or lock repair.
 
 ## ⭐ Google rating badge
 

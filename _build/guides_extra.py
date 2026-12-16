@@ -43,7 +43,7 @@ EXTRA = {
 <li><strong>Weather resistance</strong> — corridor gates get wet; choose locks and padlocks built for outdoor use.</li>
 <li><strong>Security level</strong> — a better cylinder resists picking and wear; a closed-shackle padlock resists cutting.</li>
 <li><strong>Convenience</strong> — keyed alike with your main door, or digital, if that suits your household.</li>
-<li><strong>Warranty</strong> — every gate lock we replace comes with our no-expiry warranty.</li>
+<li><strong>Warranty</strong> — every gate lock we replace comes with our {WARRANTY_NAME}.</li>
 </ul>
 <p>We'll recommend options that fit your gate and budget, and fit them in the same visit.</p>
 """,

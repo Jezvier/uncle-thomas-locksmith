@@ -892,7 +892,7 @@ def main():
              "- Checks NRIC, Singpass or other ID, plus proof of residence or ownership, before opening any door, car or safe.",
              "- Safe opening: trained in safe manipulation (Group 2M combination locks) to open safes without drilling; a safe takes 5 minutes to 5 hours; about 90% of drilled safes can be repaired and reused.",
              "- Focus areas: Orchard, Tanglin, Newton, Paterson, River Valley, Bukit Timah, Holland Village, Sentosa Cove and the CBD, plus all of Singapore.",
-             "- Warranty on every lock replacement and installation, covering both the lock and the installation, with no expiry date.",
+             f"- Warranty: {C.TOKENS['WARRANTY_NAME']} on locks we install. {C.TOKENS['WARRANTY_FULL']}",
              "- Does NOT offer key duplication or key cutting. Only exception: clones car key fobs (remote and smart keys, all major brands). Lock repair depends on the lock and fault: quoted from a photo.",
              "- Also: broken key extraction; padlock opening and cutting; roller shutter locks; glass door and sliding door locks; cabinet, drawer and locker locks.",
              "- Safes: opens all safe types; changes combinations; replaces safe locks; recommends and installs safes (doesn't sell safes). Has worked for commercial offices, pawnshops, banks and government ministries. Issues invoices to companies."]
