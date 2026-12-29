@@ -569,3 +569,18 @@ details.m-fold > summary::-webkit-details-marker { display: none; }
 :lang(zh) em { font-style: normal; font-weight: 600; }
 .zh-more a { display: inline-block; }
 @media (max-width: 639px) { .zh-svc { grid-template-columns: 1fr 1fr; gap: 10px; } .zh-svc .card { padding: 16px 14px; } .zh-svc .more { font-size: .85rem; } }
+
+/* The phone icon on call buttons jiggles like a ringing phone: a short shake, then a rest of about 4 seconds.
+   Header, page and phone-bar icons take turns. Off for visitors who ask for less motion. */
+@media (prefers-reduced-motion: no-preference) {
+  :is(.btn-call, .mobile-call, .contact-big) .bi-phone { animation: jiggle 5s ease-in-out 1.5s infinite; }
+  .header-call .bi-phone { animation-delay: 3.2s; }
+  .mobile-call .bi-phone { animation-delay: 4.9s; }
+  :is(.btn-call, .mobile-call):is(:hover, :focus-visible, :active) .bi-phone { animation: none; }
+}
+@keyframes jiggle {
+  0%, 16%, 100% { transform: none; }
+  2%, 6%, 10% { transform: rotate(-18deg) scale(1.15); }
+  4%, 8%, 12% { transform: rotate(18deg) scale(1.15); }
+  14% { transform: rotate(-8deg); }
+}
