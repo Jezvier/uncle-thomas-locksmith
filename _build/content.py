@@ -207,7 +207,8 @@ dict(
 <h3>Will my safe need to be drilled?</h3>
 <p>Usually only if the lock itself has <strong>failed</strong>, such as a dead keypad board, a broken motor or a jammed bolt, because it can no longer respond to any code. Professional drilling is precise: a small hole at a specific point to reach the lock, chosen to avoid the relockers. About 90% of drilled safes can be repaired and used again. We explain the method, and the price, before we start. Read more in <a href="~/guides/safe-drilling-explained/">does my safe need drilling?</a></p>
 
-<h2>Locked out of your safe? How our safe opening service works</h2>
+<h2>Locked out? How our safe box opening service works</h2>
+<p>If you need someone to open a safe box at home or in the office, we come to you, 24/7. Most safes are opened where they stand.</p>
 <ol>
 <li><strong>Send photos on WhatsApp</strong> to {PHONE}: the safe's front, the keypad or dial, the brand label, and roughly how big it is.</li>
 <li><strong>Get the price first.</strong> We tell you the price and the likely method before we set off.</li>

@@ -256,9 +256,24 @@ def pills_html():
 TITLE_OVERRIDE = {"Yale": "Yale Safe Battery Dead or Won't Open? How to Get In",
                   "Bumil": "Bumil Safe Singapore: Forgot Password or Won't Open?",
                   # 29 Dec 2026: "savco safe cannot open" had 29 Singapore impressions in 30 days with no page of its own.
-                  "Savco": "Savco Safe Cannot Open? Battery Dead, Lost Key or Code"}
+                  "Savco": "Savco Safe Cannot Open? Battery Dead, Lost Key or Code",
+                  # 30 Dec 2026: the words people type for these three (Search Console, Singapore, Nov-Dec).
+                  "Morries": "Morries Safe Box Cannot Open? Lost Key or Dead Battery",
+                  "Diplomat": "Diplomat Safe Locked Out? How to Open It or Reset the Code",
+                  "Eagle": "Eagle Safe: How to Open It When Locked or Code Forgotten"}
+H1_OVERRIDE = {"Morries": "Morries Safe Box Cannot Open? What to Try First",
+               "Diplomat": "Diplomat Safe Locked Out? How to Open It",
+               "Eagle": "Eagle Safe: How to Open It When It's Locked",
+               "Savco": "Savco Safe Cannot Open? What to Try First"}
+# Replaces the automatic "short answer" where the search asks something more specific.
+SHORT_OVERRIDE = {
+    "Diplomat": "If a Diplomat safe has locked you out after wrong codes, stop pressing keys and wait several minutes, then enter the code once, slowly. If it's still locked, change the batteries if you can reach them, and use the backup key if your model has one. Don't force the handle.",
+    "Eagle": "If the keypad is dim or silent, change the batteries first: electronic models such as the YES-M020 take four AA. If the code is forgotten, use the emergency key if your model has one. If it's a dial safe and the dial is stiff or spins freely, stop turning it and call for help."}
 DESC_OVERRIDE = {"Yale": "Yale safe battery dead, no override key, or won't open with the correct code? How a 9V battery can wake some models, what to try next, and 24/7 safe opening.",
-                 "Savco": "Savco safe cannot open? What to try when the battery is dead, the key is lost or the code is forgotten, and 24/7 safe opening in Singapore from S$120."}
+                 "Savco": "Savco safe cannot open? What to try when the battery is dead, the key is lost or the code is forgotten, and 24/7 safe opening in Singapore from S$120.",
+                 "Morries": "Morries safe box cannot open? What to try when the battery is dead, the key is lost or the password is forgotten, plus 24/7 safe opening in Singapore.",
+                 "Diplomat": "Diplomat safe locked out after wrong codes? How long to wait, how to open it with the backup key, resetting the code, and 24/7 safe opening in Singapore.",
+                 "Eagle": "How to open an Eagle safe when the battery is dead, the code is forgotten or the dial is stuck: what to try first, plus 24/7 safe opening in Singapore."}
 
 
 def build(x):
@@ -270,7 +285,8 @@ def build(x):
         title = TITLE_OVERRIDE.get(n) or _fit(f"{n} Safe Forgot Password, Battery Dead or Won't Open?",
                      f"{n} Safe: Forgot Code, Battery Dead, Won't Open",
                      f"{n} Safe Forgot Code or Won't Open?")
-        h1 = f"{n} Safe Forgot Password, Battery Dead or Won't Open?"
+        h1 = H1_OVERRIDE.get(n) or f"{n} Safe Forgot Password, Battery Dead or Won't Open?"
+        short = SHORT_OVERRIDE.get(n) or f"""{_strip(b["battery"]).split(". ")[0].rstrip(".")}. {_strip(b["key"]).split(". ")[0].rstrip(".")}. Don't force the handle."""
         desc = _fit(f"{n} safe box forgot password, battery dead or won't open with the correct code? Override key, batteries and code reset explained, plus 24/7 safe opening in Singapore.",
                     f"{n} safe box forgot password, battery dead or won't open? Override key, batteries and code reset explained, plus 24/7 safe opening in Singapore.",
                     f"{n} safe won't open? Batteries, override key and code reset explained, plus 24/7 safe opening in Singapore.", limit=160)
@@ -295,7 +311,7 @@ def build(x):
                 f"Forgot the code, batteries dead, lost the override key, or the {n} safe box won't open even with the right code: what to try first, and how Uncle Thomas, who trained in safe opening in the USA (ALOA and SAVTA), can open it.",
                 ["US-trained (ALOA & SAVTA)", "24/7 islandwide", "Ownership checked"]) +
                 f'''<section class="section"><div class="container narrow prose">
-<p><strong>The short answer:</strong> {_strip(b["battery"]).split(". ")[0].rstrip(".")}. {_strip(b["key"]).split(". ")[0].rstrip(".")}. Don't force the handle.</p>
+<p><strong>The short answer:</strong> {short}</p>
 <h2>{n} safes in Singapore</h2>
 <p>{b["about"]}</p>
 <h2>{n} safe battery dead? How to open it</h2>
