@@ -400,8 +400,8 @@
 "hash": "v2:c0541366cab76beb9575f8da6385672b"
 },
 "guides/how-to-choose-a-safe-locksmith/": {
-"date": "2026-12-12",
-"hash": "v2:612cfa8bf16c6ea91a23c175d95ea077"
+"date": "2026-12-29",
+"hash": "v2:6d29929526b39ff4573035638da18974"
 },
 "guides/how-to-choose-a-safe-singapore/": {
 "date": "2026-11-15",
@@ -520,16 +520,16 @@
 "hash": "v2:6f5847ba9faac100e4b6db2bcd63a026"
 },
 "safe-opening/": {
-"date": "2026-12-12",
-"hash": "v2:81f94dcfb8fad4f70bac796b801749f2"
+"date": "2026-12-29",
+"hash": "v2:4861857b765b31c2aa7012ce792a0bb3"
 },
 "safe-opening/booil/": {
 "date": "2026-11-17",
 "hash": "v2:c2207452c6da02510988620fc99b308e"
 },
 "safe-opening/bumil/": {
-"date": "2026-12-12",
-"hash": "v2:cc7ecbfbf6ca7073a2141c48e7bbd915"
+"date": "2026-12-29",
+"hash": "v2:eac157510c61286de6e70f83fc8c42d0"
 },
 "safe-opening/burg-wachter/": {
 "date": "2026-11-17",
@@ -540,20 +540,20 @@
 "hash": "v2:01f0e200eb5a802e8e80f2bf60649f4f"
 },
 "safe-opening/diplomat/": {
-"date": "2026-12-12",
-"hash": "v2:b0f75562540a30289053e95dd90ee5c0"
+"date": "2026-12-29",
+"hash": "v2:31857455eddc45773ff3f790e10821ff"
 },
 "safe-opening/eagle/": {
-"date": "2026-12-12",
-"hash": "v2:8a468a124728e4224d10c73327b1e1f0"
+"date": "2026-12-29",
+"hash": "v2:6b882863939a0d93550b4717758e00ca"
 },
 "safe-opening/godrej/": {
-"date": "2026-11-17",
-"hash": "v2:6eb259d51f1b4cd4463bf4342fb96f7c"
+"date": "2026-12-29",
+"hash": "v2:65dac448a5a12010af1d77394e07c681"
 },
 "safe-opening/honeywell/": {
-"date": "2026-11-17",
-"hash": "v2:3c1fefc7b1a194ef27114aca7b769952"
+"date": "2026-12-29",
+"hash": "v2:d97d87eb378c594785a7d00ffd7c4e6b"
 },
 "safe-opening/leeco/": {
 "date": "2026-11-17",
@@ -570,6 +570,10 @@
 "safe-opening/premier/": {
 "date": "2026-12-12",
 "hash": "v2:f7ed071e5df7448fd8944d66437a652f"
+},
+"safe-opening/savco/": {
+"date": "2026-12-29",
+"hash": "v2:b946a4a34f740e5501048abb8ccfed9e"
 },
 "safe-opening/sentrysafe/": {
 "date": "2026-12-12",

@@ -6,6 +6,7 @@ password / battery dead / won't open with correct code / override key / reset
 code / manual", and Singapore's "safe box" wording.
 Facts from the manufacturers' manuals and support pages in each `sources`. Exception (owner, 6 Nov 2026): Morries,
 Uchida, Leeco and Premier have no manuals online; their pages give general advice only, plus retailer facts.
+Savco (29 Dec 2026) is the same: company, model and warranty facts are from its own website, the how-to parts are general.
 Factory default codes are deliberately NOT published, even where manuals show them.
 Independent: not affiliated with any brand.
 """
@@ -98,7 +99,7 @@ DATA = {
        ("What batteries does an Eagle safe use?", "Electronic models such as the YES-M020 take four AA batteries.")]),
 
 "Bumil": dict(
- about="Bumil (Bumilsafe Mfg.) is a South Korean safe maker whose fire safes hold UL (US), P-mark (Sweden), KS (Korea) and JIS (Japan) fire certifications. Bumil lists Singapore among the countries it ships to.",
+ about="Bumil (Bumilsafe Mfg.) is a South Korean safe maker whose fire safes hold UL (US), P-mark (Sweden), KS (Korea) and JIS (Japan) fire certifications. Bumil lists Singapore among the countries it ships to, and the local company <a href=\"~/safe-opening/savco/\">Savco</a> names Bumil as part of its main business.",
  battery="Bumil electronic safes run on batteries. If the keypad goes dark, try fresh batteries first, following the manual for where they go on your model.",
  key="Check whether your Bumil model has an emergency key, and keep it outside the safe.",
  code="Codes are changed with the door open, following your model's manual.",
@@ -107,6 +108,19 @@ DATA = {
  sources=[("Korea JoongAng Daily: Korean safes (Bumilsafe Mfg.)", "https://www.koreajoongangdaily.com/business/korean-safes-are-cracking-open-new-market/10061036"), ("Bumil: certifications and manual downloads (official)", "https://www.bumilsafe.com/article/%EC%84%A4%EB%AA%85%EC%84%9C-%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C/7/95/")],
  faqs=[("My Bumil safe keypad is dead even with new batteries. Do I need a new safe?", "Usually not. The keypad lock can often be replaced after the safe is opened. See our photos on the safe combination change page."),
        ("Can you open a Bumil safe without the code?", "Yes, with proof of ownership. Send photos of the safe and we'll quote before we come.")]),
+
+"Savco": dict(
+ about="Savco International is a Singapore safe company that began in 1989 as IMA Marketing Agencies. Its website lists home, office, personal and hotel safes, night deposit safes and fireproof filing cabinets, and describes its main business as Bumil, Savco and custom-made safes. So a safe sold by Savco may carry the Bumil name: if yours does, see our <a href=\"~/safe-opening/bumil/\">Bumil safe guide</a>.",
+ battery="If a Savco digital safe shows no lights, or beeps without opening, change the batteries first. Look on the outside of the door for a battery cover or a pair of power contacts. If the batteries are on the inside, you need the emergency key or a safe locksmith to reach them.",
+ key="On many digital safes the emergency keyhole hides behind a small plastic cover on the front panel, so check there. Savco's website doesn't say which models have one. Its home range also includes safes that use a key and a combination together (listed as SD-102V, SD-102 TD, SD-104 and SD-680), and on those the key alone may not be enough.",
+ code="We couldn't find any Savco manuals online, so go by the paper manual, or the instruction sticker if your safe has one. Digital models, such as the S-250 in Savco's personal range, normally take a new code with the door open: test it before you shut the door. On a key-and-combination model, leave a combination change to a safe locksmith.",
+ forgot="Bought it recently? Check the warranty before anyone works on the safe. Savco's terms give 12 months from purchase, in Singapore only, ask for the receipt and serial number, and exclude unauthorised repairs. If it's older than that, or you can't wait, a safe locksmith can open it once ownership is confirmed.",
+ quirk="When a Savco safe accepts the code but the knob won't turn, suspect weak batteries, or something inside pushing against the door. Fit a fresh set, press the door in with your palm, and turn the knob gently.",
+ checked="December 2026",
+ sources=[("Savco International: company profile", "http://www.iworldsvcs.biz/savco/about_us.html"), ("Savco: home safe models", "http://www.iworldsvcs.biz/savco/product_safes.html"), ("Savco: personal safe models", "http://www.iworldsvcs.biz/savco/product_personal_safes.html"), ("Savco: warranty terms", "http://www.iworldsvcs.biz/savco/warranty.html")],
+ faqs=[("My Savco safe cannot open and the battery is dead. What should I do?", "Look for a battery cover or power contacts on the outside of the door, then for a keyhole behind a small cover on the front. If you find neither, or the key is lost, send us photos of the front of the safe and we'll tell you how we'd open it and the price."),
+       ("Can I get a replacement key for a Savco safe?", "Ask Savco or the shop that sold it, with your receipt and the safe's serial number. If they can't help, we can open the safe and tell you whether the lock is worth replacing."),
+       ("Are Savco and Bumil safes the same?", "Not exactly. Bumil is a South Korean maker, and Savco is a Singapore company that sells Bumil safes as well as its own Savco range. Check the badge and the label on your safe.")]),
 
 "Booil": dict(
  about="Booil Safes Co. is a South Korean safe maker founded in Busan in 1971 and now based in Gimhae, making fire-resistant and high-security safes for homes and offices.",
@@ -201,6 +215,7 @@ SCENARIO = {
 "Diplomat": "Someone enters the wrong code three times on a Diplomat safe and the keypad locks. They keep trying, and it keeps locking. Once it's clear the code itself is forgotten, we open it.",
 "Eagle": "An older Eagle dial safe in a shophouse office has a dial that's started to spin freely. The owner keeps turning it, hoping it will catch. We stop that, open the safe and talk through the options.",
 "Bumil": "A Bumil home safe's keypad stops working, even with brand-new batteries. The keypad lock has failed, so we open the safe and fit a new electronic keypad lock, and the owner keeps the same safe.",
+"Savco": "A family clearing a parent's flat finds a Savco safe with a key and a dial. The key is in a drawer, but nobody knows the numbers. Once they show they're entitled to open it, we open the safe and set a new combination with them.",
 "Booil": "An office moving premises finds its Booil fire safe locked, and nobody knows the code. We open it on site before the movers arrive.",
 "Chubb": "A business takes over a shophouse and finds an old Chubb safe with a dial and a key lock. No combination, no key. With proof the business owns the premises and contents, we open it and fit a new lock.",
 "Burg-Wächter": "An owner forgets the code on a Burg-Wächter Home Safe, then learns that model has no emergency key. We open the safe and talk through options for the lock.",
@@ -239,8 +254,11 @@ def pills_html():
 # when the battery is dead" (Search Console), so the title leads with that.
 # 12 Dec 2026: "bumil safe singapore" is the most common safe search we show for in Singapore.
 TITLE_OVERRIDE = {"Yale": "Yale Safe Battery Dead or Won't Open? How to Get In",
-                  "Bumil": "Bumil Safe Singapore: Forgot Password or Won't Open?"}
-DESC_OVERRIDE = {"Yale": "Yale safe battery dead, no override key, or won't open with the correct code? How a 9V battery can wake some models, what to try next, and 24/7 safe opening."}
+                  "Bumil": "Bumil Safe Singapore: Forgot Password or Won't Open?",
+                  # 29 Dec 2026: "savco safe cannot open" had 29 Singapore impressions in 30 days with no page of its own.
+                  "Savco": "Savco Safe Cannot Open? Battery Dead, Lost Key or Code"}
+DESC_OVERRIDE = {"Yale": "Yale safe battery dead, no override key, or won't open with the correct code? How a 9V battery can wake some models, what to try next, and 24/7 safe opening.",
+                 "Savco": "Savco safe cannot open? What to try when the battery is dead, the key is lost or the code is forgotten, and 24/7 safe opening in Singapore from S$120."}
 
 
 def build(x):
@@ -272,7 +290,7 @@ def build(x):
         if b["sources"]:
             src = ('<p class="note"><strong>Sources:</strong> ' +
                    " · ".join(f'<a href="{u}" target="_blank" rel="noopener">{t}</a>' for t, u in b["sources"]) +
-                   ". Checked October 2026. We never publish factory default codes.</p>")
+                   f". Checked {b.get('checked', 'October 2026')}. We never publish factory default codes.</p>")
         body = (x["page_hero"](crumbs, h1,
                 f"Forgot the code, batteries dead, lost the override key, or the {n} safe box won't open even with the right code: what to try first, and how Uncle Thomas, who trained in safe opening in the USA (ALOA and SAVTA), can open it.",
                 ["US-trained (ALOA & SAVTA)", "24/7 islandwide", "Ownership checked"]) +

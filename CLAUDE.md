@@ -123,3 +123,7 @@ Read this first. It replaces the "How to edit" notes in README.md wherever they 
 - Full-width punctuation, “ ” quotes, no " — ". Headings break at punctuation on phones (`:lang(zh)` rules at the end of styles.css). Prices and "25至30分钟" are typed into zh.py by hand: update them if `config.TOKENS` or the arrival time changes.
 - Still not checked by a native speaker.
 - The phone number in page text uses a no-break space (added in `render()`), so it never splits over two lines. The date hash ignores it.
+
+## Safe opening page and Savco (29 Dec 2026)
+- `/safe-opening/` now leads with "safe opening" (title, H1, headings): it was missing from page 1 for "safe opening service singapore" and "safe locksmith singapore" while ranking #2 for "safe box cannot open singapore". The two drilling sections became one, straight after the problem table. Don't retitle it again before comparing Search Console (about 4 weeks).
+- New brand page `/safe-opening/savco/`. Company, model and warranty facts come from Savco's own website (it blocks scripts: check its links in a browser). There's no manual online, so the how-to parts are general. A brand can set `checked` for the date in its Sources line.

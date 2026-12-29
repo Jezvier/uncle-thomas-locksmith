@@ -17,7 +17,7 @@ dict(
  card="Safe training, opening without drilling, ID checks, prices and red flags: what to check before anyone touches your safe.",
  body="""
 <p>Opening a safe is specialist work. Many locksmiths in Singapore are excellent at doors and digital locks but rarely open safes, and the quickest way for them to get one open is to drill it. The right safe locksmith (a <strong>safesmith</strong>) can often open the same safe without damage, so you keep using it. Here's what to check before you book anyone.</p>
-<p><strong>Need a safe opened now?</strong> Go to our <a href="~/safe-opening/">safe locksmith service in Singapore</a>: from {P_SAFE}, 24/7, priced from photos before we come.</p>
+<p><strong>Need a safe opened now?</strong> Go to our <a href="~/safe-opening/">safe opening service in Singapore</a>: from {P_SAFE}, 24/7, priced from photos before we come.</p>
 
 <h2>1. Ask about safe training, not just locksmithing</h2>
 <p>Safes are a separate trade from door locks. Ask the locksmith where they learned to open safes, how long they've been doing it, and what kinds of safes they open most.</p>

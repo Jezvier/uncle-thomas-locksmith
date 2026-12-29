@@ -181,14 +181,14 @@ dict(
 dict(
  path="safe-opening/", short="Safe opening", icon="safe",
  card="Safe box cannot open? Forgotten code, lost key or dead battery: opened 24/7 by a US-trained safe locksmith.",
- title="Safe Locksmith Singapore | Safe Box Opening From S$120",
- title_exp="Safe Locksmith Singapore | Safe Box Opening by a Safesmith",
- desc="Safe box cannot open? Forgot the password, lost the key or battery dead? 24/7 safe opening service in Singapore from S$120. All safe types and brands.",
- h1="Safe Locksmith Singapore: Safe and Safe Box Opening, 24/7",
- sub="Safe box cannot open? Forgotten password or combination, lost key, dead battery or a jammed bolt. Uncle Thomas trained in safe opening in the USA (ALOA and SAVTA) and opens every type of safe, for homes, offices, pawnshops, banks and government agencies.",
- badges=["US-trained (ALOA & SAVTA)", "All safe types", "Discreet, 24/7"],
+ title="Safe Opening Singapore | Safe Box Locksmith From S$120",
+ title_exp="Safe Opening Singapore | Safe Box Locksmith From S$120",
+ desc="24/7 safe opening service in Singapore from S$120. Forgot the code, lost the key or battery dead? US-trained safe locksmith, all safe box types and brands.",
+ h1="Safe Opening Service in Singapore, by a US-Trained Safe Locksmith",
+ sub="Safe box cannot open? Forgotten password or combination, lost key, dead battery or a jammed bolt. Uncle Thomas opens every type of safe, 24/7, without damage where the safe allows. He trained in safe opening in the USA (ALOA and SAVTA), and works for homes, offices, pawnshops, banks and government agencies.",
+ badges=["No damage where possible", "US-trained (ALOA & SAVTA)", "Price agreed first"],
  body="""
-<p><strong>The short answer:</strong> try fresh batteries and the override key first. If the safe still won't open, don't force it. Send photos of the safe to {PHONE}, and Uncle Thomas will tell you how he'd open it and the price before he comes. Some safes can be opened and stay fully usable. When a safe is faulty, it usually has to be drilled, precisely, at the right point, so the safe can often take a new lock afterwards.</p>
+<p><strong>The short answer:</strong> try fresh batteries and the override key first. If the safe still won't open, don't force it. Send photos of the safe to {PHONE}, and Uncle Thomas will tell you how he'd open it and the price before he comes. Some safes can be opened and stay fully usable. If the lock has failed, the safe usually has to be drilled, precisely, at the right point, so it can often take a new lock afterwards.</p>
 
 <h2>Safe box cannot open? Find your problem</h2>
 <table class="price-table info-table"><thead><tr><th scope="col">What you see</th><th scope="col">Likely cause</th><th scope="col">Try this first</th></tr></thead><tbody>
@@ -202,6 +202,11 @@ dict(
 </tbody></table>
 <p>Step-by-step help: <a href="~/guides/forgot-safe-combination/">safe box forgot password or combination</a> · <a href="~/guides/safe-box-battery-dead/">safe box battery dead</a> · <a href="~/guides/safe-wont-open-correct-code/">safe won't open with the correct code</a> · <a href="~/guides/lost-safe-key/">lost safe key</a>.</p>
 
+<h2>Safe opening without drilling or damage</h2>
+<p>Often possible, and it's what we look for first. A safe with a <strong>forgotten code or a lost key</strong> can often be opened and stays fully usable. Uncle Thomas is trained in <strong>safe manipulation</strong>: opening high-security Group 2M combination locks by feel and sound, with no drilling and no damage. A safe can take anywhere from 5 minutes to 5 hours, depending on the lock and its condition.</p>
+<h3>Will my safe need to be drilled?</h3>
+<p>Usually only if the lock itself has <strong>failed</strong>, such as a dead keypad board, a broken motor or a jammed bolt, because it can no longer respond to any code. Professional drilling is precise: a small hole at a specific point to reach the lock, chosen to avoid the relockers. About 90% of drilled safes can be repaired and used again. We explain the method, and the price, before we start. Read more in <a href="~/guides/safe-drilling-explained/">does my safe need drilling?</a></p>
+
 <h2>Locked out of your safe? How our safe opening service works</h2>
 <ol>
 <li><strong>Send photos on WhatsApp</strong> to {PHONE}: the safe's front, the keypad or dial, the brand label, and roughly how big it is.</li>
@@ -211,14 +216,9 @@ dict(
 <li><strong>Your options afterwards.</strong> A new code, a <a href="~/safe-combination-change/">replacement lock</a>, or advice on whether the safe is worth keeping.</li>
 </ol>
 
-<h2>How much does a locksmith charge to open a safe?</h2>
-<p>Opening a safe starts <strong>from {P_SAFE}</strong>. The exact price depends on the safe's make, size, lock type and fault. A small home keypad safe with a battery problem is a very different job from a heavy commercial safe with a failed dial lock. WhatsApp {PHONE} photos of the safe and we'll give you a price before we come. The price we agree is the price you pay. Businesses can get an invoice.</p>
-
-<h2>Can a locksmith open a safe without drilling?</h2>
-<p>Often, yes. Uncle Thomas is trained in <strong>safe manipulation</strong>: opening high-security Group 2M combination locks by feel and sound, with no drilling and no damage. A safe can take anywhere from 5 minutes to 5 hours, depending on the lock and its condition. When drilling is the only way in, it's done precisely, and about 90% of drilled safes can be repaired and used again. Comparing safe locksmiths? Read <a href="~/guides/how-to-choose-a-safe-locksmith/">how to choose a safe locksmith in Singapore</a>.</p>
-
-<h2>Will my safe need to be drilled?</h2>
-<p>It depends on the safe and what's wrong with it. A safe with a forgotten code or a lost key can often be opened and stays fully usable. A safe whose lock has <strong>failed</strong>, such as a dead keypad board, a broken motor or a jammed bolt, usually needs drilling, because the lock can no longer respond to any code. Professional drilling is precise: a small hole at a specific point to reach the lock, chosen to avoid the relockers. On many safes the lock can then be replaced, and the safe used again. We'll always explain this, and the price, before starting. Read more in <a href="~/guides/safe-drilling-explained/">does my safe need drilling?</a></p>
+<h2>How much does safe opening cost in Singapore?</h2>
+<p>Safe opening starts <strong>from {P_SAFE}</strong>. The exact price depends on the safe's make, size, lock type and fault. A small home keypad safe with a battery problem is a very different job from a heavy commercial safe with a failed dial lock. WhatsApp {PHONE} photos of the safe and we'll give you a price before we come. The price we agree is the price you pay. Businesses can get an invoice.</p>
+<p>Comparing safe locksmiths? Read <a href="~/guides/how-to-choose-a-safe-locksmith/">how to choose a safe locksmith in Singapore</a>.</p>
 
 <h2>Safes we open</h2>
 <p>Every type of safe, including:</p>

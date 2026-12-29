@@ -97,7 +97,7 @@ BRAND_JOBS = {}   # filled from JOBS below
 SAFE_BRANDS = ["Yale", "SentrySafe", "Phoenix", "Honeywell", "Godrej", "Diplomat", "Eagle", "Bumil", "Booil", "Chubb",
                "Burg-Wächter", "Glory", "Uchida", "Lion", "Gunnebo", "Kokuyo", "Kaba", "Sargent & Greenleaf"]
 # Safe brands without their own page (mentioned on the safe opening hub).
-SAFE_BRANDS_MORE = ["Savco", "Safewell", "Nikawa", "Kokuyo", "Lion", "Glory", "Gunnebo", "Kaba", "Sargent & Greenleaf"]
+SAFE_BRANDS_MORE = ["Safewell", "Nikawa", "Kokuyo", "Lion", "Glory", "Gunnebo", "Kaba", "Sargent & Greenleaf"]
 
 # ---- Google rating ------------------------------------------------------
 # Shown on the homepage first screen. _build/rating.json (written daily by the
